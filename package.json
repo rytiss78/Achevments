@@ -1,0 +1,13 @@
+{
+  "name": "achevments",
+  "private": true,
+  "scripts": {
+    "test": "node check.cjs",
+    "bundle": "node bundle.cjs",
+    "test:browser": "node render-test.cjs Achevments.html"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "pngjs": "7.0.0"
+  }
+}

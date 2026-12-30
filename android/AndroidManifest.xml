@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.achevments.app" android:versionCode="7" android:versionName="0.5">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+ <uses-permission android:name="android.permission.READ_CALENDAR"/>
+ <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+ <application android:label="Achevments" android:theme="@android:style/Theme.Material.NoActionBar" android:icon="@mipmap/launcher" android:allowBackup="false" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="false">
+  <provider android:name=".ShareCard" android:authorities="local.achevments.app.cards" android:exported="false" android:grantUriPermissions="true"/>
+  <activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden|uiMode" android:windowSoftInputMode="adjustResize">
+  </activity>
+  <!-- Dragon launchers -->
+  <activity-alias android:name=".Dragon0" android:targetActivity=".MainActivity" android:exported="true" android:enabled="true" android:icon="@mipmap/form_0">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon1" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_1">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon2" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_2">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon3" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_3">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon4" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_4">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon5" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_5">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon6" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_6">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon7" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_7">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon8" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_8">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon9" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_9">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon10" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_10">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon11" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_11">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon12" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_12">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon13" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_13">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon14" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_14">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon15" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_15">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon16" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_16">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon17" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_17">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon18" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_18">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon19" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_19">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon20" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_20">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon21" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_21">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon22" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_22">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon23" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_23">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon24" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_24">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon25" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_25">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon26" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_26">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon27" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_27">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon28" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_28">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon29" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_29">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon30" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_30">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <activity-alias android:name=".Dragon31" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/form_31">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity-alias>
+  <!-- End launchers -->
+ </application>
+</manifest>

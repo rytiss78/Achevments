@@ -1,0 +1,17 @@
+node_modules/
+android/out/
+android/*.jks
+*.idsig
+
+android/out-ink/
+*.apk
+*.keystore
+*.p12
+*.jks
+*.dat
+*.tmp
+.env*
+Achevments.html
+Night-Arcade.html
+*.building
+screen-*.png
