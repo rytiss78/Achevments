@@ -16,6 +16,7 @@ import android.widget.*;
 public final class MainActivity extends Activity implements SensorEventListener {
     private WebView web;
     private CalendarSync calendar;
+    private Reminders.Bridge reminders;
     private InkView ink;
     private SensorManager sensors;
     private boolean ready, resumed;
@@ -42,6 +43,8 @@ public final class MainActivity extends Activity implements SensorEventListener 
         settings.setBlockNetworkLoads(true);
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
+        reminders=new Reminders.Bridge(this,web);
+        web.addJavascriptInterface(reminders,"DailyReminders");
         calendar=new CalendarSync(this,web);
         web.addJavascriptInterface(calendar,"DeviceCalendar");
         web.addJavascriptInterface(new ShareCard.Bridge(this,web),"ShareCard");
@@ -58,7 +61,7 @@ public final class MainActivity extends Activity implements SensorEventListener 
             }
             @Override public void onPageFinished(WebView w,String url){
                 ready=HOME.equals(url);
-                if(ready)startMotion();
+                if(ready){startMotion();openDaily();}
             }
         });
         sensors=(SensorManager)getSystemService(SENSOR_SERVICE);
@@ -67,6 +70,15 @@ public final class MainActivity extends Activity implements SensorEventListener 
             root.addView(ink);
         }
         root.addView(web);setContentView(root);web.loadUrl(HOME);
+    }
+    @Override protected void onNewIntent(Intent intent){
+        super.onNewIntent(intent);setIntent(intent);openDaily();
+    }
+    private void openDaily(){
+        if(ready&&Reminders.OPEN.equals(getIntent().getAction())){
+            getIntent().setAction(null);
+            web.evaluateJavascript("openDaily()",null);
+        }
     }
     private final class DragonIcon {
         private int pending;
@@ -146,6 +158,7 @@ public final class MainActivity extends Activity implements SensorEventListener 
     @Override public void onRequestPermissionsResult(int code,String[] permissions,int[] results){
         super.onRequestPermissionsResult(code,permissions,results);
         if(code==CalendarSync.REQUEST)calendar.list();
+        if(code==Reminders.REQUEST)reminders.finish();
     }
     @Override public void onDestroy(){calendar.close();if(ink!=null)ink.close();web.destroy();super.onDestroy();}
 }

@@ -70,9 +70,12 @@ final class CalendarSync {
                 if(destination==null)throw new IllegalStateException();
                 reconcile(id,new JSONArray(data));
                 report(remove?"App events removed.":"Calendar updated.",false);
+            }catch(MarkerLost lost){
+                report(remove?"Disconnected. Unverified events were left in place.":"Sync paused. The provider changed event markers. Check this calendar before reconnecting.",true);
             }catch(Exception e){report(remove?"Disconnected. Some events may remain.":"Sync paused. Check calendar access and destination.",true);}
         });
     }
+    private static final class MarkerLost extends Exception {}
     private void reconcile(String id,JSONArray rows) throws Exception {
         // Only query rows carrying this installation's private marker.
         String token=ledger.getString("token",null);
@@ -89,9 +92,32 @@ final class CalendarSync {
             if(c==null)throw new IllegalStateException();
             while(c.moveToNext()){
                 String key=c.getString(1);
+                if(existing.containsKey(key))throw new MarkerLost();
                 existing.put(key,c.getLong(0));values.put(key,c.getString(2)+"|"+c.getLong(3));
             }
         }
+        // An event ID alone never authorizes a write. If a known ID remains but
+        // has lost its marker, do not insert a replacement or modify that event.
+        String scope="event/"+id+"/";
+        Map<String,?> saved=ledger.getAll();
+        SharedPreferences.Editor updates=ledger.edit();
+        for(String slot:saved.keySet()){
+            if(!slot.startsWith(scope))continue;
+            long event=(Long)saved.get(slot);
+            String key=prefix+slot.substring(scope.length());
+            if(Long.valueOf(event).equals(existing.get(key)))continue;
+            try(Cursor c=resolver.query(Events.CONTENT_URI,new String[]{Events._ID},
+                    Events._ID+"=? AND "+Events.DELETED+"=0",new String[]{Long.toString(event)},null)){
+                if(c==null)throw new IllegalStateException();
+                if(c.moveToFirst())throw new MarkerLost();
+            }
+            updates.remove(slot);
+        }
+        for(Map.Entry<String,Long> entry:existing.entrySet()){
+            String slot=scope+entry.getKey().substring(prefix.length());
+            if(!entry.getValue().equals(saved.get(slot)))updates.putLong(slot,entry.getValue());
+        }
+        updates.apply();
         for(int i=0;i<rows.length();i++){
             JSONArray row=rows.getJSONArray(i);
             String key=prefix+row.getString(0),title=row.getString(2);
@@ -107,11 +133,15 @@ final class CalendarSync {
                 v.put(Events.CUSTOM_APP_PACKAGE,host.getPackageName());v.put(Events.CUSTOM_APP_URI,key);
                 Uri inserted=resolver.insert(Events.CONTENT_URI,v);
                 if(inserted==null)throw new IllegalStateException();
+                ledger.edit().putLong(scope+row.getString(0),ContentUris.parseId(inserted)).apply();
             }else if(resolver.update(Events.CONTENT_URI,v,where+" AND "+Events._ID+"="+event,args)!=1)
                 throw new IllegalStateException();
         }
-        for(long event:existing.values())
+        for(Map.Entry<String,Long> entry:existing.entrySet()){
+            long event=entry.getValue();
             if(resolver.delete(Events.CONTENT_URI,where+" AND "+Events._ID+"="+event,args)!=1)
                 throw new IllegalStateException();
+            ledger.edit().remove(scope+entry.getKey().substring(prefix.length())).apply();
+        }
     }
 }

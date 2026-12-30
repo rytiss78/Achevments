@@ -11,6 +11,7 @@ let launcherStage=-1;
 function save(){
  try{localStorage.setItem(key,JSON.stringify(state))}catch{warn();return}
  syncCalendar();
+ syncReminderDays();
  if(window.DragonIcon){
   const stage=stageAt(level(totalXP())[0]);
   if(stage!==launcherStage){

@@ -7,6 +7,12 @@ A local Android achievement tracker with 2,122 real-world challenges. Your drago
 - **Collection** keeps pins, earned artwork and history.
 - **Calendar** shows dated achievements alongside quieter daily reading and journaling marks. Daily check-ins never add XP.
 
+## Optional Android reminders
+
+In Calendar, open **Daily reminders** and choose Reading or Journaling. Select weekdays and a local time, then tap **Turn on**. Both reminders start off. Tapping the notification opens today’s check-ins. You can mark an activity complete, undo it or turn off its reminder without losing history.
+
+Android can delay delivery to save battery. The app drops alerts that arrive two hours late or on another day. The offline HTML version supports check-ins without scheduling notifications.
+
 ## Privacy
 
 No account is needed. Progress is stored on the device. Clearing app data can erase it. The offline browser edition has separate storage.

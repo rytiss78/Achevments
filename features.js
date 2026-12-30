@@ -142,12 +142,13 @@ function monthView(){
  $('view').innerHTML='<section id="month"><div class="line"><button aria-label="Previous month" onclick="moveMonth(-1)">‹</button><button onclick="moveMonth(0)" aria-label="Return to current month">'+month.toLocaleDateString('en',{month:'long',year:'numeric'})+'</button><button aria-label="Next month" onclick="moveMonth(1)">›</button></div>'+
  '<div class="days">'+grid+'</div><div class="legend"><b></b> Earned　<i></i> Daily</div>'+
  '<div class="line"><h2>'+localDay(selected).toLocaleDateString('en',{weekday:'short',day:'numeric',month:'short'})+'</h2><button onclick="moveMonth(0)">Jump to today</button></div>'+
- (wins.map(i=>card(i)).join('')||'<p>No achievements recorded.</p>')+
  (selected<=today?'<small>Daily · No XP</small><div class="line">'+habits.map(([i,name])=>'<button class="habit" aria-pressed="'+checks.includes(i)+'" onclick="checkDay('+i+')">'+(checks.includes(i)?'✓ ':'○ ')+name+'</button>').join('')+'</div>':'')+
- (window.DeviceCalendar?'<button class="sync" onclick="calendarOptions()">Android calendar · '+(state.sync?'On':'Off')+'</button>':'')+'</section>';
+ (window.DailyReminders?'<button class="remind" onclick="reminderOptions()">Daily reminders</button>':'')+
+ (wins.map(i=>card(i)).join('')||'<p>No achievements recorded.</p>')+
+ (window.DeviceCalendar?'<button class="sync" onclick="calendarOptions()">Android calendar · '+(state.sync?(calendarPaused?'Paused':'On'):'Off')+'</button>':'')+'</section>';
  watchPrints()
 }
-let calendarFingerprint='',calendarMessage='';
+let calendarFingerprint='',calendarMessage='',calendarPaused=false;
 function calendarRows(){
  const rows=[];
  for(const i of state.earned){
@@ -191,8 +192,64 @@ function disconnect(remove){
  if(remove)window.DeviceCalendar.send(id,'[]',true)
 }
 function calendarResult(message,failed){
- if(failed)calendarFingerprint='';
- calendarMessage=message;
+ // Keep failed snapshots paused until settings or completions change.
+ calendarMessage=message;calendarPaused=failed;
+ if(page===4&&document.querySelector('.sync'))document.querySelector('.sync').textContent='Android calendar · '+(state.sync?(failed?'Paused':'On'):'Off');
  if($('info').open&&$('syncStatus'))$('syncStatus').textContent=message;
  else if(page===4)flash(message)
+}
+function openDaily(){
+ for(const d of document.querySelectorAll('dialog[open]'))d.close();
+ finishBeat();selected=dateKey();show(4);
+ document.querySelector('.habit')?.scrollIntoView({block:'center'})
+}
+const sentDays=new Map();
+function syncReminderDays(){
+ const device=window.DailyReminders;
+ if(!device)return;
+ for(const [id] of habits){
+  const marks=new Set();
+  for(const [day,ids] of Object.entries(state.daily||{}))if(ids.includes(id))marks.add(day);
+  if(state.earned.includes(id)&&state.dates[id])marks.add(state.dates[id]);
+  const dates=[...marks].sort().join(',');
+  if(sentDays.get(id)===dates)continue;
+  device.completed(id,dates);sentDays.set(id,dates)
+ }
+}
+function reminderClock(minutes){
+ return [Math.floor(minutes/60),minutes%60].map(n=>String(n).padStart(2,'0')).join(':')
+}
+function reminderOptions(message=''){
+ const d=$('info'),device=window.DailyReminders;
+ d.innerHTML='<h2>Daily reminders</h2><p>Choose an approximate local time. Completing an activity silences its reminder for the day.</p><div id="reminderList">'+
+ habits.map(([id,label])=>{
+  const code=device.setting(id);
+  const status=code<1440?'Off':device.enabled()?reminderClock(code%1440):'Blocked';
+  return '<button onclick="editReminder('+id+')">'+label+'<span>'+status+' ›</span></button>'
+ }).join('')+'</div><p role="status" id="reminderState"></p><form method="dialog"><button>Close</button></form>';
+ $('reminderState').textContent=message;
+ if(!d.open)d.showModal()
+}
+function editReminder(id){
+ const code=window.DailyReminders.setting(id),mask=Math.floor(code/1440)||127;
+ const labels=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+ $('info').innerHTML='<h2>'+habits.find(([i])=>i===id)[1]+'</h2><label>Remind me around<br><input type="time" id="reminderTime" value="'+reminderClock(code%1440)+'"></label>'+
+ '<div id="reminderDays">'+labels.map((label,j)=>'<button aria-label="'+label+'" aria-pressed="'+!!(mask&(1<<j))+'">'+label[0]+'</button>').join('')+'</div>'+
+ '<p role="status" id="reminderState">Only on the selected days.</p><button id="saveReminder" class="primary" onclick="saveReminder('+id+',true)">'+(code>=1440?'Save changes':'Turn on')+'</button>'+
+ (code>=1440?'<button onclick="saveReminder('+id+',false)">Turn off</button>':'')+'<button onclick="reminderOptions()">Back</button>';
+ for(const b of document.querySelectorAll('#reminderDays button'))b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')
+}
+function saveReminder(id,on){
+ let days=0;
+ document.querySelectorAll('#reminderDays button').forEach((b,j)=>{if(b.getAttribute('aria-pressed')==='true')days|=1<<j});
+ const time=$('reminderTime').value;
+ if(on&&(!time||!days)){$('reminderState').textContent='Choose a time and at least one day.';return}
+ const [h,m]=(time||'20:00').split(':').map(Number);
+ syncReminderDays();
+ window.DailyReminders.configure(id,on?days:0,h*60+m)
+}
+function reminderResult(status){
+ const message={saved:'Reminder saved.',off:'Reminder off.',blocked:'Notifications are blocked. You can still check in here. Allow notifications in Android settings to receive reminders.'}[status];
+ if($('info').open&&$('reminderState'))reminderOptions(message);
+ else flash(message)
 }

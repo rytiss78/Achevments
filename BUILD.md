@@ -41,6 +41,14 @@ The portable HTML passed the full 48-scene test, including visible ink at both t
 Edit depth-guides.json when a scene changes. Run node depth-build.cjs to trace the guides against the actual ink. It writes the layer boundaries into landscapes.js. Rebuild both targets. The native renderer gives each of three ink planes a separate transparent bitmap with a gain map. The browser uses matching SVG clip paths. The companion is attached to one plane per scene. Run node render-test.cjs android/out-ink/check/assets/Adventure.html for packaged web assets and opposing tilt proofs.
 
 For a new high-resolution original, save ink-studies/print-ID.png using the zero-based scene ID. Use a square PNG of at least 1200 pixels per side. The target is 1536 pixels or higher. Adjust the depth guides and dragon perch to suit the composition, then run node depth-build.cjs. It samples only the tracing guide at reduced size. The full source is used for display.
+## Reminder checks
+
+Reading and journaling use separate, opt-in local alarms. The app schedules inexact reminders and rebuilds schedules after a reboot, package update, time change or time zone change. The Android notification permission is requested only when enabling a reminder. No exact alarm permission is needed.
+
+Compile the schedule test with `javac -d android/out/source-check android/ReminderTime.java tests/ReminderTimeTest.java`. Run `java -ea -cp android/out/source-check local.achevments.app.ReminderTimeTest`. Check actual notification display, lock screen privacy, reboot, rescheduling, permission denial, completion and undo on a phone. Browser tests simulate the notification bridge.
+
+Calendar sync now tracks provider event IDs locally alongside installation-specific markers. A missing marker on a still-existing ID stops sync. Test marker retention with the intended provider before enabling sync on a real calendar.
+
 ## Calendar and celebrations in the next build
 
 The version 0.5 APK remains unchanged. The source includes the Calendar tab, optional daily marks, dated history, share previews, sequential celebrations and two bundled sound effects. The browser shares text through the system share sheet or clipboard. Android adds PNG sharing through an app-private cache and one-way Calendar Provider export. Calendar permissions are requested when choosing a destination. Choosing a hosted or shared calendar can expose completion data outside the phone.

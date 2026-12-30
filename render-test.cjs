@@ -182,6 +182,43 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
  await p.locator('.habit').first().click();
  assert.equal(await p.locator('.days span i').count(),0);
  await p.locator('.habit').last().click();
+ assert.equal(await p.locator('.remind').count(),0);
+ await p.evaluate(()=>{
+  window.reminderMock={settings:{},marks:{},calls:[],allowed:false};
+  window.DailyReminders={
+   setting:id=>reminderMock.settings[id]??1200,enabled:()=>reminderMock.allowed,
+   completed:(id,dates)=>reminderMock.marks[id]=dates,
+   configure:(id,days,time)=>{
+    reminderMock.calls.push([id,days,time]);
+    if(days&&!reminderMock.allowed)return reminderResult('blocked');
+    reminderMock.settings[id]=days*1440+time;reminderResult(days?'saved':'off')
+   }
+  };
+  window.xpBefore=totalXP();openDaily()
+ });
+ assert(await p.evaluate(()=>selected===dateKey()&&totalXP()===xpBefore&&reminderMock.calls.length===0));
+ await p.locator('.remind').click();
+ await p.locator('#reminderList button').first().click();
+ await p.locator('#saveReminder').click();
+ assert.match(await p.locator('#reminderState').textContent(),/blocked/);
+ await p.evaluate(()=>reminderMock.allowed=true);
+ await p.locator('#reminderList button').first().click();
+ await p.locator('#reminderTime').fill('19:35');
+ await p.locator('#reminderDays button').last().click();
+ await p.locator('#saveReminder').click();
+ assert.deepEqual(await p.evaluate(()=>reminderMock.calls.at(-1)),[2120,63,1175]);
+ await p.locator('#info form button').click();
+ await p.locator('.habit').first().click();
+ assert(await p.evaluate(()=>reminderMock.marks[2120].includes(dateKey())&&totalXP()===xpBefore));
+ await p.locator('.habit').first().click();
+ assert(await p.evaluate(()=>!reminderMock.marks[2120].includes(dateKey())));
+ await p.locator('.remind').click();await p.locator('#reminderList button').first().click();
+ await snap('reminders');
+ await p.locator('#info button').filter({hasText:'Turn off'}).click();
+ assert.deepEqual(await p.evaluate(()=>reminderMock.calls.at(-1)),[2120,0,1175]);
+ await p.locator('#info form button').click();
+ await p.evaluate(()=>{delete window.DailyReminders;selected='2024-02-29';monthView()});
+ console.log('Reminder UI, simulated notification tap, permission denial, day selection, completion and undo passed');
  await p.evaluate(()=>moveMonth(1));assert.equal(await p.locator('.days button').count(),31);
  await p.evaluate(()=>{moveMonth(-1);selected='2024-02-29';monthView();previewShare(1)});
  await snap('share');
@@ -194,6 +231,9 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
   save();if(sends.length)return false;
   calendarOptions();calendars([['9','Test calendar']]);enableCalendar();save();
   if(sends.length!==1||sends[0][1].length!==2||sends[0][1][0][2]!=='Achievement earned')return false;
+  calendarResult('Access unavailable',true);save();
+  if(sends.length!==1||!document.querySelector('.sync').textContent.includes('Paused'))return false;
+  calendarResult('Updated',false);
   state.sync.daily=true;save();if(sends.at(-1)[1].length!==3)return false;
   act(1,'active');if(sends.at(-1)[1].length!==2)return false;
   disconnect(true);delete window.DeviceCalendar;

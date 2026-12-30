@@ -228,6 +228,14 @@ html[data-page="0"],html[data-page="0"] body{height:100%;overflow:hidden;overscr
 #info.capture #post{margin:0}
 #info.capture .vista{width:min(100%,30svh)}
 #project{color:var(--accent)}
+#month .remind{color:var(--accent);font-size:16px}
+#reminderDays{display:flex;gap:3px;justify-content:center;margin:15px auto}
+#reminderDays button{height:44px;width:14%;font-size:17px}
+#reminderDays button[aria-pressed=true]{background:var(--accent);color:black;border-radius:6px}
+#reminderTime{font:26px Print;color:var(--accent);min-height:44px}
+#reminderState{min-height:1.5em}
+#reminderList button{display:flex;justify-content:space-between;align-items:center}
+#reminderList span{color:var(--accent)}
 /* Individual high-resolution prints */
 .print.hd0{background-image:url(ink-studies/print-0.png);background-size:100% 100%}
 .print.hd1{background-image:url(ink-studies/print-1.png);background-size:100% 100%}
