@@ -8,6 +8,7 @@ const labels=['','Easy','Medium','Hard','Epic'];
 const seeds=read('Personal-growth.md').split(/\r?\n/).filter(s=>/^\| .*? \| (Easy|Medium|Hard) \|/.test(s));
 assert.equal(seeds.length,60);
 const art=[29,43,28,17,15,29,34,23,36,17,16,18,24,16,17,29,17,18,20,46,36,39,27,37,30,43,36,27,43,46,39,27,31,6,27,37,39,20,31,40,39,31,38,19,6,39,43,36,16,29,23,46,17,31,1,6,15,46,16,27];
+const ratings=JSON.parse(read("growth-topics/ratings.json"));
 const adds=topics.map(()=>[]);
 seeds.forEach((s,i)=>{
  const [,title,d,rule]=s.split('|').map(v=>v.trim().replaceAll('**',''));
@@ -31,6 +32,7 @@ topics.forEach((name,t)=>{
   });
  }
  assert.equal(adds[t].length,quota[t]);
+ adds[t].forEach((row,k)=>{if(ratings[next+k])row[1]=ratings[next+k]});
  doc+='### '+name+(t<2?' (opt-in)':'')+'\n\n| ID | Difficulty | Focus | Earn when you complete this action |\n|---|---|---|---|\n';
  for(const [,d,title,rule,img] of adds[t]){
   assert(labels[d]&&title&&rule&&!/[<>&]/.test(rule)&&Number.isInteger(img)&&img>=0&&img<48,rule);

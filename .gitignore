@@ -16,3 +16,5 @@ Night-Arcade.html
 *.building
 screen-*.png
 android/out-06/
+android/out-07/
+.art-preview/

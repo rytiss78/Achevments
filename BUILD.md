@@ -1,6 +1,12 @@
-# Achevments 0.6
+# Achevments 0.7
 
-Achevments-0.6.apk is a locally signed prototype. Achevments.apk is the preserved 0.5 build. It runs the packaged app inside Android System WebView. Use Android 8 or later with an up-to-date System WebView. The app uses Internet permission for explicit public listing requests through an allowlisted HTTPS bridge. It has no location permission. WebView network loads remain disabled. A tap on Google Maps opens an external app to handle the search. Android storage is independent of the offline [HTML edition](Achevments.html). Clearing data or uninstalling can erase progress. Keep the local prototype signing key to install updates over this build. Use a separate production signing process for publication.
+Achevments-0.7.apk is a locally signed prototype. Achevments.apk is the preserved 0.5 build. It runs the packaged app inside Android System WebView. Use Android 8 or later with an up-to-date System WebView. The app uses Internet permission for explicit public listing requests through an allowlisted HTTPS bridge. It has no location permission. WebView network loads remain disabled. A tap on Google Maps opens an external app to handle the search. Android storage is independent of the offline [HTML edition](Achevments.html). Clearing data or uninstalling can erase progress. Keep the local prototype signing key to install updates over this build. Use a separate production signing process for publication.
+
+## Version 0.7 checks
+
+Version code 9 passed APK asset and signing checks and installed over 0.6 with calendar and notification permissions off. Offline Edge exercised source and packaged WebView assets including simulated calendar and reminder flows, backup rejection, restore and rollback. Browser checks cover five viewport sizes and opposing tilt for 51 scenes. Physical HDR with tilt, native file selection, actual reminder delivery and calendar writes remain unverified for this build.
+
+Run `node audit.cjs` to rebuild the tab-separated catalogue review. Similarity flags need human review. Run `node tests/discovery.cjs` for fixtures or append `--live` for public requests.
 
 ## Personal growth catalogue
 
@@ -12,7 +18,7 @@ The offline Edge run verified opt-in, counts, saved filters, disabling an active
 
 ## Controls
 
-Explore offers 70 places and 55 event ideas. Filter by type and difficulty, then use Google Maps to locate candidates. The Maps buttons search venues. Optional live downloads are separate from the built-in ideas. Pinning and completion share the same records across tabs. Tap the achievement title for its exact rule, Maps availability and past completion. Mark earned grants the dragon 20 XP. Collection rows expand to reveal actions. The header menu shows recent pins and topic preferences. Motion and HDR have no in-app switches. Previous settings for either are ignored. The focused scene responds to tilt on Android with a gravity sensor and to scroll or pointer movement elsewhere. On HDR-capable Android 14+ phones the focused artwork renders in a native view with an ink-only gain map. The source now requests Vivid (up to 4x) automatically. Actual headroom is display dependent. The HTML version and unsupported devices use SDR. These source changes are pending the next APK.
+Explore offers 70 places and 55 event ideas. Filter by type and difficulty, then use Google Maps to locate candidates. The Maps buttons search venues. Optional live downloads are separate from the built-in ideas. Pinning and completion share the same records across tabs. Tap the achievement title for its exact rule, Maps availability and past completion. Mark earned grants the dragon 10, 20, 30 or 40 XP by difficulty. Collection rows expand to reveal actions. The header menu shows recent pins and topic preferences. Motion and HDR have no in-app switches. Previous settings for either are ignored. The focused scene responds to tilt on Android with a gravity sensor and to scroll or pointer movement elsewhere. On HDR-capable Android 14+ phones the focused artwork renders in a native view with an ink-only gain map. The source now requests Vivid (up to 4x) automatically. Actual headroom is display dependent. The HTML version and unsupported devices use SDR. These source changes are pending the next APK.
 
 ## Rebuild on Windows
 
@@ -20,7 +26,7 @@ The Android launcher uses one enabled activity alias per dragon stage. Run `node
 
 Run `node check.cjs` and `node bundle.cjs` for the portable file. Use `./android/build.ps1` then `./android/verify.ps1` for Android. The build script accepts a Tools directory containing jdk17.0.21_1, build/android-15 and platform/android-35/android.jar. It generates an independent local development key on first use.
 
-For the desktop tests install dependencies with `npm install --ignore-scripts`. Run `node render-test.cjs` and `node render-test.cjs android/out-06/check/assets/Adventure.html` in a workspace with Edge installed. These tests run against disposable browser profiles with network access disabled. The screenshots use simulated progress. They do not verify an Android installation.
+For the desktop tests install dependencies with `npm install --ignore-scripts`. Run `node render-test.cjs` and `node render-test.cjs android/out-07/check/assets/Adventure.html` in a workspace with Edge installed. These tests run against disposable browser profiles with network access disabled. The screenshots use simulated progress. They do not verify an Android installation.
 
 Artwork lives in ink-studies. The scene sheets contain 48 square prints. The two copper dragon sheets contain 32 transparent forms. The woodcut controls use crops from Woodcut-final.png. The two embedded fonts have their licences next to the files. The older Python studies are not part of this build.
 
@@ -42,7 +48,7 @@ All 51 scenes use individual 1254 × 1254 originals. The original sheets are ret
 
 The portable HTML passed the full 51-scene test, including visible ink at both tilt extremes, gallery loading and Android asset selection using the simulated bridge. The gallery defers distant plates. The native renderer cancels obsolete image processing when focus changes. See the device measurements above.
 
-Edit depth-guides.json when a scene changes. Run node depth-build.cjs to trace the guides against the actual ink. It writes the layer boundaries into landscapes.js. Rebuild both targets. The native renderer gives each of three ink planes a separate transparent bitmap with a gain map. The browser uses matching SVG clip paths. The companion is attached to one plane per scene. Run node render-test.cjs android/out-06/check/assets/Adventure.html for packaged web assets and opposing tilt proofs.
+Edit depth-guides.json when a scene changes. Run node depth-build.cjs to trace the guides against the actual ink. It writes the layer boundaries into landscapes.js. Rebuild both targets. The native renderer gives each of three ink planes a separate transparent bitmap with a gain map. The browser uses matching SVG clip paths. The companion is attached to one plane per scene. Run node render-test.cjs android/out-07/check/assets/Adventure.html for packaged web assets and opposing tilt proofs.
 
 For a new high-resolution original, save ink-studies/print-ID.png using the zero-based scene ID. Use a square PNG of at least 1200 pixels per side. The target is 1536 pixels or higher. Adjust the depth guides and dragon perch to suit the composition, then run node depth-build.cjs. It samples only the tracing guide at reduced size. The full source is used for display.
 ## Reminder checks

@@ -3,7 +3,8 @@ const fs=require('node:fs');
 // A portable preview can be checked while subsequent prints are in production.
 // The default release test always requires every original on disk.
 const bundled=process.argv.includes('--snapshot');
-const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+i+'.png'));
+const count=require('./depth-guides.json').length;
+const required=Array.from({length:count},(_,i)=>fs.existsSync('ink-studies/print-'+i+'.png'));
 (async()=>{
  const browser=await chromium.launch({executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',headless:true});
  try {
@@ -12,7 +13,7 @@ const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+
  const errors=[];p.on('pageerror',e=>errors.push(String(e)));
  await p.goto(require('url').pathToFileURL(path.resolve(process.argv[2]||'Achevments.html')).href);
  await p.evaluate(()=>document.fonts.ready);
- const selected=await p.evaluate(()=>Array.from({length:51},(_,i)=>hdScenes.includes(i)));
+ const selected=await p.evaluate(()=>Array.from({length:depthCuts.length},(_,i)=>hdScenes.includes(i)));
  if(!bundled)assert.deepEqual(selected,required);
  console.log('HD scene count',selected.filter(Boolean).length);
  await p.evaluate(()=>{
@@ -121,7 +122,7 @@ const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+
  await p.locator('.gallery-mode button').last().click();
  assert.equal(await p.locator('.compact-list .record').count(),7);
  await p.locator('#shelves button').first().click();
- await p.locator('#search').fill('Locate a constellation');await p.locator('.record summary').click();await p.locator('.record summary').click();
+ await p.locator('#search').fill('Find a constellation and trace');await p.locator('.record summary').click();await p.locator('.record summary').click();
  await p.locator('.tabs button').first().click();
  await p.setViewportSize({width:320,height:640});
  await p.evaluate(()=>{state.earned=ids.slice(0,930);current=ids.reduce((a,b)=>heading(a).length>heading(b).length?a:b);render()});
@@ -190,7 +191,7 @@ const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+
  assert.equal(await p.locator('.record').count(),1);
  await p.locator('.record summary').click();
  await p.locator('.record .primary').click();
- assert(await p.evaluate(()=>state.earned.includes(1119)&&totalXP()===40));
+ assert(await p.evaluate(()=>state.earned.includes(1119)&&totalXP()===60));
  await p.evaluate(()=>{if($('reveal').open)$('reveal').close();act(1119,'active')});
  assert(await p.evaluate(()=>state.active.includes(1119)&&totalXP()===20));
  await p.evaluate(()=>{
@@ -282,7 +283,27 @@ const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+
  await p.waitForTimeout(1400);await snap('evolution');
  await p.evaluate(()=>finishBeat());
  console.log('Calendar, private share preview, sync payloads and celebration order passed');
- await p.setViewportSize({width:1200,height:1050});
+ await p.evaluate(()=>{
+  state.earned=[1,5,7];state.past=[7];state.active=[11];state.skipped=[];state.awards={5:20,1:20};
+  state.dates={1:'2024-02-29',5:'2024-03-01'};state.sync={id:'secret'};
+  state.listings={places:{city:'private-location'}};state.seen=[4,5];state.daily={'2024-03-01':[2121]};
+  openOptions();$('backupPanel').open=true;window.testSave=snapshot()
+ });
+ assert(await p.evaluate(()=>!testSave.includes('private-location')&&!testSave.includes('secret')));
+ await p.evaluate(()=>{
+  const broken=JSON.parse(testSave);broken.progress.earned=[-1];reviewBackup(JSON.stringify(broken));
+ });
+ assert.match(await p.locator('#backupStatus').innerText(),/Invalid/);
+ await p.evaluate(()=>{
+  state.earned=[];state.past=[];state.dates={};state.awards={};state.active=[];state.daily={};
+  reviewBackup(testSave)
+ });
+ await p.locator('#backupStatus .primary').click();
+ assert(await p.evaluate(()=>totalXP()===40&&state.daily['2024-03-01'][0]===2121&&state.active.includes(11)&&!state.sync));
+ await p.evaluate(()=>{openOptions();reviewBackup(localStorage.getItem(rollbackKey));restoreProgress()});
+ assert(await p.evaluate(()=>totalXP()===0&&state.earned.length===0));
+ console.log('Backup, validation, privacy, restore and rollback passed');
+ await p.setViewportSize({width:1200,height:150*Math.ceil(count/8)});
  await p.waitForTimeout(300);
  await p.evaluate(()=>{
   clearTimeout(focusTimer);pauseScene();
@@ -291,7 +312,7 @@ const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+
 
   const root=document.querySelector('#proof');
   root.style.cssText='display:grid;grid-template-columns:repeat(8,150px)';
-  root.innerHTML=Array.from({length:51},(_,i)=>scene(ids.find(id=>artFor(id)===i),true)).join('');
+  root.innerHTML=Array.from({length:depthCuts.length},(_,i)=>scene(ids.find(id=>artFor(id)===i),true)).join('');
   for(const el of root.children)el.style.cssText+=';margin:0;width:150px;height:150px';
  });
  const reports=[];
@@ -308,7 +329,7 @@ const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+
   })));
   const proof=require('pngjs').PNG.sync.read(await p.screenshot({path:'proof'+sign+'.png'}));
   // A positioned but missing print would otherwise pass the geometry test.
-  for(let id=0;id<51;id++){
+  for(let id=0;id<count;id++){
    const ox=(id%8)*150,oy=Math.floor(id/8)*150;
    let paper=0;
    for(let y=oy;y<oy+150;y++)for(let x=ox;x<ox+150;x++){
@@ -344,12 +365,12 @@ const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+
    }finally{syncInk(null,true);delete window.InkDisplay}
   },bundled?selected:required);
  }
- assert.equal(reports[0].length,51);
+ assert.equal(reports[0].length,count);
  reports[0].forEach((planes,id)=>planes.forEach((point,z)=>point.forEach((value,k)=>{
   const expected=144*2*[.022,.016][k]*[-.64,.18,1][z];
   assert(Math.abs(reports[1][id][z][k]-value-expected)<.15,'Travel mismatch '+[id,z,k])
  })));
- console.log('51 scenes passed opposing tilt and perch checks');
+ console.log(count,'scenes passed opposing tilt and perch checks');
  assert.deepEqual(errors,[]);
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

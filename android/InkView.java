@@ -30,7 +30,7 @@ final class InkView extends View {
     final class Bridge {
         @JavascriptInterface public void show(int seq,int tile,int rgb,boolean hd,String cuts){
             serial=seq;
-            if(tile<0 || tile>=51){
+            if(tile<0 || tile>=10000){
                 post(()->{if(seq==serial){art=null;mode(false);invalidate();}});
                 return;
             }
@@ -82,18 +82,18 @@ final class InkView extends View {
         }
         if(seq!=serial){image.recycle();return null;}
         int w=image.getWidth(),h=image.getHeight();
-        int[] pixels=new int[w*h],map=new int[w*h];
+        int[] pixels=new int[w*h];byte[] map=new byte[w*h];
         image.getPixels(pixels,0,w,0,0,w,h);
         image.recycle();
         for(int i=0;i<pixels.length;i++){
             if((i&65535)==0 && seq!=serial)return null;
-            if(!hd&&(tile==4||tile==5)&&i/w<11){pixels[i]=Color.BLACK;map[i]=Color.BLACK;continue;}
+            if(!hd&&(tile==4||tile==5)&&i/w<11){pixels[i]=Color.BLACK;map[i]=0;continue;}
             int p=pixels[i],r=Color.red(p),g=Color.green(p),b=Color.blue(p);
             float ink=r-g;
             pixels[i]=Color.rgb(channel(g,ink,Color.red(rgb)),channel(g,ink,Color.green(rgb)),channel(b,ink,Color.blue(rgb)));
             // White and black have no red excess and get exactly unit gain.
             int weight=Math.max(0,Math.min(255,(r-Math.max(g,b)-12)*3));
-            map[i]=Color.rgb(weight,weight,weight);
+            map[i]=(byte)weight;
         }
         return separate(seq,pixels,map,w,h,cuts);
     }
@@ -124,7 +124,7 @@ final class InkView extends View {
             }
         }
     }
-    private Bitmap[] separate(int seq,int[] pixels,int[] map,int w,int h,String cuts)throws Exception{
+    private Bitmap[] separate(int seq,int[] pixels,byte[] map,int w,int h,String cuts)throws Exception{
         org.json.JSONArray spec=new org.json.JSONArray(cuts);
         Region far=region(spec.getJSONArray(0),w,h),near=region(spec.getJSONArray(1),w,h);
         int[] visible=new int[3];
@@ -144,7 +144,7 @@ final class InkView extends View {
             if(visible[z]==0)throw new IllegalStateException("Plane has no ink");
             for(int i=0;i<depth.length;i++){
                 layer[i]=depth[i]==z?pixels[i]:0;
-                gain[i]=depth[i]==z?map[i]:0;
+                gain[i]=depth[i]==z?0xff000000|(map[i]&255)*0x010101:0;
             }
             if(seq!=serial)return null;
             result[z]=withGain(layer,gain,w,h);

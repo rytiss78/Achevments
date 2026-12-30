@@ -1,6 +1,6 @@
 const fs=require("fs"),assert=require("assert"),ui={},mem={};
 const document={querySelector:()=>null,querySelectorAll:()=>[],getElementById:id=>ui[id]??={style:{setProperty(k,v){this[k]=v}},close(){this.open=false},select(){},add(){},setAttribute(k,v){this[k]=v},showModal(){this.open=true},classList:{add(){},remove(){}}},addEventListener(){}},window={innerHeight:844,scrollTo(){}},localStorage={getItem:k=>mem[k],setItem:(k,v)=>mem[k]=v},Option=class{};
-const code=fs.readFileSync('catalogue.js','utf8')+fs.readFileSync('forms.js','utf8')+fs.readFileSync('dragon.js','utf8')+fs.readFileSync('landscapes.js','utf8')+fs.readFileSync('discovery.js','utf8')+fs.readFileSync('features.js','utf8')+fs.readFileSync('dashboard.js','utf8');
+const code=fs.readFileSync('catalogue.js','utf8')+fs.readFileSync('forms.js','utf8')+fs.readFileSync('dragon.js','utf8')+fs.readFileSync('landscapes.js','utf8')+fs.readFileSync('discovery.js','utf8')+fs.readFileSync('features.js','utf8')+fs.readFileSync('backup.js','utf8')+fs.readFileSync('dashboard.js','utf8');
 mem['fieldbook-adventure-1']=JSON.stringify({petName:'Old name',hdr:'off',motion:false,counts:{21:1}});
 eval(code+`
 for(let t=0;t<=1000;t+=50)assert.deepEqual(sampleTilt(3*Math.sin(t),2*Math.cos(t),t),[0,0]);
@@ -10,13 +10,21 @@ assert.deepEqual(sampleTilt(24,18,6010),[0,0]);
 console.log(names.slice(1).map((_,i)=>catalogue.filter(row=>row[1]==i+1).length));
 
 assert.equal(availableIds.length,1922);
+assert.deepEqual([0,2,4,1119].map(reward),[10,20,30,40]);
+{
+ const orig=state;
+ state={...state,earned:[0,1,2,3],past:[3]};
+ assert.equal(totalXP(),60);
+ state.awards={0:10,1:20,2:20,3:30};assert.equal(totalXP(),50);
+ state=orig
+}
 assert.equal(growthTopics.length,10);
 assert(!enabledTopic('Marriage and partnership')&&!enabledTopic('Parenting'));
 assert(!eligible().some(i=>i>=1120&&i<1320));
 state.topics={'Marriage and partnership':true,Parenting:true};refreshTopics();
-while(outings[current])draw();let first=current;act(current,'active');while(outings[current])draw();let second=current;act(current,'earned');
+while(outings[current]||reward(current)!==20)draw();let first=current;act(current,'active');while(outings[current]||reward(current)!==20)draw();let second=current;act(current,'earned');
 while(current>=0) draw();
-assert.equal(ids.length,2122);
+assert.equal(ids.length,2122);assert.deepEqual(catalogue.slice(2,5).map(r=>r[1]),[2,3,3]);
 assert.equal(new Set(state.seen).size,ids.length);assert.equal(state.seen.length,ids.length);again();assert(![first,second].includes(current));
 assert.equal(new Set(catalogue.map(r=>r[3].toLowerCase())).size,ids.length);
 for(const i of ids.slice(1000)){
@@ -46,16 +54,16 @@ assert.equal($('toast').textContent,'Completion undone · Saved to pins');
 }
 assert.equal(new Set(landscapes).size,4);
 assert.equal(new Set(browseOrder).size,ids.length);assert.equal(new Set(browseOrder.slice(0,5).map(i=>catalogue[i][0])).size,5);
-assert.equal(depthCuts.length,51);
-for(let n=0;n<51;n++){
+const sceneCount=JSON.parse(fs.readFileSync('depth-guides.json')).length;assert(sceneCount>=51);assert.equal(depthCuts.length,sceneCount);
+for(let n=0;n<sceneCount;n++){
  const [foot,distant,near]=depthCuts[n];
  assert([0,1,2].includes(foot));assert(distant.length&&near.length);
  const html=scene(ids.find(i=>artFor(i)===n));
  assert.equal((html.match(/class="plane z/g)||[]).length,3);
  assert(html.includes('class="companion z'+foot+'"'));
 }
-assert.equal(perches.length,51);for(const [x,y,scale] of perches){assert(x>20&&x<130&&y>65&&y<140&&scale>0&&scale<=1)}
-assert.equal(original.length,120);assert.equal(topics.length,44);assert.equal(new Set(ids.map(artFor)).size,51);
+assert.equal(perches.length,sceneCount);for(const [x,y,scale] of perches){assert(x>20&&x<130&&y>65&&y<140&&scale>0&&scale<=1)}
+assert.equal(original.length,120);assert.equal(topics.length,44);assert.equal(new Set(ids.map(artFor)).size,sceneCount);
 for(const id of ids){applyAccent(id);assert(palette.includes(accentFor(id)));assert.equal($('app').style['--accent'],accentFor(id));assert(scene(id).includes('spot'+spots[artFor(id)]+')'))}
 assert.equal(accentFor(5),'#ffda32');assert.equal(accentFor(7),'#28dcff');assert.equal(accentFor(104),'#c297ff');
 window.innerHeight=876;

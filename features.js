@@ -27,7 +27,7 @@ function celebrate(l,i){
  clearTimeout(timer);$('toast').textContent='';
  beat={l,i,s,old,next:s!==old};
  d.style.setProperty('--accent',accentFor(i));
- d.innerHTML='<small>+20 XP</small><h2 id="evolved">Level up</h2>'+scene(i,true,old)+
+ d.innerHTML='<small>+'+reward(i)+' XP</small><h2 id="evolved">Level up</h2>'+scene(i,true,old)+
  '<div class="roll"><span>LV '+(l-1)+'</span><span>LV '+l+'</span></div><div class="winbar"></div><button class="primary" onclick="advanceBeat()">'+(beat.next?'Next':'Continue')+'</button>'+(beat.next?'':shareButton(i));
  d.onclose=()=>{if(!d.open)finishBeat()};
  d.showModal();if(typeof window.addEventListener==='function')focusArt();

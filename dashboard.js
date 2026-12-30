@@ -57,6 +57,16 @@ function draw(){
   const age=Math.min(...pool.map(i=>recent.lastIndexOf(artFor(i))));
   pool=pool.filter(i=>recent.lastIndexOf(artFor(i))===age)
  }
+ // Rotate categories, recurring themes and difficulty without starving a narrow filter.
+ const recentIDs=state.seen.slice(-10);
+ const avoid=(key,n)=>{
+  const used=new Set(recentIDs.slice(-n).map(key));
+  const options=pool.filter(i=>!used.has(key(i)));
+  if(options.length)pool=options
+ };
+ avoid(i=>catalogue[i][0],4);
+ avoid(i=>catalogue[i][2],10);
+ if(!state.d&&recentIDs.length>=2&&catalogue[recentIDs.at(-1)][1]===catalogue[recentIDs.at(-2)][1])avoid(i=>catalogue[i][1],1);
  const fresh=pool.filter(i=>catalogue[i][0]!==state.last);
  if(fresh.length)pool=fresh;
  const contrast=pool.filter(i=>accentFor(i)!==state.lastAccent);
@@ -75,7 +85,11 @@ function show(i){
 }
 function level(total){let l=1,cost;while(total>=(cost=l<5?20+l*20:l<10?120:l<20?160:200)){total-=cost;l++}return [l,total,cost]}
 const thresholds=life.map(f=>f.level),stageAt=l=>thresholds.filter(t=>l>=t).length-1;
-const totalXP=()=>20*(state.earned.length-state.past.length)
+const reward=i=>10*catalogue[i][1];
+function totalXP(){
+ const past=new Set(state.past);
+ return state.earned.reduce((sum,id)=>sum+(past.has(id)?0:(state.awards?.[id]??20)),0)
+}
 function flash(message){$('toast').textContent=message;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',2900)}
 function act(i,mode){
  const old=level(totalXP())[0],past=mode==='past',undo=mode==='active'&&state.earned.includes(i);
@@ -85,16 +99,17 @@ function act(i,mode){
  }
  for(let k of ['active','earned','skipped','past'])state[k]=state[k].filter(j=>j!==i);
  delete state.dates[i];
+ if(state.awards)delete state.awards[i];
  if(past){state.past.push(i);mode='earned'}
  if(mode)state[mode].push(i);
- if(mode==='earned'&&!past)state.dates[i]=dateKey();
+ if(mode==='earned'&&!past){state.dates[i]=dateKey();(state.awards??={})[i]=reward(i)}
  if(i===current)current=-1;
  if(page===0&&current<0)draw();else {save();render()}
  if(past)return flash('Added to your history · 0 XP');
  if(mode==='earned'){
   let l=level(totalXP())[0];
   if(l>old)return celebrate(l,i);
-  else flash('Your dragon gained 20 XP'+(l>old?' · Level '+l:''));
+  else flash('Your dragon gained '+reward(i)+' XP'+(l>old?' · Level '+l:''));
   if(motionAllowed())$('xp').animate?.([{opacity:0.5},{opacity:1}],300)
  }else flash(undo?'Completion undone · Saved to pins':mode==='active'?'Pinned to Today':'Removed from pins')
 }
@@ -189,7 +204,7 @@ function logVisit(i,expected,delta){
 function outingActions(i){
  const [,goal,unit]=outings[i],n=visited(i);
  const complete=goal===1||n>=goal;
- const label=complete?'Done · +20 XP':'+1 '+unit;
+ const label=complete?'Done · +'+reward(i)+' XP':'+1 '+unit;
  const action=complete?"act("+i+",'earned')":'logVisit('+i+','+n+',1)';
  const progress=goal===1?'':'<div class="tally"><strong>'+n+' / '+goal+'</strong>'+(n?'<button class="back" onclick="logVisit('+i+','+n+',-1)">Undo last</button>':'')+'</div>';
  return progress+'<div class="outing-actions">'+nearby(i)+'<button onclick="'+action+'">'+label+'</button></div>'
@@ -230,7 +245,7 @@ function outingCard(i){
  const earned=state.earned.includes(i),active=state.active.includes(i);
  const toggle=earned?'':'<button class="save-outing" aria-pressed="'+active+'" onclick="act('+i+',\''+(active?'':'active')+'\')">'+icon('Pin')+(active?'Pinned':'Pin')+'</button>';
  const controls=earned?'<div class="line"><strong>✓ Earned</strong><button class="back" onclick="act('+i+',\'active\')">Undo completion</button></div>':outingActions(i);
- return '<article class="adventure">'+scene(i)+'<div class="line"><small>'+outingGroup[i]+' · '+names[difficulty]+(earned?'':' · +20 XP')+'</small>'+toggle+'</div><h2>'+rule+'</h2>'+controls+'</article>'
+ return '<article class="adventure">'+scene(i)+'<div class="line"><small>'+outingGroup[i]+' · '+names[difficulty]+(earned?'':' · +'+reward(i)+' XP')+'</small>'+toggle+'</div><h2>'+rule+'</h2>'+controls+'</article>'
 }
 function explore(){
  const choices=exploreOrder,all=eventMode?events:places;
@@ -266,12 +281,12 @@ function card(i,hero=false){
  const b=(m,t,cl='')=>'<button class="'+cl+'" onclick="act('+i+',\''+m+'\')">'+t+'</button>';
  const pin=b(active?'':'active',icon('Pin')+(active?'Unpin':'Pin'));
  const progress=outings[i]?.[1]>1&&visited(i)?' · '+visited(i)+' / '+outings[i][1]:'';
- const status=done?(state.past.includes(i)?'Past achievement':state.dates[i]||'Earned'):active?'Pinned'+progress:names[d]+progress;
+ const status=done?(state.past.includes(i)?'Past achievement':state.dates[i]||'Earned'):(active?'Pinned':names[d])+progress+' · +'+reward(i)+' XP';
  if(hero){
   const name=heading(i),size=name.length<=14?'short':name.length<=32?'medium':name.length<=54?'long':'longest';
   const tally=outings[i]?.[1]>1;
   const earn=tally?'<button class="primary" onclick="locate('+i+')">Log visits</button>':b('earned','Mark earned','primary');
-  return '<article class="hero">'+scene(i,true)+'<div class="caption"><h2 class="'+size+'"><button onclick="detailsFor('+i+')">'+name+'</button></h2><button class="reward" onclick="detailsFor('+i+')" aria-label="Details and history">+20 XP</button>'+(outings[i]?nearby(i):'')+'</div><div class="actions">'+earn+pin+'<button onclick="draw()">'+icon('Another')+'Another</button></div></article>'
+  return '<article class="hero">'+scene(i,true)+'<div class="caption"><h2 class="'+size+'"><button onclick="detailsFor('+i+')">'+name+'</button></h2><button class="reward" onclick="detailsFor('+i+')" aria-label="Details and history">+'+reward(i)+' XP</button>'+(outings[i]?nearby(i):'')+'</div><div class="actions">'+earn+pin+'<button onclick="draw()">'+icon('Another')+'Another</button></div></article>'
  }
  const actions=done?recordTools(i)+b('active','Undo completion'):(outings[i]?.[1]>1?'<button class="primary" onclick="locate('+i+')">Open in Explore</button>':b('earned','Mark earned','primary')+(outings[i]?'<button class="back" onclick="locate('+i+')">Open in Explore</button>':''))+pin+b('past','Already did this · 0 XP','history');
  return '<details class="record"'+(query===rule.toLowerCase()?' open':'')+'><summary>'+scene(i)+'<div><small>'+status+' · '+category+'</small><h2>'+heading(i)+'</h2></div></summary><p>'+rule+'</p><div class="line">'+actions+'</div></details>'
@@ -324,7 +339,7 @@ function today(){
  $('view').innerHTML=current>=0?card(current,true):'<article><h2>All caught up</h2><p>Try another difficulty or category.</p>'+(pool.length?'<button onclick="again()">Revisit seen suggestions</button>':'')+'</article>'
 }
 function openOptions(){
- projectLink();
+ projectLink();backupPanel();
  $('topics').innerHTML=growthTopics.map((c,i)=>'<button type="button" aria-pressed="'+enabledTopic(c)+'" onclick="toggleTopic('+i+',this)">'+c+'</button>').join('');
  const pins=state.active.slice(-3).reverse();
  $('pinned').innerHTML=pins.length?'<div class="line"><strong>Pinned</strong><button class="back" onclick="closeOptions();show(1)">All pins ›</button></div>'+pins.map(compact).join(''):'<strong>No pins yet</strong><p>Tap Pin on an achievement to find it here.</p>';

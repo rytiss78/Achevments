@@ -17,6 +17,8 @@ final class PublicListings {
         String path=u.getPath();
         switch(u.getHost()){
             case "en.wikipedia.org":return path.equals("/w/api.php")&&u.getQuery()!=null&&u.getQuery().startsWith("action=query&list=geosearch&gspage=");
+            case "data.cityofnewyork.us":return path.equals("/resource/w3wp-dpdi.json");
+            case "data.brisbane.qld.gov.au":return path.equals("/api/explore/v2.1/catalog/datasets/brisbane-city-council-events/records");
             case "api.hel.fi":return path.equals("/linkedevents/v1/event/");
             case "opendata.paris.fr":return path.equals("/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records");
             case "services1.arcgis.com":return path.matches("/usA3lHW20rGU6glp/ArcGIS/rest/services/renginiai_vilniuje_viesas/FeatureServer/[01]/query");
@@ -30,7 +32,7 @@ final class PublicListings {
         HttpsURLConnection c=(HttpsURLConnection)url.openConnection();
         c.setConnectTimeout(6000);c.setReadTimeout(10000);c.setUseCaches(false);
         c.setInstanceFollowRedirects(false);
-        c.setRequestProperty("User-Agent","Achevments/0.6 (https://github.com/rytiss78/Achevments)");
+        c.setRequestProperty("User-Agent","Achevments/0.7 (https://github.com/rytiss78/Achevments)");
         c.setRequestProperty("Accept","application/json");
         try{
             if(c.getResponseCode()!=200)throw new IOException();

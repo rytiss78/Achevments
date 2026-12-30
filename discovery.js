@@ -2,7 +2,9 @@
 const cityFeeds={
  Vilnius:['Vilnius municipality','Europe/Vilnius'],
  Helsinki:['Helsinki Linked Events','Europe/Helsinki'],
- Paris:['City of Paris · Paris Data','Europe/Paris']
+ Paris:['City of Paris · Paris Data','Europe/Paris'],
+ 'New York':['NYC Parks · NYC Open Data','America/New_York'],
+ Brisbane:['Brisbane City Council','Australia/Brisbane']
 };
 const municipal='https://services1.arcgis.com/usA3lHW20rGU6glp/ArcGIS/rest/services/renginiai_vilniuje_viesas/FeatureServer';
 const pendingPublic=new Map();
@@ -38,7 +40,27 @@ function eventRows(rows,now=Date.now()){
  }
  return [...unique.values()].sort((a,b)=>(a.start<now)-(b.start<now)||a.start-b.start).slice(0,30)
 }
+// NYC Parks publishes local wall-clock timestamps without an offset.
+function newYorkTime(local){
+ const ms=Date.parse(local+'Z');
+ if(!Number.isFinite(ms))return NaN;
+ const formatter=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hourCycle:'h23',hour:'2-digit',minute:'2-digit',second:'2-digit',year:'numeric',month:'2-digit',day:'2-digit'});
+ for(const hours of [4,5]){
+  const candidate=ms+hours*3600000;
+  const parts=Object.fromEntries(formatter.formatToParts(candidate).map(p=>[p.type,p.value]));
+  if(local.slice(0,19)===parts.year+'-'+parts.month+'-'+parts.day+'T'+parts.hour+':'+parts.minute+':'+parts.second)return candidate
+ }
+ return NaN
+}
 async function publicEvents(city,load=requestPublic){
+ if(city==='New York'){
+  const data=await load('https://data.cityofnewyork.us/resource/w3wp-dpdi.json?$limit=250&$order=starttime&$select=title,guid,location,parknames,starttime,endtime,coordinates');
+  return eventRows(data.filter(r=>r.location||r.parknames).map(r=>({id:r.guid,title:r.title,venue:r.location||r.parknames,map:r.coordinates,start:newYorkTime(r.starttime),end:newYorkTime(r.endtime)})))
+ }
+ if(city==='Brisbane'){
+  const data=await load('https://data.brisbane.qld.gov.au/api/explore/v2.1/catalog/datasets/brisbane-city-council-events/records?limit=50&where=start_datetime%3Enow()&order_by=start_datetime');
+  return eventRows(data.results.filter(r=>r.location&&!/cancelled/i.test(r.subject)).map(r=>({id:r.web_link,title:r.subject,venue:r.location,start:Date.parse(r.start_datetime),end:Date.parse(r.end_datetime)})))
+ }
  if(city==='Vilnius'){
   const schedule=await load('https://services1.arcgis.com/usA3lHW20rGU6glp/ArcGIS/rest/services/renginiai_vilniuje_viesas/FeatureServer/1/query?f=json&returnGeometry=false&where=RENGINIO_PABAIGA%3ECURRENT_TIMESTAMP&orderByFields=RENGINIO_PRADZIA&outFields=RENGINIO_GUID,RENGINIO_PRADZIA,RENGINIO_PABAIGA&resultRecordCount=100');
   const times=schedule.features.map(f=>f.attributes).filter(t=>/^[a-f0-9-]{36}$/i.test(t.RENGINIO_GUID));
@@ -67,6 +89,7 @@ async function publicEvents(city,load=requestPublic){
  })))
 }
 async function publicPlaces(city,load=requestPublic){
+ if(/^(new york|nyc)$/i.test(city))city='New York City';
  const data=await load('https://en.wikipedia.org/w/api.php?action=query&list=geosearch&gspage='+encodeURIComponent(city)+'&gsradius=10000&gslimit=100&format=json&origin=*');
  if(data.error?.code==='invalidtitle'||data.error?.code==='missingtitle')return [];
  const all=data.query?.geosearch;
@@ -83,7 +106,7 @@ function listingBody(){
  const type=eventMode?'events':'places',saved=state.listings?.[type];
  const rows=(saved?.rows||[]).filter(r=>!eventMode||r.end>Date.now());
  box.innerHTML='<form id="download"><div class="line">'+(eventMode?'<select id="city" aria-label="Event city">'+Object.keys(cityFeeds).map(c=>'<option>'+c+'</option>').join('')+'</select>':'<input id="city" aria-label="City" autocomplete="off" placeholder="City in English" maxlength="70" required>')+
- '<button class="primary" '+(listingBusy?'disabled':'')+'>'+(listingBusy?'Loading…':'Download')+'</button></div><p>'+(eventMode?'Only these three cities have live feeds. Your selected city’s public service receives the request.':'Wikipedia receives this city name to find landmarks within 10 km of its centre.')+' No GPS or progress is sent.</p></form><p id="feedMessage" role="status"></p>';
+ '<button class="primary" '+(listingBusy?'disabled':'')+'>'+(listingBusy?'Loading…':'Download')+'</button></div><p>'+(eventMode?'Choose one of five city feeds. Your selected city’s public service receives the request.':'Wikipedia receives this city name to find landmarks within 10 km of its centre.')+' No GPS or progress is sent.</p></form><p id="feedMessage" role="status"></p>';
  const input=$('city');
  if(!eventMode||Object.hasOwn(cityFeeds,listingCity||saved?.city))input.value=listingCity||saved?.city||'';
  $('download').onsubmit=e=>{e.preventDefault();downloadListings(input.value)};

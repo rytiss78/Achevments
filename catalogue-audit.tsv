@@ -1,0 +1,2123 @@
+ID	Category	Rating	Title	Completion rule	Review flags
+1	Movement	Easy	First kilometre	Run 1 km in one outing	-
+2	Movement	Medium	First 5K	Run 5 km in one outing	-
+3	Movement	Medium	Double digits	Run 10 km in one outing	-
+4	Movement	Hard	Half marathon	Finish a half marathon or log a single run of 21.0975 km or more	-
+5	Movement	Hard	Marathon	Finish a marathon or log a single run of 42.195 km or more	-
+6	Movement	Medium	On wheels	Cover 5 km in one outing by bike, wheelchair or adaptive cycle	-
+7	Movement	Medium	Trail day	Complete a marked nature trail of your choice	-
+8	Movement	Medium	Pool lengths	Swim 100 metres in one session	-
+9	Movement	Medium	Dance floor	Finish a dance class or learn one complete dance	-
+10	Movement	Medium	Ten outings	Log movement on ten different dates	-
+11	Independence	Medium	Theory passed	Pass a driving theory test	-
+12	Independence	Hard	Licensed driver	Receive a driving licence	-
+13	Independence	Hard	Two wheels	Earn a motorcycle licence or endorsement	-
+14	Independence	Hard	First car	Own or co-own a car for the first time	-
+15	Independence	Hard	Another licence	Earn a different licence, such as a boating licence	-
+16	Independence	Medium	My own keys	Move into your own rented, shared or owned home	-
+17	Independence	Easy	Solo ticket	Take a first solo trip on public transport	-
+18	Independence	Medium	Paperwork done	Submit an application you have been putting off	-
+19	Independence	Hard	New address	Complete a move to a different town	-
+20	Independence	Medium	Way home	Navigate a new route home independently	-
+21	Local discovery	Easy	New ground	Visit a local place for the first time	-
+22	Local discovery	Medium	Gallery trail	Visit three different art galleries	-
+23	Local discovery	Medium	Green circuit	Visit five different parks	-
+24	Local discovery	Medium	Local historian	Visit three different historic sites	-
+25	Local discovery	Medium	Beyond downtown	Explore three different neighbourhoods	-
+26	Local discovery	Medium	Local atlas	Visit 20 different places in one town	-
+27	Local discovery	Easy	Street canvas	Find five different public murals	-
+28	Local discovery	Medium	Shelf explorer	Visit two library branches	-
+29	Local discovery	Easy	Hidden in plain sight	Find a public plaque and learn what it commemorates	-
+30	Local discovery	Medium	Return ticket	Revisit one outdoor spot in two different seasons	-
+31	Events and culture	Medium	Live sound	Attend a live music performance	-
+32	Events and culture	Medium	Curtain call	See a play in person	-
+33	Events and culture	Medium	Festival day	Attend a festival	Similar to 386 / Check specificity
+34	Events and culture	Medium	At the market	Visit a local makers’ or farmers’ market	-
+35	Events and culture	Easy	Front row	Attend a public talk or reading	-
+36	Events and culture	Hard	A season out	Attend events on five different dates within 90 days	-
+37	Events and culture	Medium	Behind the scenes	Attend an open studio or public backstage tour	-
+38	Events and culture	Medium	Home crowd	Attend a local sporting event	-
+39	Events and culture	Medium	Big screen	Attend a community film screening	-
+40	Events and culture	Medium	New sound	Hear a music genre live for the first time	-
+41	Learning and creativity	Medium	Last page	Finish a book or audiobook	-
+42	Learning and creativity	Hard	Small library	Finish ten different books	-
+43	Learning and creativity	Easy	Made by hand	Finish a craft project	-
+44	Learning and creativity	Medium	In your own words	Complete a conversation in a language you are learning	-
+45	Learning and creativity	Hard	First edition	Finish an original story, song or short film	-
+46	Learning and creativity	Medium	Workbench	Attend a hands-on class	-
+47	Learning and creativity	Easy	First stitches	Knit or crochet a finished sample	-
+48	Learning and creativity	Medium	Cut and roll	Edit a short video with three shots	-
+49	Learning and creativity	Easy	Paper world	Fold an origami model	-
+50	Learning and creativity	Hard	One frame a week	Make a four-week photo diary with an entry in each week	-
+51	Home and money	Medium	House special	Cook a new dish from scratch	-
+52	Home and money	Hard	Recipe box	Cook ten different dishes	-
+53	Home and money	Easy	Fixed it	Repair a household item	-
+54	Home and money	Easy	Green thumb	Grow a plant from seed	-
+55	Home and money	Medium	Month mapped	Make a monthly budget	-
+56	Home and money	Medium	Saved for it	Meet a personal savings target without entering an amount	-
+57	Home and money	Easy	Second life	Repurpose something you would have discarded	-
+58	Home and money	Medium	Freezer hero	Make two future meals from one batch	-
+59	Home and money	Medium	Money map	Review one month of recurring expenses	-
+60	Home and money	Medium	Small harvest	Use something you grew in a meal	-
+61	People and community	Easy	Back in touch	Reconnect with someone after time apart	-
+62	People and community	Medium	Open table	Host a meal or picnic	-
+63	People and community	Easy	Helping hands	Complete a volunteer shift	-
+64	People and community	Hard	Regular helper	Volunteer on five distinct days	-
+65	People and community	Medium	Pass it on	Teach someone a skill	-
+66	People and community	Medium	Common ground	Go to a club or interest group meeting	-
+67	People and community	Medium	Their turn	Treat someone to a meal you prepared or arranged	-
+68	People and community	Medium	Neighbourly	Help a neighbour with a task they requested	-
+69	People and community	Medium	On the record	Record a family story with permission or write it from memory	-
+70	People and community	Medium	Local steward	Participate in an organised community clean-up	-
+71	Personal projects	Medium	First shift	Complete your first day at a new job	-
+72	Personal projects	Hard	Qualified	Earn a professional certificate	-
+73	Personal projects	Hard	Graduation	Complete a programme of study	-
+74	Personal projects	Hard	Shipped	Release a personal project	-
+75	Personal projects	Hard	On stage	Give a presentation to an audience	-
+76	Personal projects	Easy	Time capsule	Choose to record a reflection on seven distinct days, with no text required	-
+77	Personal projects	Medium	Back on track	Resume a project after at least a month away	-
+78	Personal projects	Medium	Draft zero	Finish a first draft of a personal project	-
+79	Personal projects	Medium	Show and tell	Share a work in progress and ask for feedback	-
+80	Personal projects	Medium	Take two	Finish a revision after receiving feedback	-
+81	Small victories	Easy	On the line	Make a call you have been putting off	-
+82	Small victories	Easy	Clear landing	Clear one cluttered surface	-
+83	Small victories	Easy	Out the door	Take the first step outside on a day you found it difficult	-
+84	Small victories	Easy	One less thing	Finish a task that has waited at least a week	-
+85	Small victories	Easy	A little help	Ask for help with a specific task	-
+86	Small victories	Easy	Room to say no	Decline an optional commitment to protect your time	-
+87	Small victories	Easy	Fresh sheets	Change the bedding after putting it off	-
+88	Small victories	Easy	Inbox relief	Answer a message you have been avoiding	-
+89	Small victories	Easy	Five minutes in	Spend five focused minutes starting a task that felt overwhelming	-
+90	Small victories	Easy	Try again	Try something again after a disappointing first attempt	-
+91	Side adventures	Medium	Treasure hunter	Find a geocache in an accessible public spot	-
+92	Side adventures	Medium	Sketch crawl	Sketch three different sights in one outing	-
+93	Side adventures	Easy	Colour hunt	Spot five objects in a colour chosen before leaving	-
+94	Side adventures	Medium	Solo showing	Go to a film by yourself	-
+95	Side adventures	Easy	Letter to tomorrow	Write a letter addressed to your future self	-
+96	Side adventures	Medium	Local alphabet	Find public signs starting with ten different letters	-
+97	Side adventures	Medium	Tiny critic	Watch and review three films with a shared theme	-
+98	Side adventures	Easy	Postcard home	Send a postcard from your own town	-
+99	Side adventures	Medium	Sound collector	Identify five different sounds during one quiet break	-
+100	Side adventures	Hard	Twelve detours	Complete twelve different self-chosen side quests in a rolling year	-
+101	Nature and travel	Easy	Morning light	Watch the sun clear the horizon from a spot you picked the night before	-
+102	Nature and travel	Easy	Last light	Watch a sunset from a new spot	-
+103	Nature and travel	Medium	Bird list	Identify five different local birds	-
+104	Nature and travel	Easy	Leaf detective	Identify three tree species in your neighbourhood	-
+105	Nature and travel	Medium	Night sky	Find a constellation and trace its main stars without a screen	-
+106	Nature and travel	Medium	Waterline	Visit a lake, river and seashore on separate outings	-
+107	Nature and travel	Medium	Day trip	Visit another town and return on the same day	-
+108	Nature and travel	Medium	Rail window	Travel between towns by train	-
+109	Nature and travel	Medium	Across the border	Visit another country for the first time	-
+110	Nature and travel	Hard	Four seasons	Observe the same place in all four seasons or four distinct local seasonal phases	-
+111	Practical skills	Easy	Button up	Sew a button back on	-
+112	Practical skills	Medium	Flat to rolling	Repair a bicycle puncture	-
+113	Practical skills	Medium	Map reader	Follow a paper map to a chosen landmark	-
+114	Practical skills	Easy	Backup made	Back up a personal file and test restoring it	-
+115	Practical skills	Hard	First aid ready	Complete a recognised first aid course	-
+116	Practical skills	Easy	In the oven	Bake a loaf of bread	-
+117	Practical skills	Medium	Useful knots	Learn and demonstrate three different knots	-
+118	Practical skills	Medium	Plain language	Explain a complicated topic in a one-page guide	-
+119	Practical skills	Easy	Tool time	Assemble a piece of furniture	-
+120	Practical skills	Hard	From scratch	Build a simple tool that solves a personal problem	-
+121	Movement	Easy	Walking	Walk a block without headphones	-
+122	Movement	Easy	Walking	Find a bench with a view	-
+123	Movement	Easy	Walking	Walk a route shaped like a letter	-
+124	Movement	Easy	Walking	Explore a different side street	-
+125	Movement	Easy	Walking	Take a short walk at dusk	-
+126	Movement	Medium	Walking	Complete a signed heritage walk	-
+127	Movement	Medium	Walking	Follow a canal between two bridges	-
+128	Movement	Medium	Walking	Walk to a destination usually reached by car	-
+129	Movement	Medium	Walking	Take a barefoot walk on clean sand	-
+130	Movement	Medium	Walking	Join a community walking group	-
+131	Movement	Hard	Walking	Walk a continuous 10 km route	-
+132	Movement	Hard	Walking	Complete a woodland sculpture trail	-
+133	Movement	Hard	Walking	Walk between two villages	-
+134	Movement	Hard	Walking	Finish a charity walk	-
+135	Movement	Hard	Walking	Follow an old railway path end to end	-
+136	Movement	Hard	Walking	Complete a multi-day walking holiday	-
+137	Movement	Hard	Walking	Walk the perimeter of a town in stages	-
+138	Movement	Epic	Walking	Finish an official long-distance footpath	-
+139	Movement	Hard	Walking	Lead a guided walk for visitors	-
+140	Movement	Epic	Walking	Walk 500 km across a year	-
+141	Movement	Easy	Games and sport	Hit a target with a beanbag	-
+142	Movement	Easy	Games and sport	Keep a balloon airborne for ten taps	-
+143	Movement	Easy	Games and sport	Play a round of catch	-
+144	Movement	Easy	Games and sport	Roll a ball through a homemade goal	-
+145	Movement	Easy	Games and sport	Invent a trick shot and land it	-
+146	Movement	Medium	Games and sport	Play a game of badminton	-
+147	Movement	Medium	Games and sport	Try a supervised climbing session	-
+148	Movement	Medium	Games and sport	Complete a round of disc golf	-
+149	Movement	Medium	Games and sport	Play table tennis with a friend	-
+150	Movement	Medium	Games and sport	Join a beginner skating lesson	-
+151	Movement	Hard	Games and sport	Finish a local doubles tournament	-
+152	Movement	Hard	Games and sport	Learn a tennis serve that lands in the box	-
+153	Movement	Hard	Games and sport	Complete a beginner fencing course	-
+154	Movement	Hard	Games and sport	Play in a community football match	-
+155	Movement	Hard	Games and sport	Join a recreational sports team	-
+156	Movement	Hard	Games and sport	Complete a league season	-
+157	Movement	Medium	Games and sport	Referee a community match	-
+158	Movement	Hard	Games and sport	Coach a beginner sports clinic	-
+159	Movement	Hard	Games and sport	Organise a neighbourhood sports day	-
+160	Movement	Hard	Games and sport	Compete in a regional sports event	-
+161	Movement	Easy	On the move	Learn a new dance step	-
+162	Movement	Easy	On the move	Try seated dancing to one song	-
+163	Movement	Easy	On the move	Mirror a partner’s movements	-
+164	Movement	Easy	On the move	Make a rhythm with footsteps	-
+165	Movement	Easy	On the move	Trace the alphabet with one hand in the air	-
+166	Movement	Medium	On the move	Attend a folk dance evening	-
+167	Movement	Medium	On the move	Learn to juggle two scarves	-
+168	Movement	Medium	On the move	Try a beginner yoga class	-
+169	Movement	Medium	On the move	Complete a guided mobility session	-
+170	Movement	Medium	On the move	Ride a cycle on a traffic-free path	-
+171	Movement	Hard	On the move	Perform a dance duet	-
+172	Movement	Hard	On the move	Learn a full line dance	-
+173	Movement	Hard	On the move	Juggle three balls for ten catches	-
+174	Movement	Hard	On the move	Cycle a 25 km route	-
+175	Movement	Medium	On the move	Take part in a group choreography workshop	-
+176	Movement	Hard	On the move	Perform in a public dance show	-
+177	Movement	Hard	On the move	Complete a supported cycling tour	-
+178	Movement	Hard	On the move	Choreograph a group performance	-
+179	Movement	Hard	On the move	Complete a 100 km cycling event	-
+180	Movement	Hard	On the move	Earn a dance qualification	-
+181	Movement	Easy	Water sports	Watch a rowing crew train	-
+182	Movement	Easy	Water sports	Visit a public swimming pool	-
+183	Movement	Easy	Water sports	Identify the flags at a staffed beach	-
+184	Movement	Easy	Water sports	Locate the rescue equipment at a waterfront	-
+185	Movement	Easy	Water sports	Try a beginner water exercise in a supervised pool	-
+186	Movement	Medium	Water sports	Join an aqua fitness class	-
+187	Movement	Medium	Water sports	Take a swimming lesson	-
+188	Movement	Medium	Water sports	Try a guided canoe session	-
+189	Movement	Medium	Water sports	Attend a sailing taster day	-
+190	Movement	Medium	Water sports	Join a supervised paddleboard lesson	-
+191	Movement	Hard	Water sports	Swim 500 metres in a pool session	Similar to 200
+192	Movement	Hard	Water sports	Finish a guided kayak tour	-
+193	Movement	Hard	Water sports	Learn a second swimming stroke	-
+194	Movement	Hard	Water sports	Join a dragon boat practice	-
+195	Movement	Hard	Water sports	Complete a pool skills assessment	-
+196	Movement	Hard	Water sports	Finish a certified lifesaving course	-
+197	Movement	Hard	Water sports	Complete an organised open water swim	-
+198	Movement	Hard	Water sports	Earn a sailing certificate	-
+199	Movement	Hard	Water sports	Compete in a rowing regatta	-
+200	Movement	Hard	Water sports	Swim 1500 metres in a pool session	Similar to 191
+201	Independence	Easy	Adult life	Find the expiry date on an ID	-
+202	Independence	Easy	Adult life	Set up a folder for important papers	-
+203	Independence	Easy	Adult life	Locate the nearest post office	-
+204	Independence	Easy	Adult life	Book an appointment independently	-
+205	Independence	Easy	Adult life	Update an outdated contact detail	-
+206	Independence	Medium	Adult life	Return an item through the post	-
+207	Independence	Medium	Adult life	Renew a library card	-
+208	Independence	Medium	Adult life	Request a copy of an official record	-
+209	Independence	Medium	Adult life	Reschedule an appointment yourself	-
+210	Independence	Medium	Adult life	Collect a parcel from a locker	-
+211	Independence	Hard	Adult life	Renew an expiring travel document	-
+212	Independence	Hard	Adult life	Complete a change of address checklist	-
+213	Independence	Hard	Adult life	Resolve an incorrect bill	-
+214	Independence	Hard	Adult life	Submit an annual tax return	-
+215	Independence	Hard	Adult life	Handle a service complaint to resolution	-
+216	Independence	Hard	Adult life	Manage every step of a house move	-
+217	Independence	Hard	Adult life	Arrange an accessible trip for a group	-
+218	Independence	Hard	Adult life	Complete a residency application process	-
+219	Independence	Hard	Adult life	Organise a family reunion across cities	-
+220	Independence	Hard	Adult life	Set up a household from an empty room	-
+221	Independence	Easy	Transport	Locate a bike parking area	-
+222	Independence	Easy	Transport	Find a transit timetable	-
+223	Independence	Easy	Transport	Identify a step-free station entrance	-
+224	Independence	Easy	Transport	Learn a new road sign	-
+225	Independence	Easy	Transport	Find a public transport connection to a park	-
+226	Independence	Medium	Transport	Transfer between two transit lines	-
+227	Independence	Medium	Transport	Buy a ticket from a station machine	-
+228	Independence	Medium	Transport	Ride a tram end to end	-
+229	Independence	Medium	Transport	Use a public bike hire service	-
+230	Independence	Medium	Transport	Reach a museum by bus	-
+231	Independence	Hard	Transport	Complete a professional driving lesson	-
+232	Independence	Hard	Transport	Navigate a new city using only transit	-
+233	Independence	Medium	Transport	Take an intercity coach alone	-
+234	Independence	Medium	Transport	Make a journey using three transport types	-
+235	Independence	Hard	Transport	Plan and test a car-free commute	-
+236	Independence	Hard	Transport	Pass a practical driving test	-
+237	Independence	Hard	Transport	Complete an advanced driving course	-
+238	Independence	Medium	Transport	Take a week-long car-free holiday	-
+239	Independence	Hard	Transport	Ride every line in a local transit system	-
+240	Independence	Epic	Transport	Earn a professional vehicle licence	-
+241	Independence	Easy	Self-reliance	Order something in person by yourself	-
+242	Independence	Easy	Self-reliance	Spend a coffee break alone outdoors	-
+243	Independence	Easy	Self-reliance	Ask a staff member for directions	-
+244	Independence	Easy	Self-reliance	Choose an outing without polling anyone	-
+245	Independence	Easy	Self-reliance	Identify a quiet public place to rest	-
+246	Independence	Medium	Self-reliance	Eat a restaurant meal alone	-
+247	Independence	Medium	Self-reliance	Go to a meetup without a companion	-
+248	Independence	Medium	Self-reliance	Book your own accommodation	Check specificity
+249	Independence	Medium	Self-reliance	Attend a class where you know nobody	-
+250	Independence	Medium	Self-reliance	Visit an exhibition solo	-
+251	Independence	Hard	Self-reliance	Take your first solo weekend away	-
+252	Independence	Hard	Self-reliance	Navigate an unfamiliar airport independently	-
+253	Independence	Hard	Self-reliance	Spend a full day out without using mobile data	-
+254	Independence	Hard	Self-reliance	Negotiate a service contract yourself	-
+255	Independence	Hard	Self-reliance	Give a short introduction to a room of strangers	-
+256	Independence	Epic	Self-reliance	Live independently for a year	-
+257	Independence	Hard	Self-reliance	Complete a solo trip abroad	-
+258	Independence	Hard	Self-reliance	Organise a month living in another city	-
+259	Independence	Epic	Self-reliance	Manage an entire renovation project	-
+260	Independence	Hard	Self-reliance	Coordinate a multi-stop family holiday	-
+261	Independence	Easy	Preparedness	Find a second exit from a familiar building	-
+262	Independence	Easy	Preparedness	Check a torch works	-
+263	Independence	Easy	Preparedness	Locate a public defibrillator	-
+264	Independence	Easy	Preparedness	Choose a meeting spot for lost companions	-
+265	Independence	Easy	Preparedness	Save a local utility contact	-
+266	Independence	Medium	Preparedness	Assemble a power-cut kit	-
+267	Independence	Medium	Preparedness	Create a printed emergency contact card	-
+268	Independence	Medium	Preparedness	Test a smoke alarm using its test button	-
+269	Independence	Medium	Preparedness	Inventory a household first aid kit	-
+270	Independence	Medium	Preparedness	Pack an overnight essentials bag	-
+271	Independence	Medium	Preparedness	Attend a community preparedness session	-
+272	Independence	Hard	Preparedness	Run a household evacuation drill	-
+273	Independence	Medium	Preparedness	Make a pet care handover plan	-
+274	Independence	Hard	Preparedness	Complete a workplace safety course	-
+275	Independence	Hard	Preparedness	Map a step-free route to a community shelter	-
+276	Independence	Hard	Preparedness	Earn a recognised emergency response qualification	-
+277	Independence	Hard	Preparedness	Coordinate an evacuation exercise at work	-
+278	Independence	Medium	Preparedness	Volunteer at a community resilience event	-
+279	Independence	Hard	Preparedness	Complete a supervised wilderness skills course	-
+280	Independence	Epic	Preparedness	Train as a volunteer emergency responder	-
+281	Local discovery	Easy	Architecture	Find a building with a date stone	-
+282	Local discovery	Easy	Architecture	Spot a round window	-
+283	Local discovery	Easy	Architecture	Find a decorative door knocker	-
+284	Local discovery	Easy	Architecture	Locate a carved animal on a building	-
+285	Local discovery	Easy	Architecture	Spot a roof with a weather vane	-
+286	Local discovery	Medium	Architecture	Find two architectural styles on one street	-
+287	Local discovery	Medium	Architecture	Visit a restored industrial building	-
+288	Local discovery	Medium	Architecture	Sketch a favourite doorway	-
+289	Local discovery	Medium	Architecture	Compare old and new buildings on one square	-
+290	Local discovery	Medium	Architecture	Find a building that changed its use	-
+291	Local discovery	Hard	Architecture	Complete an architecture open day tour	-
+292	Local discovery	Medium	Architecture	Map five surviving historic shopfronts	-
+293	Local discovery	Hard	Architecture	Trace the history of one building	-
+294	Local discovery	Medium	Architecture	Find examples of three bridge designs	-
+295	Local discovery	Hard	Architecture	Photograph one architect’s work in two districts	-
+296	Local discovery	Hard	Architecture	Produce an illustrated neighbourhood architecture guide	-
+297	Local discovery	Hard	Architecture	Visit ten publicly accessible historic interiors	-
+298	Local discovery	Hard	Architecture	Build a scale model of a local landmark	-
+299	Local discovery	Hard	Architecture	Host a public architecture walk	-
+300	Local discovery	Hard	Architecture	Document surviving buildings from five centuries	-
+301	Local discovery	Easy	City secrets	Find a public drinking fountain	-
+302	Local discovery	Easy	City secrets	Spot an old painted advertisement	-
+303	Local discovery	Easy	City secrets	Find a tiny public garden	-
+304	Local discovery	Easy	City secrets	Locate a street named after a person	-
+305	Local discovery	Easy	City secrets	Spot a mosaic in public space	-
+306	Local discovery	Medium	City secrets	Discover the origin of a street name	-
+307	Local discovery	Medium	City secrets	Find the oldest shop on a street	-
+308	Local discovery	Medium	City secrets	Visit a pedestrian passage you always pass	-
+309	Local discovery	Medium	City secrets	Locate a former city gate	-
+310	Local discovery	Medium	City secrets	Find a local landmark on an old map	-
+311	Local discovery	Hard	City secrets	Recreate a historic street photograph	-
+312	Local discovery	Hard	City secrets	Follow the route of a buried stream on public streets	-
+313	Local discovery	Medium	City secrets	Find five public clocks	-
+314	Local discovery	Hard	City secrets	Trace the former edge of town	-
+315	Local discovery	Hard	City secrets	Discover three places named after local legends	-
+316	Local discovery	Hard	City secrets	Build a public scavenger hunt for friends	-
+317	Local discovery	Hard	City secrets	Create an illustrated local history timeline	-
+318	Local discovery	Hard	City secrets	Visit every district in your town	-
+319	Local discovery	Hard	City secrets	Contribute a researched story to a local archive	-
+320	Local discovery	Hard	City secrets	Design and test a self-guided city tour	-
+321	Local discovery	Easy	Public spaces	Sit in a square you usually cross	-
+322	Local discovery	Easy	Public spaces	Find a public chess table	-
+323	Local discovery	Easy	Public spaces	Visit a community noticeboard	-
+324	Local discovery	Easy	Public spaces	Spot a free book exchange	-
+325	Local discovery	Easy	Public spaces	Find a small memorial garden	-
+326	Local discovery	Medium	Public spaces	Visit a community garden open day	-
+327	Local discovery	Medium	Public spaces	Play a game in a public square	-
+328	Local discovery	Medium	Public spaces	Explore a waterfront promenade	-
+329	Local discovery	Medium	Public spaces	Check out a community centre exhibition	-
+330	Local discovery	Medium	Public spaces	Find a quiet spot at a busy station	-
+331	Local discovery	Hard	Public spaces	Test a picnic route with accessible seating	-
+332	Local discovery	Medium	Public spaces	Visit five squares in one outing	-
+333	Local discovery	Hard	Public spaces	Use a public makerspace for a project	-
+334	Local discovery	Medium	Public spaces	Find a park with an outdoor performance	-
+335	Local discovery	Hard	Public spaces	Explore both banks of a city river	-
+336	Local discovery	Hard	Public spaces	Compile an accessibility guide to ten public spaces	-
+337	Local discovery	Epic	Public spaces	Adopt a community garden plot for a season	-
+338	Local discovery	Hard	Public spaces	Help install a public art project	-
+339	Local discovery	Hard	Public spaces	Organise a park activity with permission	-
+340	Local discovery	Hard	Public spaces	Create a free local play map for families	-
+341	Local discovery	Easy	Museums	Find a museum with a free day	-
+342	Local discovery	Easy	Museums	Look closely at one artwork for three minutes	-
+343	Local discovery	Easy	Museums	Find the oldest object in a display	-
+344	Local discovery	Easy	Museums	Spot an artist from your region	-
+345	Local discovery	Easy	Museums	Pick a favourite museum object	-
+346	Local discovery	Medium	Museums	Visit a transport museum	-
+347	Local discovery	Medium	Museums	Take an audio tour	-
+348	Local discovery	Medium	Museums	Try an interactive science exhibit	-
+349	Local discovery	Medium	Museums	Visit a small volunteer-run museum	-
+350	Local discovery	Medium	Museums	Ask a guide about an unusual exhibit	-
+351	Local discovery	Medium	Museums	Visit a museum after hours	-
+352	Local discovery	Medium	Museums	Attend a collection handling workshop	-
+353	Local discovery	Hard	Museums	Explore three museums on one theme	-
+354	Local discovery	Hard	Museums	Compare two exhibitions by the same artist	-
+355	Local discovery	Medium	Museums	Visit an outdoor heritage village	-
+356	Local discovery	Hard	Museums	Complete a regional museum passport	-
+357	Local discovery	Hard	Museums	Volunteer as a museum guide	-
+358	Local discovery	Medium	Museums	Contribute an item to a community exhibition	-
+359	Local discovery	Hard	Museums	Curate a small public display	-
+360	Local discovery	Hard	Museums	Visit museums in five different cities	-
+361	Events and culture	Easy	Live performance	Stop for a street performance	-
+362	Events and culture	Easy	Live performance	Find a free recital listing	-
+363	Events and culture	Easy	Live performance	Listen to a local artist’s recording	-
+364	Events and culture	Easy	Live performance	Spot a theatre poster	-
+365	Events and culture	Easy	Live performance	Look up the story behind a venue	-
+366	Events and culture	Medium	Live performance	Attend an open mic	-
+367	Events and culture	Medium	Live performance	See an outdoor play	-
+368	Events and culture	Medium	Live performance	Hear a choir perform	-
+369	Events and culture	Medium	Live performance	Attend a comedy show	-
+370	Events and culture	Medium	Live performance	Visit a poetry slam	-
+371	Events and culture	Hard	Live performance	Perform at an open mic	-
+372	Events and culture	Medium	Live performance	Attend a full opera	-
+373	Events and culture	Hard	Live performance	See a play in another language	-
+374	Events and culture	Medium	Live performance	Attend a recording of a live show	-
+375	Events and culture	Hard	Live performance	Join a community theatre workshop	-
+376	Events and culture	Hard	Live performance	Act in a staged production	-
+377	Events and culture	Epic	Live performance	Produce a live showcase	-
+378	Events and culture	Epic	Live performance	Complete a choir concert season	-
+379	Events and culture	Hard	Live performance	Perform an original comedy set	-
+380	Events and culture	Epic	Live performance	Direct a short play	-
+381	Events and culture	Easy	Local festivals	Find a seasonal fair	-
+382	Events and culture	Easy	Local festivals	Watch a parade	Check specificity
+383	Events and culture	Easy	Local festivals	See a public light installation	-
+384	Events and culture	Easy	Local festivals	Visit a festival information stand	-
+385	Events and culture	Easy	Local festivals	Learn the origin of a holiday	-
+386	Events and culture	Medium	Local festivals	Attend a kite festival	Similar to 33
+387	Events and culture	Medium	Local festivals	Visit a flower show	-
+388	Events and culture	Medium	Local festivals	Watch a cultural dance demonstration	-
+389	Events and culture	Medium	Local festivals	Attend a lantern parade	-
+390	Events and culture	Medium	Local festivals	Try a regional food festival	-
+391	Events and culture	Hard	Local festivals	Attend a multi-day arts festival	-
+392	Events and culture	Hard	Local festivals	Volunteer at a film festival	-
+393	Events and culture	Hard	Local festivals	Join a parade as a participant	-
+394	Events and culture	Hard	Local festivals	Enter a local produce contest	-
+395	Events and culture	Hard	Local festivals	Help decorate a festival float	-
+396	Events and culture	Epic	Local festivals	Organise a neighbourhood festival	-
+397	Events and culture	Hard	Local festivals	Run a festival stall	-
+398	Events and culture	Hard	Local festivals	Coordinate a festival volunteer team	-
+399	Events and culture	Hard	Local festivals	Design a parade costume from scratch	-
+400	Events and culture	Hard	Local festivals	Present a workshop at a festival	-
+401	Events and culture	Easy	Community events	Find a free lunchtime event	-
+402	Events and culture	Easy	Community events	Visit a charity sale	-
+403	Events and culture	Easy	Community events	Watch a public demonstration of a craft	-
+404	Events and culture	Easy	Community events	Sign up for a neighbourhood event	-
+405	Events and culture	Easy	Community events	Learn about a local cause at a stall	-
+406	Events and culture	Medium	Community events	Attend a town hall meeting	-
+407	Events and culture	Medium	Community events	Visit an exchange market	-
+408	Events and culture	Medium	Community events	Join a public quiz	-
+409	Events and culture	Medium	Community events	Go to a repair café	-
+410	Events and culture	Medium	Community events	Try a board game evening	-
+411	Events and culture	Hard	Community events	Host a neighbourhood swap	-
+412	Events and culture	Medium	Community events	Attend a local conference	-
+413	Events and culture	Hard	Community events	Participate in a community design session	-
+414	Events and culture	Hard	Community events	Help run a charity auction	-
+415	Events and culture	Hard	Community events	Join a civic discussion panel	-
+416	Events and culture	Hard	Community events	Coordinate a fundraiser	Check specificity
+417	Events and culture	Hard	Community events	Moderate a public debate	-
+418	Events and culture	Hard	Community events	Host a community awards night	-
+419	Events and culture	Hard	Community events	Organise a recurring games club	-
+420	Events and culture	Hard	Community events	Run a conference session	-
+421	Events and culture	Easy	Film culture	Watch a silent short	-
+422	Events and culture	Easy	Film culture	Identify a filming location	-
+423	Events and culture	Easy	Film culture	Watch an animated short	-
+424	Events and culture	Easy	Film culture	Stay through the end credits	-
+425	Events and culture	Easy	Film culture	Find an early film by a favourite director	-
+426	Events and culture	Medium	Film culture	See a local documentary	-
+427	Events and culture	Medium	Film culture	Watch a subtitled film	-
+428	Events and culture	Medium	Film culture	Try an outdoor cinema	-
+429	Events and culture	Medium	Film culture	Compare two versions of one scene	-
+430	Events and culture	Medium	Film culture	Attend a student film screening	-
+431	Events and culture	Hard	Film culture	Join a film discussion group	-
+432	Events and culture	Medium	Film culture	Attend a director Q&A	-
+433	Events and culture	Hard	Film culture	Watch films from five countries	-
+434	Events and culture	Hard	Film culture	Complete a director retrospective	-
+435	Events and culture	Medium	Film culture	Host a themed double feature	-
+436	Events and culture	Hard	Film culture	Submit a short to a festival	-
+437	Events and culture	Hard	Film culture	Make a documentary about a local place	-
+438	Events and culture	Hard	Film culture	Score an original silent short	-
+439	Events and culture	Hard	Film culture	Organise a public screening with permission	-
+440	Events and culture	Hard	Film culture	Complete a weekend filmmaking challenge	-
+441	Learning and creativity	Easy	Art	Draw an object without lifting the pen	-
+442	Learning and creativity	Easy	Art	Make a leaf rubbing	-
+443	Learning and creativity	Easy	Art	Sketch your hand holding an everyday object	-
+444	Learning and creativity	Easy	Art	Mix a favourite colour	-
+445	Learning and creativity	Easy	Art	Doodle with your other hand	-
+446	Learning and creativity	Medium	Art	Paint a sunset with just three colours	-
+447	Learning and creativity	Medium	Art	Make a paper collage	-
+448	Learning and creativity	Medium	Art	Draw a room in perspective	-
+449	Learning and creativity	Medium	Art	Create a self portrait	-
+450	Learning and creativity	Medium	Art	Carve a stamp from an eraser	-
+451	Learning and creativity	Hard	Art	Complete a ten-page sketchbook	-
+452	Learning and creativity	Hard	Art	Paint a landscape outdoors	-
+453	Learning and creativity	Hard	Art	Create a three-panel comic	-
+454	Learning and creativity	Hard	Art	Make a portrait as a gift	-
+455	Learning and creativity	Hard	Art	Learn to draw a moving subject	-
+456	Learning and creativity	Hard	Art	Exhibit an original painting	-
+457	Learning and creativity	Epic	Art	Complete a themed series of twelve illustrations	-
+458	Learning and creativity	Hard	Art	Illustrate a children’s story	-
+459	Learning and creativity	Hard	Art	Create a commissioned artwork	-
+460	Learning and creativity	Epic	Art	Paint an approved mural	-
+461	Learning and creativity	Easy	Music	Clap a rhythm back to someone	-
+462	Learning and creativity	Easy	Music	Identify three instruments by sound	-
+463	Learning and creativity	Easy	Music	Hum a made-up tune	-
+464	Learning and creativity	Easy	Music	Discover a local band	-
+465	Learning and creativity	Easy	Music	Create a body percussion beat	-
+466	Learning and creativity	Medium	Music	Learn a basic chord	-
+467	Learning and creativity	Medium	Music	Play an instrument with a friend	-
+468	Learning and creativity	Medium	Music	Record a homemade percussion loop	-
+469	Learning and creativity	Medium	Music	Try a choir rehearsal	-
+470	Learning and creativity	Medium	Music	Sing at karaoke	Check specificity
+471	Learning and creativity	Hard	Music	Play a complete piece from memory	-
+472	Learning and creativity	Hard	Music	Build a playable instrument	-
+473	Learning and creativity	Hard	Music	Create an original instrumental track	-
+474	Learning and creativity	Hard	Music	Record a vocal harmony	-
+475	Learning and creativity	Hard	Music	Learn to read a simple score	-
+476	Learning and creativity	Epic	Music	Record an original EP	-
+477	Learning and creativity	Hard	Music	Lead an ensemble rehearsal	-
+478	Learning and creativity	Epic	Music	Perform a solo recital	-
+479	Learning and creativity	Hard	Music	Compose for a short film	-
+480	Learning and creativity	Epic	Music	Build a working electronic instrument	-
+481	Learning and creativity	Easy	Language	Learn a greeting in a new language	-
+482	Learning and creativity	Easy	Language	Say your name in sign language	-
+483	Learning and creativity	Easy	Language	Learn to count to ten in another language	-
+484	Learning and creativity	Easy	Language	Identify a borrowed word	-
+485	Learning and creativity	Easy	Language	Master a tongue twister	-
+486	Learning and creativity	Medium	Language	Order a meal in another language	-
+487	Learning and creativity	Medium	Language	Label a room in a language you study	-
+488	Learning and creativity	Medium	Language	Learn a short signed introduction	-
+489	Learning and creativity	Medium	Language	Translate a postcard and check the greeting with a fluent speaker	-
+490	Learning and creativity	Medium	Language	Explain a local idiom to a visitor	-
+491	Learning and creativity	Hard	Language	Give directions in another language	-
+492	Learning and creativity	Hard	Language	Join a language exchange	-
+493	Learning and creativity	Hard	Language	Watch a whole film without translated subtitles	-
+494	Learning and creativity	Hard	Language	Write a letter in a second language	-
+495	Learning and creativity	Hard	Language	Hold a ten-minute signed conversation	-
+496	Learning and creativity	Hard	Language	Earn a language certificate	-
+497	Learning and creativity	Hard	Language	Present a talk in a second language	-
+498	Learning and creativity	Hard	Language	Translate an original short story	-
+499	Learning and creativity	Hard	Language	Complete a language immersion course	-
+500	Learning and creativity	Hard	Language	Conduct an interview in another language	-
+501	Learning and creativity	Easy	Photography	Photograph a reflection that turns a familiar street upside down	-
+502	Learning and creativity	Easy	Photography	Photograph a silhouette that someone can recognise by its outline	-
+503	Learning and creativity	Easy	Photography	Find a natural frame for a picture	-
+504	Learning and creativity	Easy	Photography	Take a close-up of a texture	-
+505	Learning and creativity	Easy	Photography	Photograph a shadow pattern	-
+506	Learning and creativity	Medium	Photography	Make a photo triptych	-
+507	Learning and creativity	Medium	Photography	Photograph the same street at dawn and dusk	-
+508	Learning and creativity	Medium	Photography	Take a portrait with permission	-
+509	Learning and creativity	Medium	Photography	Capture motion blur deliberately	-
+510	Learning and creativity	Medium	Photography	Make a monochrome photo set	-
+511	Learning and creativity	Hard	Photography	Create a stop-motion scene	-
+512	Learning and creativity	Hard	Photography	Shoot a time-lapse of changing light	-
+513	Learning and creativity	Hard	Photography	Print and frame an original photo	-
+514	Learning and creativity	Hard	Photography	Tell a story in five pictures	-
+515	Learning and creativity	Hard	Photography	Recreate a childhood photo	-
+516	Learning and creativity	Epic	Photography	Publish a photo book	-
+517	Learning and creativity	Hard	Photography	Exhibit a photo series	-
+518	Learning and creativity	Medium	Photography	Document an event with permission	-
+519	Learning and creativity	Epic	Photography	Create a year-long portrait project	-
+520	Learning and creativity	Medium	Photography	Enter a photography exhibition	-
+521	Home and money	Easy	Cooking	Make a salad dressing	-
+522	Home and money	Easy	Cooking	Try an unfamiliar fruit	-
+523	Home and money	Easy	Cooking	Prepare a colourful breakfast	-
+524	Home and money	Easy	Cooking	Make a snack with three ingredients	-
+525	Home and money	Easy	Cooking	Taste a new herb	-
+526	Home and money	Medium	Cooking	Make soup from pantry staples	-
+527	Home and money	Medium	Cooking	Cook a one-pan dinner	-
+528	Home and money	Medium	Cooking	Prepare fresh salsa	-
+529	Home and money	Medium	Cooking	Use leftovers in a new meal	-
+530	Home and money	Medium	Cooking	Make pancakes from scratch	-
+531	Home and money	Hard	Cooking	Prepare homemade pasta	-
+532	Home and money	Hard	Cooking	Cook an unfamiliar regional dish	-
+533	Home and money	Hard	Cooking	Make a complete picnic for friends	-
+534	Home and money	Hard	Cooking	Bake a celebration cake	-
+535	Home and money	Hard	Cooking	Cook a meal using only seasonal produce	-
+536	Home and money	Hard	Cooking	Serve a three-course dinner for six	-
+537	Home and money	Hard	Cooking	Compile a tested family cookbook	-
+538	Home and money	Hard	Cooking	Cater a community gathering	-
+539	Home and money	Hard	Cooking	Master hand-pulled noodles	-
+540	Home and money	Hard	Cooking	Host a five-dish tasting evening	-
+541	Home and money	Easy	Home organisation	Sort a junk drawer	-
+542	Home and money	Easy	Home organisation	Match loose socks	-
+543	Home and money	Easy	Home organisation	Clear an entryway so the door opens fully and every pair of shoes has a home	-
+544	Home and money	Easy	Home organisation	Give keys a permanent home	-
+545	Home and money	Easy	Home organisation	Label a storage box	-
+546	Home and money	Medium	Home organisation	Donate unused clothes	-
+547	Home and money	Medium	Home organisation	Reorganise a pantry so the oldest food is easiest to reach	-
+548	Home and money	Medium	Home organisation	Sort a box of keepsakes	-
+549	Home and money	Medium	Home organisation	Set up a charging station	-
+550	Home and money	Medium	Home organisation	Organise tools by purpose	-
+551	Home and money	Hard	Home organisation	Create a home inventory	-
+552	Home and money	Hard	Home organisation	Rearrange a room for better access	-
+553	Home and money	Hard	Home organisation	Digitise a family photo box	-
+554	Home and money	Hard	Home organisation	Clear a storage cupboard completely	-
+555	Home and money	Hard	Home organisation	Run a household donation drive	-
+556	Home and money	Hard	Home organisation	Transform a spare room into a workspace	-
+557	Home and money	Hard	Home organisation	Restore an unusable storage area	-
+558	Home and money	Hard	Home organisation	Build a fitted storage system	-
+559	Home and money	Hard	Home organisation	Organise an entire house clearance	-
+560	Home and money	Hard	Home organisation	Complete a room makeover using reclaimed materials	-
+561	Home and money	Easy	Gardening	Identify a houseplant and check how much light it needs	-
+562	Home and money	Easy	Gardening	Check a pot for drainage	-
+563	Home and money	Easy	Gardening	Spot new growth on a plant	-
+564	Home and money	Easy	Gardening	Collect fallen leaves for mulch	-
+565	Home and money	Easy	Gardening	Find a pollinator visiting a flower	-
+566	Home and money	Medium	Gardening	Repot a plant	Check specificity
+567	Home and money	Medium	Gardening	Start a windowsill herb pot	-
+568	Home and money	Medium	Gardening	Share a plant cutting	-
+569	Home and money	Medium	Gardening	Plant a locally native flower	-
+570	Home and money	Medium	Gardening	Create a watering calendar	-
+571	Home and money	Hard	Gardening	Grow a cutting until it roots	-
+572	Home and money	Hard	Gardening	Build a compost bin	-
+573	Home and money	Hard	Gardening	Grow tomatoes to harvest	-
+574	Home and money	Hard	Gardening	Create a container garden	-
+575	Home and money	Hard	Gardening	Make a pollinator planter	-
+576	Home and money	Epic	Gardening	Harvest produce across three seasons	-
+577	Home and money	Epic	Gardening	Grow a tree from seed to sapling	-
+578	Home and money	Medium	Gardening	Build and plant a raised bed	-
+579	Home and money	Hard	Gardening	Create a wildlife-friendly garden	-
+580	Home and money	Medium	Gardening	Raise enough seedlings for a plant swap	-
+581	Home and money	Easy	Money skills	Compare unit prices on two products	-
+582	Home and money	Easy	Money skills	Locate an unused subscription	-
+583	Home and money	Easy	Money skills	Check a receipt for errors	-
+584	Home and money	Easy	Money skills	Name a free alternative to a paid activity	-
+585	Home and money	Easy	Money skills	Choose a saving goal	-
+586	Home and money	Medium	Money skills	Make a price comparison for a weekly shop	-
+587	Home and money	Medium	Money skills	Sell an unused item	-
+588	Home and money	Medium	Money skills	Plan a no-spend outing and take it	-
+589	Home and money	Medium	Money skills	Create a bill calendar	-
+590	Home and money	Medium	Money skills	Make a list before shopping and stick to it	-
+591	Home and money	Hard	Money skills	Track a full month of expenses	-
+592	Home and money	Hard	Money skills	Plan a trip within a fixed budget	-
+593	Home and money	Hard	Money skills	Compare actual spending with a monthly plan	-
+594	Home and money	Hard	Money skills	Set up a system for annual expenses	-
+595	Home and money	Hard	Money skills	Repair an item instead of replacing it	-
+596	Home and money	Hard	Money skills	Save for a large personal purchase	-
+597	Home and money	Epic	Money skills	Complete a year of monthly budget reviews	-
+598	Home and money	Hard	Money skills	Organise a community sale	-
+599	Home and money	Hard	Money skills	Fund a group project with a shared budget	-
+600	Home and money	Hard	Money skills	Build a working household budget calculator	-
+601	People and community	Easy	Friendship	Send a genuine thank you	-
+602	People and community	Easy	Friendship	Share a favourite memory	-
+603	People and community	Easy	Friendship	Ask a friend about their hobby	-
+604	People and community	Easy	Friendship	Send a voice greeting	-
+605	People and community	Easy	Friendship	Tell someone what you admire about them	-
+606	People and community	Medium	Friendship	Invite a friend on a walk	-
+607	People and community	Medium	Friendship	Make a handmade birthday card	-
+608	People and community	Medium	Friendship	Arrange a long-distance game night	-
+609	People and community	Medium	Friendship	Swap book recommendations	-
+610	People and community	Medium	Friendship	Cook together with a friend	-
+611	People and community	Hard	Friendship	Plan a surprise gathering	-
+612	People and community	Hard	Friendship	Make a friendship scrapbook	-
+613	People and community	Hard	Friendship	Reconnect three old classmates	-
+614	People and community	Hard	Friendship	Host a skills exchange	-
+615	People and community	Hard	Friendship	Help a friend move	-
+616	People and community	Hard	Friendship	Organise a friends’ retreat	-
+617	People and community	Epic	Friendship	Create a shared annual tradition twice	-
+618	People and community	Hard	Friendship	Make a collaborative short film with friends	-
+619	People and community	Medium	Friendship	Complete a team challenge where each person handles a different part	-
+620	People and community	Hard	Friendship	Coordinate a reunion after five years	-
+621	People and community	Easy	Kindness	Leave a positive review for a small business	-
+622	People and community	Easy	Kindness	Return a stray shopping cart	-
+623	People and community	Easy	Kindness	Pick up a piece of clean litter	-
+624	People and community	Easy	Kindness	Thank a public service worker	-
+625	People and community	Easy	Kindness	Offer someone your seat	-
+626	People and community	Medium	Kindness	Donate books to a community shelf	-
+627	People and community	Medium	Kindness	Give away a useful item locally	-
+628	People and community	Medium	Kindness	Write a thank-you letter to a mentor	-
+629	People and community	Medium	Kindness	Deliver a homemade meal by arrangement	-
+630	People and community	Medium	Kindness	Offer to run an errand	-
+631	People and community	Hard	Kindness	Help a newcomer complete their first task independently	-
+632	People and community	Hard	Kindness	Organise a care package	-
+633	People and community	Hard	Kindness	Volunteer at an animal shelter	-
+634	People and community	Hard	Kindness	Help someone learn a device	-
+635	People and community	Hard	Kindness	Join a food collection drive	-
+636	People and community	Epic	Kindness	Complete a mentoring programme	-
+637	People and community	Hard	Kindness	Set up a community book exchange	-
+638	People and community	Medium	Kindness	Lead a volunteer shift	-
+639	People and community	Hard	Kindness	Coordinate a donation campaign	-
+640	People and community	Epic	Kindness	Support a local cause for a year	-
+641	People and community	Easy	Family	Ask about a childhood game	-
+642	People and community	Easy	Family	Find an old family photograph	-
+643	People and community	Easy	Family	Share a favourite family saying	-
+644	People and community	Easy	Family	Learn the origin of a name	-
+645	People and community	Easy	Family	Tell a childhood story	-
+646	People and community	Medium	Family	Recreate a family recipe	-
+647	People and community	Medium	Family	Call a relative on their birthday	-
+648	People and community	Medium	Family	Make a family quiz	-
+649	People and community	Medium	Family	Plan an intergenerational outing	-
+650	People and community	Medium	Family	Teach someone a childhood game	-
+651	People and community	Hard	Family	Build a three-generation family tree	-
+652	People and community	Hard	Family	Restore a damaged photo digitally	-
+653	People and community	Hard	Family	Record a family cooking demonstration with consent	-
+654	People and community	Hard	Family	Create a family time capsule	-
+655	People and community	Hard	Family	Organise a family sports afternoon	-
+656	People and community	Epic	Family	Publish a private family history book	-
+657	People and community	Hard	Family	Digitise a family video archive	-
+658	People and community	Hard	Family	Plan a heritage trip with relatives	-
+659	People and community	Hard	Family	Organise a multi-generation portrait session	-
+660	People and community	Hard	Family	Recreate a family celebration from another decade	-
+661	People and community	Easy	Conversation	Ask an open-ended question	-
+662	People and community	Easy	Conversation	Introduce two people	-
+663	People and community	Easy	Conversation	Learn how to pronounce someone’s name	-
+664	People and community	Easy	Conversation	Listen until someone finishes an entire story	-
+665	People and community	Easy	Conversation	Give a specific compliment	-
+666	People and community	Medium	Conversation	Start a conversation at a club	-
+667	People and community	Medium	Conversation	Ask for constructive criticism	-
+668	People and community	Medium	Conversation	Tell a story without looking at your phone	-
+669	People and community	Medium	Conversation	Practice a job interview with a friend	-
+670	People and community	Medium	Conversation	Explain a hobby to a beginner	-
+671	People and community	Hard	Conversation	Lead a group discussion	-
+672	People and community	Hard	Conversation	Interview a local artist with consent	-
+673	People and community	Hard	Conversation	Give a toast	Check specificity
+674	People and community	Hard	Conversation	Facilitate a team decision	-
+675	People and community	Hard	Conversation	Discuss a disagreement and agree on a next step	-
+676	People and community	Hard	Conversation	Host a panel interview	-
+677	People and community	Hard	Conversation	Run an inclusive workshop	-
+678	People and community	Hard	Conversation	Give a wedding speech	-
+679	People and community	Hard	Conversation	Lead a public storytelling event	-
+680	People and community	Hard	Conversation	Complete a public speaking course	-
+681	Personal projects	Easy	Career	List three transferable skills	-
+682	Personal projects	Easy	Career	Rewrite one CV bullet	-
+683	Personal projects	Easy	Career	Find a role you had never heard of	-
+684	Personal projects	Easy	Career	Choose a professional role model	-
+685	Personal projects	Easy	Career	Identify a skill gap	-
+686	Personal projects	Medium	Career	Update a CV	Check specificity
+687	Personal projects	Medium	Career	Write a tailored cover letter	-
+688	Personal projects	Medium	Career	Request a reference	Check specificity
+689	Personal projects	Medium	Career	Attend a careers fair	-
+690	Personal projects	Medium	Career	Put together a work sample	-
+691	Personal projects	Hard	Career	Complete a job interview	-
+692	Personal projects	Hard	Career	Shadow a professional for a day	-
+693	Personal projects	Hard	Career	Negotiate a job offer	-
+694	Personal projects	Hard	Career	Finish a workplace training programme	-
+695	Personal projects	Hard	Career	Lead a project meeting	-
+696	Personal projects	Epic	Career	Change career fields	-
+697	Personal projects	Epic	Career	Complete an apprenticeship	Check specificity
+698	Personal projects	Hard	Career	Earn a promotion	Check specificity
+699	Personal projects	Hard	Career	Train a new teammate through onboarding	-
+700	Personal projects	Epic	Career	Lead a project from brief to delivery	-
+701	Personal projects	Easy	Writing	Write a six-word story	-
+702	Personal projects	Easy	Writing	Invent a character name	-
+703	Personal projects	Easy	Writing	Describe a familiar smell in words	-
+704	Personal projects	Easy	Writing	Write a two-line joke	-
+705	Personal projects	Easy	Writing	Create a fictional place name	-
+706	Personal projects	Medium	Writing	Write a poem about a street	-
+707	Personal projects	Medium	Writing	Draft a scene using only dialogue	-
+708	Personal projects	Medium	Writing	Write a product review	-
+709	Personal projects	Medium	Writing	Describe a day from a pet’s viewpoint	-
+710	Personal projects	Medium	Writing	Write an alternative story ending	-
+711	Personal projects	Hard	Writing	Finish a short story	-
+712	Personal projects	Hard	Writing	Join a writers’ workshop	-
+713	Personal projects	Hard	Writing	Submit an article to a newsletter	-
+714	Personal projects	Hard	Writing	Create a small zine	-
+715	Personal projects	Hard	Writing	Write a playable branching story	-
+716	Personal projects	Epic	Writing	Finish a novel manuscript	-
+717	Personal projects	Epic	Writing	Publish a collection of poetry	-
+718	Personal projects	Hard	Writing	Stage an original script reading	-
+719	Personal projects	Epic	Writing	Release a serial in ten parts	-
+720	Personal projects	Epic	Writing	Edit an anthology with contributors	-
+721	Personal projects	Easy	Design	Sketch a logo that stays recognisable at postage-stamp size	-
+722	Personal projects	Easy	Design	Name a fictional shop	-
+723	Personal projects	Easy	Design	Pick a colour palette from a room	-
+724	Personal projects	Easy	Design	Draw a simple floor plan	-
+725	Personal projects	Easy	Design	Redesign one everyday icon	-
+726	Personal projects	Medium	Design	Design a poster for an imaginary event	-
+727	Personal projects	Medium	Design	Make a paper app prototype	-
+728	Personal projects	Medium	Design	Create a personal calling card	-
+729	Personal projects	Medium	Design	Draw a fantasy map	-
+730	Personal projects	Medium	Design	Design a one-page menu for a meal you would serve to friends	-
+731	Personal projects	Hard	Design	Create a matching set of ten icons	-
+732	Personal projects	Hard	Design	Prototype a tabletop game	-
+733	Personal projects	Hard	Design	Design packaging for a gift	-
+734	Personal projects	Hard	Design	Test a prototype with three people	-
+735	Personal projects	Hard	Design	Build a portfolio page	-
+736	Personal projects	Epic	Design	Publish a playable board game	-
+737	Personal projects	Hard	Design	Create a visual identity for a club	-
+738	Personal projects	Epic	Design	Build a complete accessible website	-
+739	Personal projects	Hard	Design	Deliver a design for a real client	-
+740	Personal projects	Hard	Design	Produce a printed field guide	-
+741	Personal projects	Easy	Research	Write down a question about your town	-
+742	Personal projects	Easy	Research	Find the author of an article	-
+743	Personal projects	Easy	Research	Look up the origin of a word	-
+744	Personal projects	Easy	Research	Identify a primary source	-
+745	Personal projects	Easy	Research	Locate a local archive	-
+746	Personal projects	Medium	Research	Compare two accounts of one event	-
+747	Personal projects	Medium	Research	Learn how a household device works	-
+748	Personal projects	Medium	Research	Read an original research abstract	-
+749	Personal projects	Medium	Research	Explore a historical newspaper	-
+750	Personal projects	Medium	Research	Verify a popular fact using a source	-
+751	Personal projects	Hard	Research	Interview a subject expert	-
+752	Personal projects	Hard	Research	Create a bibliography for a hobby	-
+753	Personal projects	Hard	Research	Map a local historical change	-
+754	Personal projects	Hard	Research	Complete a citizen science observation	-
+755	Personal projects	Hard	Research	Test a prediction and record the outcome	-
+756	Personal projects	Hard	Research	Publish a researched essay	-
+757	Personal projects	Hard	Research	Present findings at a community meeting	-
+758	Personal projects	Hard	Research	Contribute to a public history project	-
+759	Personal projects	Hard	Research	Complete an independent research report	-
+760	Personal projects	Epic	Research	Build an original searchable reference collection	-
+761	Small victories	Easy	Quiet wins	Take a screen-free tea break	-
+762	Small victories	Easy	Quiet wins	Turn off one distracting alert	-
+763	Small victories	Easy	Quiet wins	Sit quietly for two minutes	-
+764	Small victories	Easy	Quiet wins	Put your phone away during a meal	-
+765	Small victories	Easy	Quiet wins	Choose one thing to leave undone today	-
+766	Small victories	Medium	Quiet wins	Spend an hour offline	-
+767	Small victories	Medium	Quiet wins	Make a quiet corner at home	-
+768	Small victories	Medium	Quiet wins	Finish a task without switching apps	-
+769	Small victories	Medium	Quiet wins	Take a lunch break away from work	-
+770	Small victories	Medium	Quiet wins	Give yourself an evening without plans	-
+771	Small victories	Hard	Quiet wins	Spend a day away from social media	-
+772	Small victories	Hard	Quiet wins	Make a personal guide for busy days	-
+773	Small victories	Hard	Quiet wins	Take a solo creative afternoon	-
+774	Small victories	Hard	Quiet wins	Clear a weekend of optional commitments	-
+775	Small victories	Hard	Quiet wins	Plan a week with breaks built in	-
+776	Small victories	Hard	Quiet wins	Keep a weekly quiet hour for a season	-
+777	Small victories	Hard	Quiet wins	Complete a month away from one unwanted app	-
+778	Small victories	Hard	Quiet wins	Make a shared space quieter with a redesign	-
+779	Small victories	Hard	Quiet wins	Host a screen-free weekend gathering	-
+780	Small victories	Hard	Quiet wins	Protect a full day off each week for two months	-
+781	Small victories	Easy	Loose ends	Delete a duplicate file	-
+782	Small victories	Easy	Loose ends	Put one item back where it belongs	-
+783	Small victories	Easy	Loose ends	Unsubscribe from unwanted mail	-
+784	Small victories	Easy	Loose ends	Close forgotten browser tabs	-
+785	Small victories	Easy	Loose ends	Recycle an empty box	-
+786	Small victories	Medium	Loose ends	Return a borrowed item	-
+787	Small victories	Medium	Loose ends	Book a long-delayed repair	-
+788	Small victories	Medium	Loose ends	Finish a partly used craft kit	-
+789	Small victories	Medium	Loose ends	Cancel an unused membership	-
+790	Small victories	Medium	Loose ends	Empty a bag after a trip	-
+791	Small victories	Hard	Loose ends	Clear a pile of unsorted mail	-
+792	Small victories	Hard	Loose ends	Resolve a long-running customer support issue	-
+793	Small victories	Hard	Loose ends	Finish a half-built model	-
+794	Small victories	Hard	Loose ends	Close an abandoned project with a written decision	-
+795	Small victories	Hard	Loose ends	Clear a backlog of ten minor tasks	-
+796	Small victories	Hard	Loose ends	Restore an old device to working order	-
+797	Small victories	Hard	Loose ends	Finish a project left for a year	-
+798	Small victories	Hard	Loose ends	Complete a neglected room repair list	-
+799	Small victories	Epic	Loose ends	Organise a decade of digital photos	-
+800	Small victories	Hard	Loose ends	Finish an interrupted course	-
+801	Small victories	Easy	First tries	Write your name with your non-dominant hand	-
+802	Small victories	Easy	First tries	Try an unfamiliar pen grip	-
+803	Small victories	Easy	First tries	Wear a colour you rarely choose	-
+804	Small victories	Easy	First tries	Learn one unfamiliar keyboard shortcut	-
+805	Small victories	Easy	First tries	Taste a new spice	-
+806	Small victories	Medium	First tries	Try a pottery wheel	-
+807	Small victories	Medium	First tries	Join a drawing session	-
+808	Small victories	Medium	First tries	Take an introductory coding lesson	-
+809	Small victories	Medium	First tries	Attend a craft demonstration	-
+810	Small victories	Medium	First tries	Try an unfamiliar puzzle type	-
+811	Small victories	Hard	First tries	Enter a friendly competition	-
+812	Small victories	Hard	First tries	Submit a first exhibition application	-
+813	Small victories	Hard	First tries	Ask a local group to host your idea	-
+814	Small victories	Hard	First tries	Attend an improvisation class	-
+815	Small victories	Hard	First tries	Apply to join a volunteer team	-
+816	Small victories	Hard	First tries	Complete a beginner-to-performance course	-
+817	Small victories	Hard	First tries	Launch a local interest group	-
+818	Small victories	Hard	First tries	Show a first invention publicly	-
+819	Small victories	Hard	First tries	Lead a trip for a group of newcomers	-
+820	Small victories	Hard	First tries	Finish a challenge you once thought impossible and compare it with your first attempt	-
+821	Small victories	Easy	Focus	Pick a single priority for tomorrow	-
+822	Small victories	Easy	Focus	Break a goal into three actions	-
+823	Small victories	Easy	Focus	Start a ten-minute timer and finish one chore	-
+824	Small victories	Easy	Focus	Write a definition of done	-
+825	Small victories	Easy	Focus	Clear a workspace before starting	-
+826	Small victories	Medium	Focus	Complete a focused half hour	-
+827	Small victories	Medium	Focus	Plan three priorities and finish them	-
+828	Small victories	Medium	Focus	Batch a set of errands	-
+829	Small victories	Medium	Focus	Make a reusable checklist	-
+830	Small victories	Medium	Focus	Set up a distraction-free study area	-
+831	Small victories	Hard	Focus	Finish a week-long learning sprint	-
+832	Small victories	Hard	Focus	Complete a project using a checklist	-
+833	Small victories	Hard	Focus	Teach a planning method to someone	-
+834	Small victories	Hard	Focus	Run a personal project review	-
+835	Small victories	Hard	Focus	Finish a timed practice exam	-
+836	Small victories	Epic	Focus	Complete a twelve-week study plan	-
+837	Small victories	Hard	Focus	Pass a professional exam	-
+838	Small victories	Epic	Focus	Manage a team project across three milestones	-
+839	Small victories	Epic	Focus	Finish a semester of part-time study	-
+840	Small victories	Epic	Focus	Complete a hundred focused practice sessions	-
+841	Side adventures	Easy	Tiny adventures	Follow the first public path you usually ignore	-
+842	Side adventures	Easy	Tiny adventures	Find a face in a building	-
+843	Side adventures	Easy	Tiny adventures	Spot a cloud shaped like an animal	-
+844	Side adventures	Easy	Tiny adventures	Invent a name for a local bench	-
+845	Side adventures	Easy	Tiny adventures	Look for a heart shape in nature	-
+846	Side adventures	Medium	Tiny adventures	Take a coin-flip walk on familiar streets	-
+847	Side adventures	Medium	Tiny adventures	Make a treasure map for a friend	-
+848	Side adventures	Medium	Tiny adventures	Find three objects older than you	-
+849	Side adventures	Medium	Tiny adventures	Spend an hour as a tourist in your own neighbourhood	-
+850	Side adventures	Medium	Tiny adventures	Make a souvenir from scrap paper	-
+851	Side adventures	Hard	Tiny adventures	Create a photo bingo game and play it	-
+852	Side adventures	Hard	Tiny adventures	Find a landmark using only a sketch	-
+853	Side adventures	Hard	Tiny adventures	Plan a mystery outing for someone	-
+854	Side adventures	Hard	Tiny adventures	Recreate a scene from a favourite book using props	-
+855	Side adventures	Hard	Tiny adventures	Visit three places sharing an initial	-
+856	Side adventures	Epic	Tiny adventures	Create a town-wide puzzle trail	-
+857	Side adventures	Medium	Tiny adventures	Complete an organised orienteering course	-
+858	Side adventures	Hard	Tiny adventures	Host a homemade escape room	-
+859	Side adventures	Hard	Tiny adventures	Design a weekend of free adventures	-
+860	Side adventures	Hard	Tiny adventures	Lead a themed treasure hunt for a group	-
+861	Side adventures	Easy	Puzzles	Solve a riddle and explain which clue gave it away	-
+862	Side adventures	Easy	Puzzles	Invent a palindrome of at least five letters	-
+863	Side adventures	Easy	Puzzles	Find a word inside a longer word	-
+864	Side adventures	Easy	Puzzles	Solve a small maze	-
+865	Side adventures	Easy	Puzzles	Invent a picture puzzle and see if a friend can decode it	-
+866	Side adventures	Medium	Puzzles	Finish a crossword	Check specificity
+867	Side adventures	Medium	Puzzles	Solve a sudoku	Check specificity
+868	Side adventures	Medium	Puzzles	Learn a card trick	-
+869	Side adventures	Medium	Puzzles	Complete a logic grid	-
+870	Side adventures	Medium	Puzzles	Play a game of chess	-
+871	Side adventures	Hard	Puzzles	Solve a twisty cube	-
+872	Side adventures	Hard	Puzzles	Complete a 500-piece puzzle	-
+873	Side adventures	Hard	Puzzles	Write a crossword for a friend	-
+874	Side adventures	Hard	Puzzles	Learn a chess opening and use it	-
+875	Side adventures	Hard	Puzzles	Finish an escape room	-
+876	Side adventures	Hard	Puzzles	Design a playable puzzle box	-
+877	Side adventures	Hard	Puzzles	Compete in a chess tournament	-
+878	Side adventures	Hard	Puzzles	Solve a 2000-piece puzzle	-
+879	Side adventures	Epic	Puzzles	Publish an original puzzle collection	-
+880	Side adventures	Hard	Puzzles	Run a team puzzle competition	-
+881	Side adventures	Easy	Playful crafts	Make a paper plane	-
+882	Side adventures	Easy	Playful crafts	Stack a tower of coins	-
+883	Side adventures	Easy	Playful crafts	Make a shadow puppet	-
+884	Side adventures	Easy	Playful crafts	Fold a paper fan	-
+885	Side adventures	Easy	Playful crafts	Build a tiny paper crown	-
+886	Side adventures	Medium	Playful crafts	Make a sock puppet	-
+887	Side adventures	Medium	Playful crafts	Build a card tower	-
+888	Side adventures	Medium	Playful crafts	Create a marble run from cardboard	-
+889	Side adventures	Medium	Playful crafts	Make a flipbook that shows a single movement from start to finish	-
+890	Side adventures	Medium	Playful crafts	Design a paper mask	-
+891	Side adventures	Hard	Playful crafts	Build a miniature room	-
+892	Side adventures	Hard	Playful crafts	Stage a puppet show	-
+893	Side adventures	Hard	Playful crafts	Create a working cardboard automaton	-
+894	Side adventures	Hard	Playful crafts	Make a costume from household items	-
+895	Side adventures	Hard	Playful crafts	Build a kite and fly it	-
+896	Side adventures	Epic	Playful crafts	Construct a working model railway layout	-
+897	Side adventures	Hard	Playful crafts	Build a full puppet theatre	-
+898	Side adventures	Hard	Playful crafts	Make a wearable creature costume	-
+899	Side adventures	Epic	Playful crafts	Create a moving mechanical sculpture	-
+900	Side adventures	Hard	Playful crafts	Design a playable miniature golf course	-
+901	Nature and travel	Easy	Wildlife	Watch a bird feeding	-
+902	Nature and travel	Easy	Wildlife	Spot a butterfly and match its markings to a field guide	-
+903	Nature and travel	Easy	Wildlife	Notice an insect on a flower	-
+904	Nature and travel	Easy	Wildlife	Find an animal track	-
+905	Nature and travel	Easy	Wildlife	Listen for a bird call	-
+906	Nature and travel	Medium	Wildlife	Identify a bird by sound	-
+907	Nature and travel	Medium	Wildlife	Watch wildlife from a hide	-
+908	Nature and travel	Medium	Wildlife	Find evidence of a burrowing animal	-
+909	Nature and travel	Medium	Wildlife	Identify three local butterflies	-
+910	Nature and travel	Medium	Wildlife	Observe a pond for twenty minutes	-
+911	Nature and travel	Hard	Wildlife	Attend a guided wildlife walk	-
+912	Nature and travel	Hard	Wildlife	Join a bird count	-
+913	Nature and travel	Hard	Wildlife	Photograph five pollinators	-
+914	Nature and travel	Hard	Wildlife	Record a seasonal wildlife change	-
+915	Nature and travel	Hard	Wildlife	Find a local nature reserve species checklist and spot ten entries	-
+916	Nature and travel	Epic	Wildlife	Contribute to a wildlife survey for a season	-
+917	Nature and travel	Epic	Wildlife	Document fifty bird species	-
+918	Nature and travel	Epic	Wildlife	Create a local wildlife photo guide	-
+919	Nature and travel	Medium	Wildlife	Volunteer on a habitat restoration project	-
+920	Nature and travel	Hard	Wildlife	Complete a naturalist training course	-
+921	Nature and travel	Easy	Sky and earth	Find the moon during daylight	-
+922	Nature and travel	Easy	Sky and earth	Watch clouds move for five minutes	-
+923	Nature and travel	Easy	Sky and earth	Spot a rainbow	Check specificity
+924	Nature and travel	Easy	Sky and earth	Notice the direction of your shadow	-
+925	Nature and travel	Easy	Sky and earth	Find a rock with stripes	-
+926	Nature and travel	Medium	Sky and earth	Identify a planet in the evening sky	-
+927	Nature and travel	Medium	Sky and earth	Compare the moon on two different dates	-
+928	Nature and travel	Medium	Sky and earth	Spot three different cloud types	-
+929	Nature and travel	Medium	Sky and earth	Visit a geological exhibit	-
+930	Nature and travel	Medium	Sky and earth	See a meteor	Check specificity
+931	Nature and travel	Hard	Sky and earth	Attend a public observatory night	-
+932	Nature and travel	Hard	Sky and earth	Photograph the moon through its phases	-
+933	Nature and travel	Hard	Sky and earth	Visit a designated dark sky site	-
+934	Nature and travel	Hard	Sky and earth	Identify five constellations	-
+935	Nature and travel	Hard	Sky and earth	Track a shadow’s position across a day	-
+936	Nature and travel	Hard	Sky and earth	Build a working sundial	-
+937	Nature and travel	Hard	Sky and earth	Capture a star trail photograph	-
+938	Nature and travel	Medium	Sky and earth	Attend a guided geology field trip	-
+939	Nature and travel	Epic	Sky and earth	Keep a full year of seasonal observations	-
+940	Nature and travel	Hard	Sky and earth	Complete an astronomy course	-
+941	Nature and travel	Easy	Journeys	Find a town with your initials on a map	-
+942	Nature and travel	Easy	Journeys	Learn a local greeting for a destination	-
+943	Nature and travel	Easy	Journeys	Choose a landmark for a future trip	-
+944	Nature and travel	Easy	Journeys	Look up the story of a place name	-
+945	Nature and travel	Easy	Journeys	Find a traditional dish from another region	-
+946	Nature and travel	Medium	Journeys	Take a ferry crossing	-
+947	Nature and travel	Medium	Journeys	Visit a neighbouring village	-
+948	Nature and travel	Medium	Journeys	Ride a scenic bus route	-
+949	Nature and travel	Medium	Journeys	Send a postcard while travelling	-
+950	Nature and travel	Medium	Journeys	Visit a regional visitor centre	-
+951	Nature and travel	Hard	Journeys	Stay overnight in a historic building	-
+952	Nature and travel	Hard	Journeys	Complete a trip with one small bag	-
+953	Nature and travel	Hard	Journeys	Explore an island and find a landmark you can recognise from the mainland	-
+954	Nature and travel	Hard	Journeys	Visit a national park	-
+955	Nature and travel	Hard	Journeys	Travel overnight by train	-
+956	Nature and travel	Epic	Journeys	Visit five countries	-
+957	Nature and travel	Hard	Journeys	Complete a multi-country rail trip	-
+958	Nature and travel	Epic	Journeys	Visit every region of your country	-
+959	Nature and travel	Epic	Journeys	Complete a long-distance cycle holiday	-
+960	Nature and travel	Epic	Journeys	Plan and finish a trip to another continent	-
+961	Practical skills	Easy	Making and mending	Thread a needle	Check specificity
+962	Practical skills	Easy	Making and mending	Find the right screwdriver for a loose screw	-
+963	Practical skills	Easy	Making and mending	Measure a shelf and predict how many of your books will fit before trying it	-
+964	Practical skills	Easy	Making and mending	Learn a fabric care symbol	-
+965	Practical skills	Easy	Making and mending	Sort reusable fasteners	-
+966	Practical skills	Medium	Making and mending	Patch a fabric tear	-
+967	Practical skills	Medium	Making and mending	Replace a drawer handle	-
+968	Practical skills	Medium	Making and mending	Mend a book cover	-
+969	Practical skills	Medium	Making and mending	Polish a pair of shoes	-
+970	Practical skills	Medium	Making and mending	Make a simple fabric pouch	-
+971	Practical skills	Hard	Making and mending	Hem a pair of trousers	-
+972	Practical skills	Hard	Making and mending	Restore a wooden stool	-
+973	Practical skills	Hard	Making and mending	Sew a tote bag	-
+974	Practical skills	Hard	Making and mending	Build a small shelf	-
+975	Practical skills	Hard	Making and mending	Rebind a damaged notebook	-
+976	Practical skills	Hard	Making and mending	Sew a complete garment	-
+977	Practical skills	Epic	Making and mending	Build a piece of furniture from raw materials	-
+978	Practical skills	Hard	Making and mending	Restore an antique chair	-
+979	Practical skills	Hard	Making and mending	Make a fitted set of curtains	-
+980	Practical skills	Hard	Making and mending	Complete a woodworking course	-
+981	Practical skills	Easy	Digital skills	Create a bookmark folder	-
+982	Practical skills	Easy	Digital skills	Pin a frequently used app	-
+983	Practical skills	Easy	Digital skills	Adjust text size for comfort	-
+984	Practical skills	Easy	Digital skills	Find a built-in accessibility feature	-
+985	Practical skills	Easy	Digital skills	Scan a paper note into a file	-
+986	Practical skills	Medium	Digital skills	Create a spreadsheet formula	-
+987	Practical skills	Medium	Digital skills	Make a slide presentation	-
+988	Practical skills	Medium	Digital skills	Organise files by project	-
+989	Practical skills	Medium	Digital skills	Add captions to a short clip	-
+990	Practical skills	Medium	Digital skills	Create a calendar reminder for a deadline	-
+991	Practical skills	Hard	Digital skills	Build a household inventory sheet	-
+992	Practical skills	Hard	Digital skills	Create a simple web page	-
+993	Practical skills	Hard	Digital skills	Automate a repetitive personal task	-
+994	Practical skills	Hard	Digital skills	Make a searchable digital recipe book	-
+995	Practical skills	Hard	Digital skills	Create a chart from personal activity data	-
+996	Practical skills	Epic	Digital skills	Build an offline mobile app	-
+997	Practical skills	Hard	Digital skills	Contribute to an open-source project	-
+998	Practical skills	Hard	Digital skills	Make an interactive data visualisation	-
+999	Practical skills	Epic	Digital skills	Publish an original computer game	-
+1000	Practical skills	Epic	Digital skills	Teach a series of digital skills classes	-
+1001	Movement	Easy	Paper penalty	Score a rolled-up sock through a goal made of two shoes	-
+1002	Movement	Easy	Sock slalom	Dribble a rolled pair of socks around five markers without touching one	-
+1003	Movement	Easy	Bank shot	Bounce a soft ball off a wall and catch it with the other hand	-
+1004	Movement	Medium	First end	Play one scored end of bowls, boccia or curling	-
+1005	Movement	Medium	Pace by feel	Walk or roll the same loop twice and finish within 30 seconds of your first time without checking a clock	-
+1006	Movement	Medium	Nine wickets	Set up a miniature croquet course and play it from start to finish	-
+1007	Movement	Hard	Pass the baton	Complete your leg of an organised relay	-
+1008	Movement	Hard	Velodrome debut	Finish an instructor-led introductory track cycling session	-
+1009	Movement	Hard	League debut	Play your first official fixture for a local sports team	-
+1010	Movement	Epic	Two disciplines	Finish an organised duathlon as an individual or relay team member	-
+1011	Independence	Easy	The last ride home	Find the last departure home from somewhere you want to go	-
+1012	Independence	Easy	All in	Work out the full cost of a day out including travel and entry	-
+1013	Independence	Easy	More than books	Find one non-book item your local library lends	-
+1014	Independence	Medium	Change of plan	Travel to a familiar destination using a different combination of transport	-
+1015	Independence	Medium	Borrowed workshop	Borrow a tool from a lending library and return it after completing a job	-
+1016	Independence	Medium	Ask for a fix	Get an error on a receipt, bill or booking corrected	-
+1017	Independence	Hard	First payslip	Earn your first payslip from a job	-
+1018	Independence	Hard	Keys handed over	Complete the sale or transfer of a vehicle you own	-
+1019	Independence	Hard	New country	Complete a move to live in a different country	-
+1020	Independence	Epic	Own boss	Register your own business and fulfil its first paid order	-
+1021	Local discovery	Easy	Town crest	Find your town’s coat of arms somewhere other than a flag or a sign	-
+1022	Local discovery	Easy	Street underfoot	Find a maker’s name cast into a street fitting	-
+1023	Local discovery	Easy	In memory of	Read the dedication on a public bench and find the year it was placed	Check effort
+1024	Local discovery	Medium	The missing number	Find a gap in a street’s house numbers and look up what used to stand there	-
+1025	Local discovery	Medium	End of the line	Visit a public transport terminus and find out why the route ends there	-
+1026	Local discovery	Medium	Made here	Find a museum object made within walking distance of the museum	-
+1027	Local discovery	Hard	The lost station	Locate a former railway station on an old map and see what stands there from a public path	-
+1028	Local discovery	Hard	Artist’s trail	Find two public works by the same artist in different neighbourhoods	-
+1029	Local discovery	Medium	Lock keeper	Watch a boat pass through a lock and sketch the sequence of gates opening	-
+1030	Local discovery	Epic	City limits	Visit the northernmost, southernmost, easternmost and westernmost public stops on your transit network	-
+1031	Events and culture	Easy	Behind the curtain	Find the name of the person who designed the set for a local show	-
+1032	Events and culture	Easy	Stay for the credits	Find an unfamiliar film crew job in the credits and learn what it involves	-
+1033	Events and culture	Easy	Festival roots	Find out what a local festival celebrated in its first year	Check effort
+1034	Events and culture	Medium	Work in progress	Attend an open rehearsal and spot one change the performers make	-
+1035	Events and culture	Medium	Score in the room	Watch a film with live musical accompaniment	-
+1036	Events and culture	Medium	Doors open	Visit a normally closed civic building during a public open day	-
+1037	Events and culture	Hard	First encore	Learn a song by a local act and hear them play it live	-
+1038	Events and culture	Medium	Audience award	Watch an entire short film programme and cast an audience vote	-
+1039	Events and culture	Hard	Cue the lights	Work a backstage shift on a live production	-
+1040	Events and culture	Epic	Opening night	Direct a public performance of a one-act play	-
+1041	Learning and creativity	Easy	Upside down	Turn a reference picture upside down and draw it before turning it back	-
+1042	Learning and creativity	Easy	Lost in translation	Find a word with no neat translation and explain it in a sentence	-
+1043	Learning and creativity	Easy	Tiny giant	Use forced perspective to make a small object look larger than a building	-
+1044	Learning and creativity	Medium	Foley artist	Recreate three sounds for a silent scene using only household objects	-
+1045	Learning and creativity	Medium	Two artists, one beast	Fold a drawing so a friend can finish the creature without seeing your half	-
+1046	Learning and creativity	Medium	Missing scene	Write an exchange between two characters using only questions	-
+1047	Learning and creativity	Hard	One take	Film a complete story in a single unbroken shot with no dialogue	-
+1048	Learning and creativity	Medium	Read in stereo	Compare two translations of the same passage and explain a change in tone	-
+1049	Learning and creativity	Hard	Print run	Make a two-colour print using two separate hand-cut blocks	-
+1050	Learning and creativity	Epic	A deck of your own	Illustrate a complete playable deck of cards with four original suits	-
+1051	Home and money	Easy	Fridge rescue	Choose the ingredient closest to going off and use it in a meal today	-
+1052	Home and money	Easy	Price per use	Estimate what one thing you own has cost each time you used it	-
+1053	Home and money	Easy	Crumb trail	Turn leftover bread into breadcrumbs or croutons	-
+1054	Home and money	Medium	Recipe roulette	Open a cookbook at random and make one dish from that spread	-
+1055	Home and money	Medium	Blind tasting	Compare two versions of the same food without knowing which is which	-
+1056	Home and money	Medium	Second-hand challenge	Furnish a reading corner entirely with borrowed, gifted or second-hand items	-
+1057	Home and money	Hard	House starter	Raise a sourdough starter and bake with it	-
+1058	Home and money	Medium	Family formula	Turn a recipe normally made by eye into instructions someone else can cook from	-
+1059	Home and money	Hard	Seed to seed	Save seeds from a plant you grew and sprout the next generation	-
+1060	Home and money	Epic	Year of repairs	Track a year of household repairs and compare the total with replacement costs	-
+1061	People and community	Easy	Local expert	Ask someone what they would show a visitor with just one hour in town	-
+1062	People and community	Easy	First meeting	Ask two people who know each other how they met and compare their accounts	-
+1063	People and community	Easy	The good review	Tell an organiser one specific thing a volunteer did well	-
+1064	People and community	Medium	Shared chapters	Read the same short story as a friend and compare the endings you expected	-
+1065	People and community	Medium	Recipe relay	Swap handwritten recipes with a friend and each cook the other person’s dish	-
+1066	People and community	Medium	New table	Introduce two friends who have never met over a game they both enjoy	-
+1067	People and community	Hard	Last across	Serve as the official tail walker at a community run	-
+1068	People and community	Hard	Point the way	Complete a course marshal shift at a public race	-
+1069	People and community	Hard	Second pair of eyes	Review another volunteer’s transcription against the original archive page	-
+1070	People and community	Epic	Borrowing circle	Start a neighbourhood lending collection and complete its first ten loans	-
+1071	Personal projects	Easy	First draft detective	Find the earliest version of a project and identify one idea worth reviving	-
+1072	Personal projects	Easy	Time stamp	Identify the year of an undated photograph using a visible clue	Check effort
+1073	Personal projects	Easy	Footnote trail	Follow a footnote to the original source and read the quoted passage	-
+1074	Personal projects	Medium	A voice from the past	Transcribe a page from a historical handwritten document	-
+1075	Personal projects	Medium	Galaxy sorter	Classify ten galaxy images in a public astronomy project	-
+1076	Personal projects	Medium	Camera trap	Help a wildlife research project identify animals in ten trail camera images	-
+1077	Personal projects	Hard	Map detective	Match an unlabelled historical photo to a location using three landmarks	-
+1078	Personal projects	Hard	Living record	Record an oral history with permission and give the speaker an edited copy	-
+1079	Personal projects	Hard	Small museum	Catalogue a personal collection with an image and origin note for each piece	-
+1080	Personal projects	Epic	A year in one frame	Photograph one view from the same spot every month for a year and assemble the sequence	-
+1081	Small victories	Easy	Sound layers	Sit still and pick out the nearest and farthest sounds you can hear	-
+1082	Small victories	Easy	Hidden detail	Zoom into an old photo of yours and identify a detail you missed when you took it	-
+1083	Small victories	Easy	Shelf lottery	Choose a book by touch from your own shelf and read its first page	-
+1084	Small victories	Medium	The done list	Write down three things you already finished today that were never on a list	-
+1085	Small victories	Medium	Instant upgrade	Rearrange a frequently used space so you can reach everything from your seat	-
+1086	Small victories	Medium	Silent lock screen	Go a full day with nonessential notification previews hidden	-
+1087	Small victories	Hard	The long way round	Finish a book in a format you have never tried before	-
+1088	Small victories	Hard	The unsent thank-you	Finally deliver a thank-you you have meant to send for over a year	-
+1089	Small victories	Hard	Ready for tomorrow	Set up everything you need for the next morning on seven evenings in a row	-
+1090	Small victories	Epic	Proof of progress	Collect a small win from every week of a year in a single notebook	-
+1091	Side adventures	Easy	World in a drawer	Find the country of manufacture of three objects within reach	-
+1092	Side adventures	Easy	Everyday alphabet	Spot a letter of the alphabet made accidentally by shadows or objects	-
+1093	Side adventures	Easy	Lost property	Invent a ridiculous backstory for a lone item in your own junk drawer	-
+1094	Side adventures	Medium	Mystery coordinates	Solve a published puzzle cache and find its container in a permitted spot	-
+1095	Side adventures	Medium	Secret stamp	Follow a public letterboxing clue and collect the box’s stamp in a notebook	-
+1096	Side adventures	Medium	The sound postcard	Record three outdoor sounds without voices and ask a friend to guess the place	-
+1097	Side adventures	Hard	One clue leads to another	Finish a multi-stage geocache by following its clues to the final container	-
+1098	Side adventures	Hard	Tour guide from Mars	Give a friend a five-minute museum tour of household objects as alien artefacts	-
+1099	Side adventures	Hard	Memory map	Draw your route from memory after an outing and compare it with a map	-
+1100	Side adventures	Epic	Alphabet city	Photograph all 26 letters as shapes in the world without using printed lettering	-
+1101	Nature and travel	Easy	Bird bath	Watch a wild bird bathe in a puddle, fountain or bird bath	-
+1102	Nature and travel	Easy	Moonrise	Watch the moon clear the local horizon	-
+1103	Nature and travel	Easy	Seeds on the move	Find a fallen seed and work out how it travels	-
+1104	Nature and travel	Medium	Read the rocks	Complete a published geology trail by answering its field questions on site	-
+1105	Nature and travel	Medium	Two soundscapes	Compare the birds you hear in the same spot at dawn and midday	-
+1106	Nature and travel	Medium	Passing overhead	Identify a visible space station pass from a public prediction and watch it cross the sky	-
+1107	Nature and travel	Hard	One train, two seas	Take a single train between towns on two different coasts	-
+1108	Nature and travel	Hard	Three crossings	Cross the same river by bridge, ferry and tunnel on one trip	-
+1109	Nature and travel	Hard	Hut to hut	Finish a marked walking route with overnight stays at two different trail huts	-
+1110	Nature and travel	Epic	Midnight sun	Experience a full day somewhere the sun never sets	-
+1111	Practical skills	Easy	Lost screw	Match a spare screw to the correct nut by hand	-
+1112	Practical skills	Easy	Thread trick	Untangle a knotted cord without cutting it	-
+1113	Practical skills	Easy	Pocket measure	Use your phone’s dimensions to estimate an object’s length and check with a ruler	-
+1114	Practical skills	Medium	Make it level	Stop a table wobbling with a removable shim	-
+1115	Practical skills	Medium	Drawstring rescue	Thread a lost drawstring back through a hood or waistband	-
+1116	Practical skills	Medium	Book doctor	Make a fitted paper jacket for a book without sticking anything to it	-
+1117	Practical skills	Hard	Working hinge	Build a small box with a lid that opens and closes on hinges	-
+1118	Practical skills	Hard	Zip rescue	Replace a broken zip in a bag or garment	-
+1119	Practical skills	Hard	True travel	Pack a bicycle for transport and reassemble it at your destination	-
+1120	Practical skills	Epic	Clockmaker	Build a working mechanical clock from a kit and set it running	-
+1121	Marriage and partnership	Easy	Look up	When your partner shows you something, pause what you are doing and ask about it	-
+1122	Marriage and partnership	Easy	Invisible work	Thank your partner for something they usually remember or organise and say how it helps	-
+1123	Marriage and partnership	Easy	Listen or solve?	When your partner describes a problem, ask what kind of support they want and follow their lead	-
+1124	Marriage and partnership	Easy	Their world	Ask about something your partner is looking forward to and come back to it after the event	-
+1125	Marriage and partnership	Medium	The whole job	Take an agreed household task from noticing the need through planning, doing and tidying up	-
+1126	Marriage and partnership	Medium	The no-spend date	Plan a free date around a detail your partner mentioned and invite them with a specific time and place	-
+1127	Marriage and partnership	Medium	A gentler start	Raise a real concern by describing one event, how you felt and a specific request, without blaming	-
+1128	Marriage and partnership	Medium	Room for a hobby	Cover an agreed responsibility so your partner can spend uninterrupted time on something they enjoy	-
+1129	Marriage and partnership	Hard	Back to us	If you ask for a break during a difficult conversation, return at the time you promised and offer to listen	-
+1130	Marriage and partnership	Hard	A ritual of our own	Take responsibility for your part of a shared weekly ritual for a month	-
+1131	Marriage and partnership	Easy	Knowing each other	Ask what your partner enjoyed most today	-
+1132	Marriage and partnership	Easy	Knowing each other	Recall their favourite childhood snack	-
+1133	Marriage and partnership	Easy	Knowing each other	Ask which part of tomorrow feels busiest	-
+1134	Marriage and partnership	Medium	Knowing each other	Ask about a dream they outgrew	-
+1135	Marriage and partnership	Medium	Knowing each other	Learn the story of a keepsake they treasure	-
+1136	Marriage and partnership	Medium	Knowing each other	Ask which family custom they would keep	-
+1137	Marriage and partnership	Medium	Knowing each other	Discover which compliment they remember most	-
+1138	Marriage and partnership	Hard	Knowing each other	Learn enough about their hobby to follow an event	-
+1139	Marriage and partnership	Hard	Knowing each other	Recreate a favourite meal from their childhood	-
+1140	Marriage and partnership	Hard	Knowing each other	Trace a shared place through old pictures	-
+1141	Marriage and partnership	Easy	Affection	Leave a note about a shared joke	-
+1142	Marriage and partnership	Easy	Affection	Greet your partner before checking messages	-
+1143	Marriage and partnership	Easy	Affection	Mention a quality you admire beyond appearance	-
+1144	Marriage and partnership	Medium	Affection	Describe the moment you first felt at home together	-
+1145	Marriage and partnership	Medium	Affection	Make a gift referencing your first outing	-
+1146	Marriage and partnership	Medium	Affection	Ask which everyday gestures feel welcome	-
+1147	Marriage and partnership	Medium	Affection	Send a voice note recalling a funny shared mishap	-
+1148	Marriage and partnership	Hard	Affection	Illustrate a map of relationship milestones	-
+1149	Marriage and partnership	Hard	Affection	Make a pocket book of memories for difficult days	-
+1150	Marriage and partnership	Hard	Affection	Create a private anniversary film with permission	-
+1151	Marriage and partnership	Easy	Sharing the load	Put away something you usually leave for your partner	-
+1152	Marriage and partnership	Easy	Sharing the load	Restock a shared item you used up	-
+1153	Marriage and partnership	Easy	Sharing the load	Notice one household decision your partner makes alone	-
+1154	Marriage and partnership	Medium	Sharing the load	Take over an agreed errand including planning	-
+1155	Marriage and partnership	Medium	Sharing the load	List the chores neither of you likes doing	-
+1156	Marriage and partnership	Medium	Sharing the load	Clean up after your partner cooks	-
+1157	Marriage and partnership	Medium	Sharing the load	Organise the return of a shared purchase	-
+1158	Marriage and partnership	Hard	Sharing the load	Handle an agreed week of shopping and meal planning	-
+1159	Marriage and partnership	Hard	Sharing the load	Manage a service appointment from booking to follow-up	-
+1160	Marriage and partnership	Hard	Sharing the load	Own a recurring household responsibility through a busy month	-
+1161	Marriage and partnership	Easy	Date ideas	Suggest a walk past a place you both remember	-
+1162	Marriage and partnership	Easy	Date ideas	Pick a poem to read to your partner	-
+1163	Marriage and partnership	Easy	Date ideas	Offer two outings based on their interests	-
+1164	Marriage and partnership	Medium	Date ideas	Pack a breakfast picnic for two	-
+1165	Marriage and partnership	Medium	Date ideas	Set up a home cinema around their favourite genre	-
+1166	Marriage and partnership	Medium	Date ideas	Plan a date that works in bad weather	-
+1167	Marriage and partnership	Medium	Date ideas	Arrange a living-room snack tasting	-
+1168	Marriage and partnership	Hard	Date ideas	Recreate your first date on a budget	-
+1169	Marriage and partnership	Hard	Date ideas	Design a tour of places from your shared past	-
+1170	Marriage and partnership	Hard	Date ideas	Organise a weekend away around a shared interest	-
+1171	Marriage and partnership	Easy	Money together	Name something worth saving for together	-
+1172	Marriage and partnership	Easy	Money together	Ask about a money habit learned growing up	-
+1173	Marriage and partnership	Easy	Money together	Explain a personal spending priority	-
+1174	Marriage and partnership	Medium	Money together	List the shared subscriptions you use	-
+1175	Marriage and partnership	Medium	Money together	Compare two fair ways to split a shared expense	-
+1176	Marriage and partnership	Medium	Money together	Break down the costs of a planned outing	-
+1177	Marriage and partnership	Medium	Money together	Flag an upcoming irregular bill before it arrives	-
+1178	Marriage and partnership	Hard	Money together	Draft a trip budget with room for separate interests	-
+1179	Marriage and partnership	Hard	Money together	Review a month of shared costs with agreed access	-
+1180	Marriage and partnership	Hard	Money together	Deliver a shared celebration within an agreed budget	-
+1181	Marriage and partnership	Easy	Fair disagreement	Replace an exaggeration with the specific incident	-
+1182	Marriage and partnership	Easy	Fair disagreement	Name a point of agreement before your concern	-
+1183	Marriage and partnership	Easy	Fair disagreement	Ask if now suits a sensitive topic	-
+1184	Marriage and partnership	Medium	Fair disagreement	Replace a guess about motives with a question	-
+1185	Marriage and partnership	Medium	Fair disagreement	State what you can compromise on	-
+1186	Marriage and partnership	Medium	Fair disagreement	Separate an old complaint from a current issue	-
+1187	Marriage and partnership	Medium	Fair disagreement	Describe the need behind a recurring frustration	-
+1188	Marriage and partnership	Hard	Fair disagreement	Correct your part of a misunderstanding without counterclaims	-
+1189	Marriage and partnership	Hard	Fair disagreement	Propose a trial solution with a review date	-
+1190	Marriage and partnership	Hard	Fair disagreement	Follow through on a change promised after a disagreement	-
+1191	Marriage and partnership	Easy	Shared future	Ask what a peaceful Sunday would look like	-
+1192	Marriage and partnership	Easy	Shared future	Name something to keep doing as you age together	-
+1193	Marriage and partnership	Easy	Shared future	Ask which place your partner would revisit	-
+1194	Marriage and partnership	Medium	Shared future	Sketch two versions of an ideal year together	-
+1195	Marriage and partnership	Medium	Shared future	List what would make a future home work for both	-
+1196	Marriage and partnership	Medium	Shared future	Find a class combining your different interests	-
+1197	Marriage and partnership	Medium	Shared future	Plan a celebration of an ordinary milestone	-
+1198	Marriage and partnership	Hard	Shared future	Research the practical steps behind a shared dream	-
+1199	Marriage and partnership	Hard	Shared future	Make a calendar balancing family visits and quiet weekends	-
+1200	Marriage and partnership	Hard	Shared future	Complete your part of a joint project lasting a season	-
+1201	Marriage and partnership	Easy	Giving space	Ask before inviting guests into shared space	-
+1202	Marriage and partnership	Easy	Giving space	Respect a request for quiet without pressing for reasons	-
+1203	Marriage and partnership	Easy	Giving space	Offer a choice about a family invitation	-
+1204	Marriage and partnership	Medium	Giving space	Make time for your own neglected interest	-
+1205	Marriage and partnership	Medium	Giving space	Ask before posting a shared memory	-
+1206	Marriage and partnership	Medium	Giving space	Protect an agreed evening from extra commitments	-
+1207	Marriage and partnership	Medium	Giving space	Make room for both people’s belongings	-
+1208	Marriage and partnership	Hard	Giving space	Set up separate work corners in a shared room	-
+1209	Marriage and partnership	Hard	Giving space	Explain a shared boundary to your relatives	-
+1210	Marriage and partnership	Hard	Giving space	Redesign a weekend routine to allow time apart	-
+1211	Marriage and partnership	Easy	Teamwork	Ask what would make coming home easier	Similar to 1336
+1212	Marriage and partnership	Easy	Teamwork	Share good news before discussing chores	-
+1213	Marriage and partnership	Easy	Teamwork	Give advance notice about a change of plans	-
+1214	Marriage and partnership	Medium	Teamwork	Prepare a welcome home after a tiring trip	-
+1215	Marriage and partnership	Medium	Teamwork	Make a backup plan for a disrupted date	-
+1216	Marriage and partnership	Medium	Teamwork	Handle your share of hosting before guests arrive	-
+1217	Marriage and partnership	Medium	Teamwork	Choose a game suited to both skill levels	-
+1218	Marriage and partnership	Hard	Teamwork	Arrange a celebration of your partner’s effort	-
+1219	Marriage and partnership	Hard	Teamwork	Lead a shared moving-day checklist	-
+1220	Marriage and partnership	Hard	Teamwork	Create a shared recipe book with stories behind each dish	-
+1221	Parenting	Easy	Child-led play	Offer a choice between two games	-
+1222	Parenting	Easy	Child-led play	Invite a child to explain their game rules	-
+1223	Parenting	Easy	Child-led play	Join pretend play in a role they choose	-
+1224	Parenting	Medium	Child-led play	Build a pretend shop from household objects	-
+1225	Parenting	Medium	Child-led play	Follow a child’s lead on a ten-minute adventure	-
+1226	Parenting	Medium	Child-led play	Invent a sport with a soft ball	-
+1227	Parenting	Medium	Child-led play	Create a toy rescue puzzle from cushions	-
+1228	Parenting	Hard	Child-led play	Build a cardboard town with room for new streets	-
+1229	Parenting	Hard	Child-led play	Organise a child-led living-room talent show	-
+1230	Parenting	Medium	Child-led play	Make a reusable box of rainy-day games	-
+1231	Parenting	Easy	Reading together	Let a child choose tonight’s book	-
+1232	Parenting	Easy	Reading together	Give two story characters different voices	-
+1233	Parenting	Easy	Reading together	Pause before a page turn to invite a prediction	-
+1234	Parenting	Medium	Reading together	Retell a tale from the villain’s perspective	-
+1235	Parenting	Medium	Reading together	Turn a picture book into a guessing game	-
+1236	Parenting	Medium	Reading together	Find a library book about a child’s question	-
+1237	Parenting	Medium	Reading together	Tell a story using objects a child picks	-
+1238	Parenting	Hard	Reading together	Make a picture book about an ordinary day together	-
+1239	Parenting	Hard	Reading together	Record a bedtime story for a night apart	-
+1240	Parenting	Medium	Reading together	Read a chapter book aloud over several evenings	-
+1241	Parenting	Easy	Listening	Get to a comfortable shared eye level	-
+1242	Parenting	Easy	Listening	Ask about the funniest moment of the day	-
+1243	Parenting	Easy	Listening	Pause a task to look at something a child made	-
+1244	Parenting	Medium	Listening	Describe a child’s effort without grading the result	-
+1245	Parenting	Medium	Listening	Ask what they wish adults understood about school	-
+1246	Parenting	Medium	Listening	Listen to a complaint without rushing to fix it	-
+1247	Parenting	Medium	Listening	Return to a question you could not answer earlier	-
+1248	Parenting	Hard	Listening	Ask how a house rule feels from their side	-
+1249	Parenting	Hard	Listening	Apologise for a parenting mistake and change your approach	-
+1250	Parenting	Hard	Listening	Keep a weekly invitation to talk open for a month	-
+1251	Parenting	Easy	Independence	Put a daily item within easy reach for a child	-
+1252	Parenting	Easy	Independence	Offer two suitable clothing choices	-
+1253	Parenting	Easy	Independence	Invite a child to choose a household job	-
+1254	Parenting	Medium	Independence	Demonstrate sorting laundry by care label	-
+1255	Parenting	Medium	Independence	Show how to pack a bag using a picture checklist	-
+1256	Parenting	Medium	Independence	Set up a child-friendly spot for returning belongings	-
+1257	Parenting	Medium	Independence	Practise ordering a meal through role play	-
+1258	Parenting	Hard	Independence	Make a picture guide to a morning routine	-
+1259	Parenting	Hard	Independence	Help a child plan a purchase within a budget	-
+1260	Parenting	Medium	Independence	Hand over an age-appropriate routine in stages	-
+1261	Parenting	Easy	Learning outdoors	Point out a tiny detail on a neighbourhood walk	-
+1262	Parenting	Easy	Learning outdoors	Compare the textures of two fallen leaves	-
+1263	Parenting	Easy	Learning outdoors	Play outdoor colour spotting	-
+1264	Parenting	Medium	Learning outdoors	Map interesting trees near home	-
+1265	Parenting	Medium	Learning outdoors	Explore how puddles change after rain	-
+1266	Parenting	Medium	Learning outdoors	Make a pattern from fallen natural objects	-
+1267	Parenting	Medium	Learning outdoors	Draw a sound map during a park visit	-
+1268	Parenting	Hard	Learning outdoors	Plan a step-free family trail	-
+1269	Parenting	Hard	Learning outdoors	Visit a wildlife centre with questions prepared together	-
+1270	Parenting	Hard	Learning outdoors	Create a seasonal nature scrapbook with a child	-
+1271	Parenting	Easy	Family rituals	Invent a family greeting	-
+1272	Parenting	Easy	Family rituals	Ask for the highlight of the day at dinner	-
+1273	Parenting	Easy	Family rituals	Share a funny childhood mistake	-
+1274	Parenting	Medium	Family rituals	Make a birthday tradition that costs nothing	-
+1275	Parenting	Medium	Family rituals	Offer everyone a choice of ingredient for dinner	-
+1276	Parenting	Medium	Family rituals	Introduce a family question jar	-
+1277	Parenting	Medium	Family rituals	Plan an outing around a child’s current interest	-
+1278	Parenting	Hard	Family rituals	Start a handprint record with permission	-
+1279	Parenting	Hard	Family rituals	Arrange a family story night across generations	-
+1280	Parenting	Hard	Family rituals	Make a family holiday book of traditions and recipes	-
+1281	Parenting	Easy	Creative parenting	Draw a creature from a child’s description	-
+1282	Parenting	Easy	Creative parenting	Start a doodle for a child to finish	-
+1283	Parenting	Easy	Creative parenting	Make a silly face from paper shapes	-
+1284	Parenting	Medium	Creative parenting	Turn a cardboard tube into a story character	-
+1285	Parenting	Medium	Creative parenting	Make a comic about a lost toy	-
+1286	Parenting	Medium	Creative parenting	Invent a family flag using symbols chosen together	-
+1287	Parenting	Medium	Creative parenting	Build a pretend museum for favourite objects	-
+1288	Parenting	Hard	Creative parenting	Make a costume with interchangeable parts	-
+1289	Parenting	Hard	Creative parenting	Produce a family radio play with household sounds	-
+1290	Parenting	Hard	Creative parenting	Curate a rotating home art gallery for a full term	-
+1291	Parenting	Easy	Teen support	Ask about a favourite game without criticising it	-
+1292	Parenting	Easy	Teen support	Knock and wait before entering a teenager’s private space	-
+1293	Parenting	Easy	Teen support	Ask whether advice would be useful	-
+1294	Parenting	Medium	Teen support	Listen to music a teenager recommends	-
+1295	Parenting	Medium	Teen support	Ask what should stay private at family gatherings	-
+1296	Parenting	Medium	Teen support	Practise a first phone enquiry through role play	-
+1297	Parenting	Medium	Teen support	Find a beginner opportunity in their chosen field	-
+1298	Parenting	Hard	Teen support	Arrange a visit connected with a possible career	-
+1299	Parenting	Hard	Teen support	Plan a journey they want to learn with agreed support	-
+1300	Parenting	Hard	Teen support	Help build a portfolio around a teenager’s goal	-
+1301	Parenting	Easy	Everyday teaching	Explain a shopping choice to a child	-
+1302	Parenting	Easy	Everyday teaching	Invite a child to estimate a basket’s capacity	-
+1303	Parenting	Easy	Everyday teaching	Name the steps of a job as you work	-
+1304	Parenting	Medium	Everyday teaching	Compare two package sizes together	-
+1305	Parenting	Medium	Everyday teaching	Divide a recipe into portions using drawings	-
+1306	Parenting	Medium	Everyday teaching	Show how to look up an unfamiliar word	-
+1307	Parenting	Medium	Everyday teaching	Practise writing a thank-you message together	-
+1308	Parenting	Hard	Everyday teaching	Set up a pretend household budget with play money	-
+1309	Parenting	Hard	Everyday teaching	Create a family guide to caring for a shared possession	-
+1310	Parenting	Hard	Everyday teaching	Deliver a child-friendly workshop on a skill you enjoy	-
+1311	Parenting	Easy	Patient guidance	Replace a vague instruction with one clear action	-
+1312	Parenting	Easy	Patient guidance	Give a transition warning before ending a game	-
+1313	Parenting	Easy	Patient guidance	Describe a spill without assigning blame	Similar to 1500
+1314	Parenting	Medium	Patient guidance	Explain the reason for one household limit	-
+1315	Parenting	Medium	Patient guidance	Offer a fresh start after a frustrating task	-
+1316	Parenting	Medium	Patient guidance	Model how to ask for a turn	-
+1317	Parenting	Medium	Patient guidance	Invite a child to suggest how to repair a small mistake	-
+1318	Parenting	Hard	Patient guidance	Rework a stressful departure routine after observing the bottleneck	-
+1319	Parenting	Hard	Patient guidance	Set up a calm place a child can choose to use	-
+1320	Parenting	Hard	Patient guidance	Review a month of family routines and simplify the hardest one	-
+1321	Friendship	Easy	Old friends	Send the title of a song you associate with a friend	-
+1322	Friendship	Easy	Old friends	Recall the place you first met in a message	-
+1323	Friendship	Easy	Old friends	Ask a former neighbour about their new neighbourhood	-
+1324	Friendship	Easy	Old friends	Send an old teammate a memory from practice	-
+1325	Friendship	Easy	Old friends	Share a favourite quote from a shared trip	-
+1326	Friendship	Medium	Old friends	Ask how a long-running project turned out	-
+1327	Friendship	Medium	Old friends	Find a souvenir from a shared outing and tell its story	-
+1328	Friendship	Medium	Old friends	Make a collage of places you visited together	-
+1329	Friendship	Medium	Old friends	Thank a childhood friend for a lesson they taught you	-
+1330	Friendship	Medium	Old friends	Revisit a meeting spot and describe what changed	-
+1331	Friendship	Medium	Old friends	Arrange a reunion around a former hobby	-
+1332	Friendship	Hard	Old friends	List the songs from a memorable road trip	-
+1333	Friendship	Hard	Old friends	Digitise a shared keepsake and offer copies privately	-
+1334	Friendship	Hard	Old friends	Illustrate a timeline of a friendship	-
+1335	Friendship	Hard	Old friends	Organise a reunion that includes remote friends	-
+1336	Friendship	Easy	Better hosting	Ask what would make a visit easier	Similar to 1211
+1337	Friendship	Easy	Better hosting	Give a clear end time with an invitation	-
+1338	Friendship	Easy	Better hosting	Offer a non-drinking option at a gathering	-
+1339	Friendship	Easy	Better hosting	Explain how to get home from your venue	-
+1340	Friendship	Easy	Better hosting	Make room for a guest to escape noise	-
+1341	Friendship	Medium	Better hosting	Invite someone to a free gathering	-
+1342	Friendship	Medium	Better hosting	Make a guide for guests using public transport	-
+1343	Friendship	Medium	Better hosting	Pair a new guest with a willing familiar face	-
+1344	Friendship	Medium	Better hosting	Plan a gathering without competitive games	-
+1345	Friendship	Medium	Better hosting	Prepare a menu around a guest’s preferences	-
+1346	Friendship	Medium	Better hosting	Set up a craft table at a gathering	-
+1347	Friendship	Hard	Better hosting	Host a bring-your-own-book reading hour	-
+1348	Friendship	Hard	Better hosting	Host a dinner where each course tells a story	-
+1349	Friendship	Hard	Better hosting	Organise a rotating supper club	-
+1350	Friendship	Medium	Better hosting	Host a step-free day out for a mixed group	-
+1351	Friendship	Easy	Keeping in touch	Send a photo in a friend’s favourite colour	-
+1352	Friendship	Easy	Keeping in touch	Ask how a friend prefers to keep in touch	-
+1353	Friendship	Easy	Keeping in touch	Remember a milestone without a social network alert	-
+1354	Friendship	Easy	Keeping in touch	Send a tiny update with no reply expected	-
+1355	Friendship	Easy	Keeping in touch	Share an article with a personal reason for choosing it	-
+1356	Friendship	Medium	Keeping in touch	Find a call time across two time zones	-
+1357	Friendship	Medium	Keeping in touch	Send a list of things you miss about a place	-
+1358	Friendship	Medium	Keeping in touch	Offer company during a boring task	-
+1359	Friendship	Medium	Keeping in touch	Start an asynchronous drawing game with a sketch	-
+1360	Friendship	Medium	Keeping in touch	Make a postcard from an ordinary day at home	-
+1361	Friendship	Medium	Keeping in touch	Record an audio tour for a distant friend	-
+1362	Friendship	Hard	Keeping in touch	Arrange simultaneous film viewing across time zones	-
+1363	Friendship	Hard	Keeping in touch	Prepare a visitor guide for a distant friend	-
+1364	Friendship	Hard	Keeping in touch	Arrange a reunion halfway between two homes	-
+1365	Friendship	Hard	Keeping in touch	Keep a weekly long-distance catch-up for a season	-
+1366	Friendship	Easy	New connections	Introduce yourself to a familiar face	-
+1367	Friendship	Easy	New connections	Ask a regular at a club how they started	-
+1368	Friendship	Easy	New connections	Learn a new person’s name at a recurring activity	-
+1369	Friendship	Easy	New connections	Offer a newcomer a quick tour	-
+1370	Friendship	Easy	New connections	Invite a new acquaintance to a shared hobby	-
+1371	Friendship	Medium	New connections	Ask a neighbour for a local recommendation	-
+1372	Friendship	Medium	New connections	Join the beginner table at a game night	-
+1373	Friendship	Medium	New connections	Offer to practise with another learner	-
+1374	Friendship	Medium	New connections	Introduce yourself to an organiser after a gathering	-
+1375	Friendship	Medium	New connections	Return to a group and greet someone by name	-
+1376	Friendship	Medium	New connections	Invite a classmate to study outside class	-
+1377	Friendship	Hard	New connections	Arrange a meetup for people new to town	-
+1378	Friendship	Hard	New connections	Bring two hobby groups together for one activity	-
+1379	Friendship	Hard	New connections	Start a recurring open lunch table	-
+1380	Friendship	Hard	New connections	Help run a welcome programme for newcomers	-
+1381	Friendship	Easy	Supporting friends	Remember a friend’s first day at a new job	-
+1382	Friendship	Easy	Supporting friends	Offer a choice between company and space	-
+1383	Friendship	Easy	Supporting friends	Wish someone well before a presentation	-
+1384	Friendship	Easy	Supporting friends	Check whether a friend wants visitors	-
+1385	Friendship	Easy	Supporting friends	Encourage an effort that went unnoticed	-
+1386	Friendship	Medium	Supporting friends	Offer a practice audience for a speech	-
+1387	Friendship	Medium	Supporting friends	Help compare two options without choosing for a friend	-
+1388	Friendship	Medium	Supporting friends	Plan errands with a friend facing a busy week	-
+1389	Friendship	Medium	Supporting friends	Offer a quiet place to work	-
+1390	Friendship	Medium	Supporting friends	Help during a friend’s first week in a new home	-
+1391	Friendship	Medium	Supporting friends	Help prepare questions for an important meeting	-
+1392	Friendship	Hard	Supporting friends	Celebrate a friend’s personal milestone	-
+1393	Friendship	Hard	Supporting friends	Take on an agreed part of a friend’s event preparations	-
+1394	Friendship	Hard	Supporting friends	Organise a support rota with permission	-
+1395	Friendship	Hard	Supporting friends	Help a friend finish a long-delayed creative project	-
+1396	Kindness and integrity	Easy	Credit where it’s due	Name the person whose idea helped when you share the result	-
+1397	Kindness and integrity	Easy	Pass the floor	When someone gets interrupted, give them a chance to finish their point	-
+1398	Kindness and integrity	Easy	Leave a little extra	Refill a shared supply before it runs out	-
+1399	Kindness and integrity	Easy	Room at the table	Offer someone on the edge of a group an invitation to join, and let them decide	-
+1400	Kindness and integrity	Easy	The second message	Follow up about something a friend said mattered to them, without waiting for a reminder	-
+1401	Kindness and integrity	Medium	Before they ask	Tell someone you will miss a commitment before the deadline and offer a realistic new plan	-
+1402	Kindness and integrity	Medium	Correct the record	Correct an inaccurate claim you made with the same people who heard it	-
+1403	Kindness and integrity	Medium	No audience	Do a useful shared task that usually goes unnoticed and leave the credit unclaimed	-
+1404	Kindness and integrity	Hard	Make it right	Name a mistake, acknowledge its impact and carry out a repair you can make yourself	-
+1405	Kindness and integrity	Hard	Quiet reliability	Keep a recurring commitment to help someone for four weeks, including arranging cover if needed	-
+1406	Kindness and integrity	Easy	Fairness	Point out when someone was ahead in a queue	-
+1407	Kindness and integrity	Easy	Fairness	Make room for people leaving before boarding	-
+1408	Kindness and integrity	Easy	Fairness	Return excess change you notice receiving	-
+1409	Kindness and integrity	Medium	Fairness	Give up a turn taken by mistake	-
+1410	Kindness and integrity	Medium	Fairness	Rotate an unpopular shared job fairly	-
+1411	Kindness and integrity	Medium	Fairness	Invite an overlooked person to nominate an option	-
+1412	Kindness and integrity	Medium	Fairness	Make a fair draw for a limited resource	-
+1413	Kindness and integrity	Hard	Fairness	Fix a biased rule in a game you run	-
+1414	Kindness and integrity	Hard	Fairness	Publish clear criteria before judging a contest	-
+1415	Kindness and integrity	Hard	Fairness	Redesign a selection process for anonymous entries	-
+1416	Kindness and integrity	Easy	Borrowing	Ask before using a colleague’s supplies	-
+1417	Kindness and integrity	Easy	Borrowing	Tell a lender when to expect a return	-
+1418	Kindness and integrity	Easy	Borrowing	Label a borrowed item with its owner’s name	-
+1419	Kindness and integrity	Medium	Borrowing	Clean a borrowed tool before returning it	-
+1420	Kindness and integrity	Medium	Borrowing	Replace a consumable used while borrowing equipment	-
+1421	Kindness and integrity	Medium	Borrowing	Report a fault in shared equipment	-
+1422	Kindness and integrity	Medium	Borrowing	Ask for an extension before a return date passes	-
+1423	Kindness and integrity	Hard	Borrowing	Arrange a repair for something you damaged with permission	-
+1424	Kindness and integrity	Hard	Borrowing	Reunite a borrowed set with its missing parts	-
+1425	Kindness and integrity	Hard	Borrowing	Reconcile a club’s equipment inventory with its members	-
+1426	Kindness and integrity	Easy	Welcoming spaces	Clear your belongings from an unneeded seat	-
+1427	Kindness and integrity	Easy	Welcoming spaces	Keep a shared entrance clear after a delivery	-
+1428	Kindness and integrity	Easy	Welcoming spaces	Point out quieter seating to a visitor	-
+1429	Kindness and integrity	Medium	Welcoming spaces	Make a large-print version of a notice	-
+1430	Kindness and integrity	Medium	Welcoming spaces	Add a text description to a shared picture	-
+1431	Kindness and integrity	Medium	Welcoming spaces	Include an accessible entrance in an invitation	-
+1432	Kindness and integrity	Medium	Welcoming spaces	Offer written instructions alongside a spoken explanation	-
+1433	Kindness and integrity	Hard	Welcoming spaces	Check venue access before inviting a group	-
+1434	Kindness and integrity	Hard	Welcoming spaces	Create a quiet participation option for an event	-
+1435	Kindness and integrity	Medium	Welcoming spaces	Audit a club’s welcome materials with newcomers	-
+1436	Kindness and integrity	Easy	Workplace generosity	Share a shortcut that saves a teammate time	-
+1437	Kindness and integrity	Easy	Workplace generosity	Mention a colleague’s contribution to the organiser	-
+1438	Kindness and integrity	Easy	Workplace generosity	Send notes to someone who missed a meeting	-
+1439	Kindness and integrity	Medium	Workplace generosity	Offer to take notes for a busy colleague	-
+1440	Kindness and integrity	Medium	Workplace generosity	Share a useful template with instructions	-
+1441	Kindness and integrity	Medium	Workplace generosity	Turn a repeated answer into a help page	-
+1442	Kindness and integrity	Medium	Workplace generosity	Make a glossary for new teammates	-
+1443	Kindness and integrity	Hard	Workplace generosity	Write a recommendation for someone you worked with	-
+1444	Kindness and integrity	Hard	Workplace generosity	Document an unwritten process for the next person	-
+1445	Kindness and integrity	Medium	Workplace generosity	Test an onboarding guide with a newcomer	-
+1446	Kindness and integrity	Easy	Honest dealings	Disclose a defect before giving an item away	-
+1447	Kindness and integrity	Easy	Honest dealings	Separate fact and opinion in a review	-
+1448	Kindness and integrity	Easy	Honest dealings	State a limitation of something you recommend	-
+1449	Kindness and integrity	Medium	Honest dealings	Correct an exaggerated claim in your profile	-
+1450	Kindness and integrity	Medium	Honest dealings	Disclose a personal interest before recommending a service	-
+1451	Kindness and integrity	Medium	Honest dealings	Report a duplicate payment to the original provider	-
+1452	Kindness and integrity	Medium	Honest dealings	Tell a collaborator when you used outside assistance	-
+1453	Kindness and integrity	Hard	Honest dealings	Acknowledge an overlooked source in a project	-
+1454	Kindness and integrity	Hard	Honest dealings	Resolve an outstanding shared expense transparently	-
+1455	Kindness and integrity	Hard	Honest dealings	Prepare an itemised account of a community project’s spending	-
+1456	Kindness and integrity	Easy	Neighbourhood care	Report a broken public bench	-
+1457	Kindness and integrity	Easy	Neighbourhood care	Move a bin you left blocking a path	-
+1458	Kindness and integrity	Easy	Neighbourhood care	Thank someone maintaining a shared space	-
+1459	Kindness and integrity	Medium	Neighbourhood care	Submit a correction to outdated public opening hours	-
+1460	Kindness and integrity	Medium	Neighbourhood care	Report a damaged public direction sign	-
+1461	Kindness and integrity	Medium	Neighbourhood care	Ask before tending a shared garden bed	-
+1462	Kindness and integrity	Medium	Neighbourhood care	Make a notice for a building maintenance day	-
+1463	Kindness and integrity	Hard	Neighbourhood care	Help collect reusable packing boxes	-
+1464	Kindness and integrity	Hard	Neighbourhood care	Organise a courtyard planting day with permission	-
+1465	Kindness and integrity	Hard	Neighbourhood care	Coordinate upkeep of a shared space for a season	-
+1466	Kindness and integrity	Easy	Attention	Put down your screen when someone asks for help	-
+1467	Kindness and integrity	Easy	Attention	Ask a quiet participant which option they prefer	-
+1468	Kindness and integrity	Easy	Attention	Use someone’s preferred name in an introduction	-
+1469	Kindness and integrity	Medium	Attention	Mention a specific strength in a beginner’s project	-
+1470	Kindness and integrity	Medium	Attention	Attend a friend’s small public performance	-
+1471	Kindness and integrity	Medium	Attention	Ask a maker about their process	-
+1472	Kindness and integrity	Medium	Attention	Listen to a neighbour’s story about the area	-
+1473	Kindness and integrity	Hard	Attention	Give feedback on a draft by invitation	-
+1474	Kindness and integrity	Hard	Attention	Help with cleanup after an amateur event	-
+1475	Kindness and integrity	Hard	Attention	Offer regular practice feedback to a beginner for a month	-
+1476	Kindness and integrity	Easy	Sharing	Leave a reusable bag ready for a guest	-
+1477	Kindness and integrity	Easy	Sharing	Offer spare moving boxes before recycling	-
+1478	Kindness and integrity	Easy	Sharing	Check a charity’s requested items before donating	-
+1479	Kindness and integrity	Medium	Sharing	Pass unused craft supplies to a group that wants them	-
+1480	Kindness and integrity	Medium	Sharing	Assemble a complete game from spare pieces for donation	-
+1481	Kindness and integrity	Medium	Sharing	Offer a working device with charger and instructions	-
+1482	Kindness and integrity	Medium	Sharing	Contribute a requested book to a reading group	-
+1483	Kindness and integrity	Hard	Sharing	Arrange a collection of unused school supplies	-
+1484	Kindness and integrity	Hard	Sharing	Organise a swap for outgrown equipment	-
+1485	Kindness and integrity	Hard	Sharing	Set up a reusable community event kit	-
+1486	Kindness and integrity	Easy	Owning mistakes	Correct a name you misspelled publicly	-
+1487	Kindness and integrity	Easy	Owning mistakes	Admit when you do not know an answer	-
+1488	Kindness and integrity	Easy	Owning mistakes	Notify someone promptly about a double booking	-
+1489	Kindness and integrity	Medium	Owning mistakes	Replace a lost item after agreeing on a replacement	-
+1490	Kindness and integrity	Medium	Owning mistakes	Fix an error in instructions you shared	-
+1491	Kindness and integrity	Medium	Owning mistakes	Correct a mistaken attribution	-
+1492	Kindness and integrity	Medium	Owning mistakes	Give a revised date for a delay you caused	-
+1493	Kindness and integrity	Hard	Owning mistakes	Finish an overdue responsibility without passing it on	-
+1494	Kindness and integrity	Hard	Owning mistakes	Repair an error that created extra work for someone else	-
+1495	Kindness and integrity	Hard	Owning mistakes	Change a shared process to prevent a mistake recurring	-
+1496	Emotional intelligence	Easy	Naming feelings	Choose a more precise word than fine for your mood	-
+1497	Emotional intelligence	Easy	Naming feelings	Name two feelings about one change	-
+1498	Emotional intelligence	Easy	Naming feelings	Distinguish disappointment from anger in a recent situation	-
+1499	Emotional intelligence	Medium	Naming feelings	Identify the wish behind a moment of envy	-
+1500	Emotional intelligence	Medium	Naming feelings	Describe a feeling without assigning blame	Similar to 1313
+1501	Emotional intelligence	Medium	Naming feelings	Link an emotion to an unmet expectation	-
+1502	Emotional intelligence	Medium	Naming feelings	Notice a feeling that changed with new information	-
+1503	Emotional intelligence	Hard	Naming feelings	Compare feelings before and after a difficult task	-
+1504	Emotional intelligence	Hard	Naming feelings	Make a vocabulary wheel for feelings you confuse	-
+1505	Emotional intelligence	Hard	Naming feelings	Identify a recurring emotional pattern across a month	-
+1506	Emotional intelligence	Easy	Reading situations	Think of a second explanation for a short reply	-
+1507	Emotional intelligence	Easy	Reading situations	Notice how tone changes a phrase	-
+1508	Emotional intelligence	Easy	Reading situations	Ask what a pause meant instead of assuming	-
+1509	Emotional intelligence	Medium	Reading situations	Check whether a joke landed as intended	-
+1510	Emotional intelligence	Medium	Reading situations	Consider how an invitation sounds to a newcomer	-
+1511	Emotional intelligence	Medium	Reading situations	Identify a misunderstanding caused by text messages	-
+1512	Emotional intelligence	Medium	Reading situations	Describe a situation from a bystander’s viewpoint	-
+1513	Emotional intelligence	Hard	Reading situations	Write two plausible accounts of one awkward encounter	-
+1514	Emotional intelligence	Hard	Reading situations	Find a cultural difference behind a communication mix-up	-
+1515	Emotional intelligence	Hard	Reading situations	Retell a disagreement without using personality labels	-
+1516	Emotional intelligence	Easy	Responding deliberately	Pause before replying to an irritating comment	-
+1517	Emotional intelligence	Easy	Responding deliberately	Move a heated draft out of the send box	-
+1518	Emotional intelligence	Easy	Responding deliberately	Name your desired outcome before responding	-
+1519	Emotional intelligence	Medium	Responding deliberately	Rewrite sarcasm as a straightforward question	-
+1520	Emotional intelligence	Medium	Responding deliberately	Choose a better time to answer a complicated request	-
+1521	Emotional intelligence	Medium	Responding deliberately	Ask for clarification before defending yourself	-
+1522	Emotional intelligence	Medium	Responding deliberately	Pause a competitive game when frustration changes your behaviour	-
+1523	Emotional intelligence	Hard	Responding deliberately	Separate useful criticism from its tone before answering	-
+1524	Emotional intelligence	Hard	Responding deliberately	Replace a defensive response with a specific question	-
+1525	Emotional intelligence	Hard	Responding deliberately	Use a planned pause in three different situations	-
+1526	Emotional intelligence	Easy	Good moments	Identify the best unexpected detail of your day	-
+1527	Emotional intelligence	Easy	Good moments	Notice a pleasant sound you usually tune out	-
+1528	Emotional intelligence	Easy	Good moments	Name a recent moment of relief	-
+1529	Emotional intelligence	Medium	Good moments	Revisit a place linked to a proud moment	-
+1530	Emotional intelligence	Medium	Good moments	List ordinary things you would miss	-
+1531	Emotional intelligence	Medium	Good moments	Describe a happy memory using five senses	-
+1532	Emotional intelligence	Medium	Good moments	Choose a way to celebrate progress before finishing a project	-
+1533	Emotional intelligence	Hard	Good moments	Assemble a private collection of encouraging messages	-
+1534	Emotional intelligence	Hard	Good moments	Make a timeline of small turning points in a good year	-
+1535	Emotional intelligence	Hard	Good moments	Keep a weekly record of moments worth repeating for a season	-
+1536	Emotional intelligence	Easy	Self-respect	Replace a harsh self-label with a description of events	-
+1537	Emotional intelligence	Easy	Self-respect	Acknowledge one thing you handled well today	-
+1538	Emotional intelligence	Easy	Self-respect	Accept a compliment with a simple thank you	-
+1539	Emotional intelligence	Medium	Self-respect	Give yourself the advice you would give a friend	-
+1540	Emotional intelligence	Medium	Self-respect	Name a strength used in a difficult situation	-
+1541	Emotional intelligence	Medium	Self-respect	Identify a standard you hold only yourself to	-
+1542	Emotional intelligence	Medium	Self-respect	Let a harmless imperfection stand in a finished task	-
+1543	Emotional intelligence	Hard	Self-respect	Compare an old attempt with your latest work fairly	-
+1544	Emotional intelligence	Hard	Self-respect	Write a supportive response to an old disappointment	-
+1545	Emotional intelligence	Hard	Self-respect	Create a record of challenges you once thought impossible	-
+1546	Emotional intelligence	Easy	Handling change	Name something that stayed familiar after a change	-
+1547	Emotional intelligence	Easy	Handling change	Pick one part of a changed plan you still control	-
+1548	Emotional intelligence	Easy	Handling change	Recognise a routine you have outgrown	-
+1549	Emotional intelligence	Medium	Handling change	Make an alternative plan for a cancelled outing	-
+1550	Emotional intelligence	Medium	Handling change	Find a familiar activity in a new neighbourhood	-
+1551	Emotional intelligence	Medium	Handling change	Give an old ritual a new setting	-
+1552	Emotional intelligence	Medium	Handling change	Identify something useful about an unexpected delay	-
+1553	Emotional intelligence	Hard	Handling change	Plan a farewell to a place that mattered	-
+1554	Emotional intelligence	Hard	Handling change	Create a first-week guide for your own new role	-
+1555	Emotional intelligence	Hard	Handling change	Rebuild a favourite routine after a major life transition	-
+1556	Emotional intelligence	Easy	Empathy	Offer a choice to someone who seems left out	-
+1557	Emotional intelligence	Easy	Empathy	Ask what was hardest about someone’s recent experience	-
+1558	Emotional intelligence	Easy	Empathy	Acknowledge disappointment without trying to cheer it away	-
+1559	Emotional intelligence	Medium	Empathy	Respond to success without comparing it to yours	-
+1560	Emotional intelligence	Medium	Empathy	Ask about the effort behind an achievement	-
+1561	Emotional intelligence	Medium	Empathy	Consider what a rule costs the person following it	-
+1562	Emotional intelligence	Medium	Empathy	Read a first-person account of an unfamiliar experience	-
+1563	Emotional intelligence	Hard	Empathy	Describe a conflict from its least powerful participant’s perspective	-
+1564	Emotional intelligence	Hard	Empathy	Adapt a group plan after hearing a barrier someone faces	-
+1565	Emotional intelligence	Hard	Empathy	Change a recurring practice after listening to people it affects	-
+1566	Emotional intelligence	Easy	Values	Name a value behind a decision today	-
+1567	Emotional intelligence	Easy	Values	Identify a trait you respect in a fictional character	-
+1568	Emotional intelligence	Easy	Values	Choose something you would do without recognition	-
+1569	Emotional intelligence	Medium	Values	Find an example of a value in your calendar	-
+1570	Emotional intelligence	Medium	Values	Describe a time convenience competed with fairness	-
+1571	Emotional intelligence	Medium	Values	Identify a goal inherited from someone else	-
+1572	Emotional intelligence	Medium	Values	Choose a small action matching a stated priority	-
+1573	Emotional intelligence	Hard	Values	Reconsider a commitment that conflicts with your values	-
+1574	Emotional intelligence	Hard	Values	Make a decision guide for competing priorities	-
+1575	Emotional intelligence	Hard	Values	Redirect a month of spare time toward a neglected value	-
+1576	Emotional intelligence	Easy	Limits	Notice your earliest sign of needing a break	-
+1577	Emotional intelligence	Easy	Limits	Name a situation where you need thinking time	-
+1578	Emotional intelligence	Easy	Limits	Check your energy before adding evening plans	-
+1579	Emotional intelligence	Medium	Limits	Leave a social event at the time you planned	-
+1580	Emotional intelligence	Medium	Limits	Ask for a quieter place for a conversation	-
+1581	Emotional intelligence	Medium	Limits	Plan recovery time after hosting	-
+1582	Emotional intelligence	Medium	Limits	Distinguish a request for help from a responsibility you own	-
+1583	Emotional intelligence	Hard	Limits	Renegotiate a commitment that no longer fits	-
+1584	Emotional intelligence	Hard	Limits	Arrange a sustainable division of a shared responsibility	-
+1585	Emotional intelligence	Hard	Limits	Protect a weekly rest period through a busy season	-
+1586	Emotional intelligence	Easy	Resilience	Identify a lesson from a recent setback	-
+1587	Emotional intelligence	Easy	Resilience	Name a skill that helped you through a past change	-
+1588	Emotional intelligence	Easy	Resilience	Acknowledge effort after losing a game	-
+1589	Emotional intelligence	Medium	Resilience	Separate an unsuccessful attempt from the larger goal	-
+1590	Emotional intelligence	Medium	Resilience	Make a second attempt using a different strategy	-
+1591	Emotional intelligence	Medium	Resilience	Ask an experienced person about an early failure	-
+1592	Emotional intelligence	Medium	Resilience	Find an alternative to an opportunity you missed	-
+1593	Emotional intelligence	Hard	Resilience	Share a setback and its practical lesson	-
+1594	Emotional intelligence	Hard	Resilience	Return to an activity you abandoned after embarrassment	-
+1595	Emotional intelligence	Hard	Resilience	Complete a revised version of a project that failed at first	-
+1596	Everyday life skills	Easy	Who says so?	Leave an unfamiliar website and check what two independent sources say about its publisher	-
+1597	Everyday life skills	Easy	One sentence	Sum up a complicated message in one sentence that says who needs to do what and by when	-
+1598	Everyday life skills	Easy	The hidden cost	Compare two offers for the same service over a full year, including setup fees	Check effort
+1599	Everyday life skills	Medium	Read the fine print	Find the cancellation deadline, refund conditions and contact method for a booking you made	-
+1600	Everyday life skills	Medium	Off the grid	Download a local map and find a route between two landmarks with your phone offline	-
+1601	Everyday life skills	Medium	The real backup test	Restore a copy of one backed-up file to a different folder and check it opens	-
+1602	Everyday life skills	Medium	Room for everyone	Add accurate captions to a short video you made and watch it with the sound off	-
+1603	Everyday life skills	Medium	Working estimate	Estimate the materials needed for a small project, measure them and explain the biggest difference	-
+1604	Everyday life skills	Hard	Read the room	Explain the same topic to a beginner and an experienced person, changing your examples for each	-
+1605	Everyday life skills	Hard	Hand it over	Write instructions for a task you know well and improve them after a willing tester tries them without hints	-
+1606	Everyday life skills	Easy	Kitchen basics	Check how many teaspoons fill your tablespoon	-
+1607	Everyday life skills	Easy	Kitchen basics	Identify where you keep your least used utensil	-
+1608	Everyday life skills	Easy	Kitchen basics	Learn the symbols on your oven controls	-
+1609	Everyday life skills	Medium	Kitchen basics	Scale a recipe from four portions to three	-
+1610	Everyday life skills	Medium	Kitchen basics	Balance a tart dressing by adjusting one ingredient	-
+1611	Everyday life skills	Medium	Kitchen basics	Make a smooth sauce using a whisk	-
+1612	Everyday life skills	Medium	Kitchen basics	Prepare a meal using just one pan	-
+1613	Everyday life skills	Hard	Kitchen basics	Time three dishes to finish together	-
+1614	Everyday life skills	Hard	Kitchen basics	Prepare two different dishes using the same cooked base	-
+1615	Everyday life skills	Hard	Kitchen basics	Plan and cook a week of dinners from one shopping trip	-
+1616	Everyday life skills	Easy	Food craft	Identify a spice by smell in your kitchen	-
+1617	Everyday life skills	Easy	Food craft	Separate an egg yolk from the white	-
+1618	Everyday life skills	Easy	Food craft	Estimate a portion without scales and check it	-
+1619	Everyday life skills	Medium	Food craft	Make fresh pasta dough by hand	-
+1620	Everyday life skills	Medium	Food craft	Shape filled dumplings with a sealed edge	-
+1621	Everyday life skills	Medium	Food craft	Prepare a smooth fruit compote	-
+1622	Everyday life skills	Medium	Food craft	Bake biscuits of equal size	-
+1623	Everyday life skills	Hard	Food craft	Make layered pastry from scratch	-
+1624	Everyday life skills	Hard	Food craft	Bake a pie with a woven top	-
+1625	Everyday life skills	Hard	Food craft	Prepare a complete afternoon tea for guests from scratch	-
+1626	Everyday life skills	Easy	Clothing care	Read all symbols on a garment care label	-
+1627	Everyday life skills	Easy	Clothing care	Find the grain direction of a woven fabric	-
+1628	Everyday life skills	Easy	Clothing care	Pair a spare button with its garment	-
+1629	Everyday life skills	Medium	Clothing care	Shorten trousers with a stitched hem	-
+1630	Everyday life skills	Medium	Clothing care	Replace a shoelace and match the original lacing	-
+1631	Everyday life skills	Medium	Clothing care	Use a sweater comb to remove pilling	-
+1632	Everyday life skills	Medium	Clothing care	Sew a loop for hanging a towel	-
+1633	Everyday life skills	Hard	Clothing care	Darn a worn sock by weaving across the gap	-
+1634	Everyday life skills	Hard	Clothing care	Take in a loose waistband	-
+1635	Everyday life skills	Hard	Clothing care	Alter a second-hand garment to fit its new owner	-
+1636	Everyday life skills	Easy	Household fixes	Identify a matching screwdriver for a furniture screw	-
+1637	Everyday life skills	Easy	Household fixes	Measure the diameter of a replacement knob	-
+1638	Everyday life skills	Easy	Household fixes	Locate the model number of an appliance	-
+1639	Everyday life skills	Medium	Household fixes	Replace a missing drawer pull	-
+1640	Everyday life skills	Medium	Household fixes	Adjust a cabinet hinge to align the doors	-
+1641	Everyday life skills	Medium	Household fixes	Fit felt pads beneath noisy furniture	-
+1642	Everyday life skills	Medium	Household fixes	Replace a worn door draught strip	-
+1643	Everyday life skills	Hard	Household fixes	Refit a sticking drawer so it slides freely	-
+1644	Everyday life skills	Hard	Household fixes	Build a removable divider for an awkward shelf	-
+1645	Everyday life skills	Medium	Household fixes	Refurbish a complete set of kitchen cabinet handles	-
+1646	Everyday life skills	Easy	Measuring up	Measure a room by stride and compare with a tape	-
+1647	Everyday life skills	Easy	Measuring up	Find the centre of a rectangular board	-
+1648	Everyday life skills	Easy	Measuring up	Read a measurement in inches and centimetres	-
+1649	Everyday life skills	Medium	Measuring up	Calculate how many tiles a floor needs including edge cuts	-
+1650	Everyday life skills	Medium	Measuring up	Calculate the area of an irregular room	-
+1651	Everyday life skills	Medium	Measuring up	Check a corner for squareness using diagonals	-
+1652	Everyday life skills	Medium	Measuring up	Make a paper template for a curved surface	-
+1653	Everyday life skills	Hard	Measuring up	Plan cuts to minimise fabric waste	-
+1654	Everyday life skills	Hard	Measuring up	Create a scale model before moving furniture	-
+1655	Everyday life skills	Medium	Measuring up	Plan a room layout meeting five real constraints	-
+1656	Everyday life skills	Easy	Travel skills	Locate north on a station map	-
+1657	Everyday life skills	Easy	Travel skills	Identify travel direction from a platform sign	-
+1658	Everyday life skills	Easy	Travel skills	Find the fare zone for a destination	-
+1659	Everyday life skills	Medium	Travel skills	Read a timetable that crosses midnight	-
+1660	Everyday life skills	Medium	Travel skills	Buy the correct ticket for a trip with a transfer	-
+1661	Everyday life skills	Medium	Travel skills	Find a luggage locker and check closing time	-
+1662	Everyday life skills	Medium	Travel skills	Plan accessible alternatives at each transfer	-
+1663	Everyday life skills	Hard	Travel skills	Navigate an unfamiliar interchange using signs alone	-
+1664	Everyday life skills	Hard	Travel skills	Complete a journey using three transport networks	-
+1665	Everyday life skills	Hard	Travel skills	Take a multi-day trip using only public transport	-
+1666	Everyday life skills	Easy	Bike care	Find the tyre size marked on a bike	-
+1667	Everyday life skills	Easy	Bike care	Identify the gear shifters on a bicycle	-
+1668	Everyday life skills	Easy	Bike care	Locate your bicycle frame number	-
+1669	Everyday life skills	Medium	Bike care	Remove and refit a detachable bicycle basket	-
+1670	Everyday life skills	Medium	Bike care	Fit a bell within easy reach	-
+1671	Everyday life skills	Medium	Bike care	Clean road grime from a bike frame	-
+1672	Everyday life skills	Medium	Bike care	Use a floor pump that matches your valve type	-
+1673	Everyday life skills	Hard	Bike care	Replace worn handlebar grips at a workshop	-
+1674	Everyday life skills	Hard	Bike care	Learn to adjust gears with a mechanic	-
+1675	Everyday life skills	Hard	Bike care	Complete a supervised bicycle maintenance course	-
+1676	Everyday life skills	Easy	Digital housekeeping	Find where your browser saves downloads	-
+1677	Everyday life skills	Easy	Digital housekeeping	Check which app uses most storage	-
+1678	Everyday life skills	Easy	Digital housekeeping	Find the file extension of a document	-
+1679	Everyday life skills	Medium	Digital housekeeping	Change the default application for a file type	-
+1680	Everyday life skills	Medium	Digital housekeeping	Export a calendar to a local file	-
+1681	Everyday life skills	Medium	Digital housekeeping	Create a keyboard shortcut for a frequent action	-
+1682	Everyday life skills	Medium	Digital housekeeping	Find a file using date and type filters	-
+1683	Everyday life skills	Hard	Digital housekeeping	Move a photo collection while preserving capture dates	-
+1684	Everyday life skills	Hard	Digital housekeeping	Build a searchable index of personal documents	-
+1685	Everyday life skills	Medium	Digital housekeeping	Migrate a workspace to a new device and verify it	-
+1686	Everyday life skills	Easy	Spreadsheets	Freeze the heading row of a long table	-
+1687	Everyday life skills	Easy	Spreadsheets	Sort a table without breaking up rows	-
+1688	Everyday life skills	Easy	Spreadsheets	Format a column to show percentages	-
+1689	Everyday life skills	Medium	Spreadsheets	Find duplicate rows using a formula	-
+1690	Everyday life skills	Medium	Spreadsheets	Build a dropdown list of valid entries	-
+1691	Everyday life skills	Medium	Spreadsheets	Calculate a running total for a hobby log	-
+1692	Everyday life skills	Medium	Spreadsheets	Highlight overdue tasks automatically in a spreadsheet	-
+1693	Everyday life skills	Hard	Spreadsheets	Join two tables using a shared identifier	-
+1694	Everyday life skills	Hard	Spreadsheets	Summarise a collection in a pivot table	-
+1695	Everyday life skills	Hard	Spreadsheets	Build an inventory tracker with automatic stock alerts	-
+1696	Everyday life skills	Easy	Documents	Find a word in a long document	-
+1697	Everyday life skills	Easy	Documents	Insert a page number in a footer	-
+1698	Everyday life skills	Easy	Documents	Use a heading style instead of enlarging text	-
+1699	Everyday life skills	Medium	Documents	Create an automatic table of contents	-
+1700	Everyday life skills	Medium	Documents	Export a document with working internal links	-
+1701	Everyday life skills	Medium	Documents	Set different margins for a single page	-
+1702	Everyday life skills	Medium	Documents	Make a printable form with aligned fields	-
+1703	Everyday life skills	Hard	Documents	Prepare personalised invitations using mail merge	-
+1704	Everyday life skills	Hard	Documents	Compare document versions and reconcile edits	-
+1705	Everyday life skills	Medium	Documents	Typeset and print a double-sided booklet in page order	-
+1706	Everyday life skills	Easy	Getting organised	Give spare keys a consistent place	-
+1707	Everyday life skills	Easy	Getting organised	Photograph a packed box before closing it	-
+1708	Everyday life skills	Easy	Getting organised	Find a manual using an exact model number	-
+1709	Everyday life skills	Medium	Getting organised	Create a parts bag for disassembled furniture	-
+1710	Everyday life skills	Medium	Getting organised	Make a rotating list of infrequent chores	-
+1711	Everyday life skills	Medium	Getting organised	Prepare a box for returns and donations	-
+1712	Everyday life skills	Medium	Getting organised	Map items stored out of sight	-
+1713	Everyday life skills	Hard	Getting organised	Create a system for tracking borrowed items	-
+1714	Everyday life skills	Hard	Getting organised	Set up a seasonal clothing rotation	-
+1715	Everyday life skills	Hard	Getting organised	Organise a move using numbered boxes and a contents list	-
+1716	Everyday life skills	Easy	Repair and reuse	Identify which piece broke on an everyday object	-
+1717	Everyday life skills	Easy	Repair and reuse	Find a spare parts diagram for something you own	-
+1718	Everyday life skills	Easy	Repair and reuse	Recover fasteners from a discarded item you own	-
+1719	Everyday life skills	Medium	Repair and reuse	Replace a broken backpack buckle	-
+1720	Everyday life skills	Medium	Repair and reuse	Reattach a loose notebook cover	-
+1721	Everyday life skills	Medium	Repair and reuse	Turn an old towel into washable cleaning pads	-
+1722	Everyday life skills	Medium	Repair and reuse	Make a replacement pull tab for a zip	-
+1723	Everyday life skills	Hard	Repair and reuse	Rebind a damaged personal paperback	-
+1724	Everyday life skills	Hard	Repair and reuse	Restore a worn bag with a new lining	-
+1725	Everyday life skills	Hard	Repair and reuse	Remake a discarded textile into a useful household set	-
+1726	Everyday life skills	Easy	Wayfinding	Find the scale on a printed map	-
+1727	Everyday life skills	Easy	Wayfinding	Identify a contour line and its height	-
+1728	Everyday life skills	Easy	Wayfinding	Match a map symbol to a visible feature	-
+1729	Everyday life skills	Medium	Wayfinding	Estimate route length with a piece of string	-
+1730	Everyday life skills	Medium	Wayfinding	Orient a map using two visible landmarks	-
+1731	Everyday life skills	Medium	Wayfinding	Choose a gentler route by comparing contours	-
+1732	Everyday life skills	Medium	Wayfinding	Use a compass to identify a distant landmark	-
+1733	Everyday life skills	Hard	Wayfinding	Navigate between three marked points in a park	-
+1734	Everyday life skills	Hard	Wayfinding	Follow a pocket route card without a phone	-
+1735	Everyday life skills	Hard	Wayfinding	Complete a formal navigation skills course	-
+1736	Everyday life skills	Easy	Everyday administration	Find the notice period on a current agreement	-
+1737	Everyday life skills	Easy	Everyday administration	Identify who issued an important document	-
+1738	Everyday life skills	Easy	Everyday administration	Check what a booking reference covers	-
+1739	Everyday life skills	Medium	Everyday administration	Request an itemised receipt for a service	-
+1740	Everyday life skills	Medium	Everyday administration	List renewal dates for household services	-
+1741	Everyday life skills	Medium	Everyday administration	Arrange delivery to an alternative pickup point	-
+1742	Everyday life skills	Medium	Everyday administration	Obtain a replacement for a lost membership card	-
+1743	Everyday life skills	Hard	Everyday administration	Complete a warranty claim with documentation	-
+1744	Everyday life skills	Hard	Everyday administration	Compare written quotes for a substantial home project	-
+1745	Everyday life skills	Medium	Everyday administration	Coordinate a household service change from notice to final confirmation	-
+1746	Discipline and habits	Easy	Remove one obstacle	Put the tool for a habit where you will need it and use it at the next opportunity	-
+1747	Discipline and habits	Easy	Time detective	Guess how long an everyday task takes, time it once and compare the two numbers	-
+1748	Discipline and habits	Easy	What do I know?	Separate a frustrating event into one observed fact and one assumption you made	-
+1749	Discipline and habits	Easy	Give yourself a minute	Ask for time to check your commitments before accepting a new responsibility	-
+1750	Discipline and habits	Medium	Back after a miss	Return to a habit at the next opportunity after missing it, without doubling the workload	-
+1751	Discipline and habits	Medium	The smallest version	Define a version of a routine you can do on a busy day and use it on one	-
+1752	Discipline and habits	Medium	Future trouble	Imagine a plan has failed, name two plausible causes and change the plan to address one	-
+1753	Discipline and habits	Medium	Put a limit on it	Set a stopping point before starting an open-ended task and stop there	-
+1754	Discipline and habits	Hard	Change my mind	Identify a belief you revised, the evidence that changed it and one decision you made differently	-
+1755	Discipline and habits	Hard	A better default	Change one recurring routine for four weeks, then compare how often you followed through before and after	-
+1756	Discipline and habits	Easy	Starting	Choose a specific cue for starting a routine	-
+1757	Discipline and habits	Easy	Starting	Open the exact page needed for tomorrow’s work	-
+1758	Discipline and habits	Easy	Starting	Prepare a two-minute warm-up for a skill	-
+1759	Discipline and habits	Medium	Starting	Begin a project before choosing its name	-
+1760	Discipline and habits	Medium	Starting	Pair a new action with a daily errand	-
+1761	Discipline and habits	Medium	Starting	Make the first step possible without buying anything	-
+1762	Discipline and habits	Medium	Starting	Start a postponed task alongside a willing friend	-
+1763	Discipline and habits	Hard	Starting	Test morning and evening starts for the same task	-
+1764	Discipline and habits	Hard	Starting	Restart a stalled project with a smaller first milestone	-
+1765	Discipline and habits	Hard	Starting	Complete a month of starting a chosen task at your planned cue	-
+1766	Discipline and habits	Easy	Attention	Move a distracting app off your home screen	-
+1767	Discipline and habits	Easy	Attention	Turn a cluttered browser session into one reading list	-
+1768	Discipline and habits	Easy	Attention	Choose one screen-free waiting activity	-
+1769	Discipline and habits	Medium	Attention	Finish a piece of work with your phone in another room	-
+1770	Discipline and habits	Medium	Attention	Set specific times for reading messages today	-
+1771	Discipline and habits	Medium	Attention	Complete a commute without opening an entertainment feed	-
+1772	Discipline and habits	Medium	Attention	Create a list for distracting thoughts during a task	-
+1773	Discipline and habits	Hard	Attention	Compare two work sessions in different locations	-
+1774	Discipline and habits	Hard	Attention	Rebuild your home screen around essential tools	-
+1775	Discipline and habits	Hard	Attention	Finish a personal project using scheduled offline work blocks	-
+1776	Discipline and habits	Easy	Consistency	Pick a visible place to track a routine	-
+1777	Discipline and habits	Easy	Consistency	Mark the first deliberate repetition of a new skill	-
+1778	Discipline and habits	Easy	Consistency	Identify a habit you already do reliably	-
+1779	Discipline and habits	Medium	Consistency	Keep a simple tally for a week without judging gaps	-
+1780	Discipline and habits	Medium	Consistency	Practise a routine in a second location	-
+1781	Discipline and habits	Medium	Consistency	Adapt a routine for a travel day	-
+1782	Discipline and habits	Medium	Consistency	Make a weekly review appointment and keep it	-
+1783	Discipline and habits	Hard	Consistency	Complete a habit on every weekday of your choice for a fortnight	-
+1784	Discipline and habits	Hard	Consistency	Test a new routine through a change in schedule	-
+1785	Discipline and habits	Epic	Consistency	Keep a chosen weekly practice going for six months	-
+1786	Discipline and habits	Easy	Time planning	Estimate the transition time between two appointments	-
+1787	Discipline and habits	Easy	Time planning	Add travel time to an upcoming commitment	-
+1788	Discipline and habits	Easy	Time planning	Reserve a short buffer after a meeting	-
+1789	Discipline and habits	Medium	Time planning	Plan tomorrow around a fixed departure time	-
+1790	Discipline and habits	Medium	Time planning	Match a difficult assignment to your best hour	-
+1791	Discipline and habits	Medium	Time planning	Divide a long task into sessions with clear endpoints	-
+1792	Discipline and habits	Medium	Time planning	Leave one afternoon slot open for overruns	-
+1793	Discipline and habits	Hard	Time planning	Compare a week of planned and actual work hours	-
+1794	Discipline and habits	Hard	Time planning	Reschedule a project after losing a day of work	-
+1795	Discipline and habits	Hard	Time planning	Deliver a multi-week project with time left for review	-
+1796	Discipline and habits	Easy	Finishing	Name the last person waiting on a task	-
+1797	Discipline and habits	Easy	Finishing	Choose one unfinished item to complete before starting another	-
+1798	Discipline and habits	Easy	Finishing	Define the final check for a small job	-
+1799	Discipline and habits	Medium	Finishing	Send a promised follow-up before beginning new work	-
+1800	Discipline and habits	Medium	Finishing	Clear the last step of a nearly finished application	-
+1801	Discipline and habits	Medium	Finishing	Put a finished project into regular use	-
+1802	Discipline and habits	Medium	Finishing	Deliver a draft at the agreed checkpoint	-
+1803	Discipline and habits	Hard	Finishing	Finish a hobby project using supplies already on hand	-
+1804	Discipline and habits	Hard	Finishing	Close every open action from one meeting	-
+1805	Discipline and habits	Hard	Finishing	Complete a project someone can use without ongoing help	-
+1806	Discipline and habits	Easy	Intentional choices	Delay an unplanned purchase until tomorrow	-
+1807	Discipline and habits	Easy	Intentional choices	Name one alternative to buying an upgrade	-
+1808	Discipline and habits	Easy	Intentional choices	Check your cupboard before adding to a shopping list	-
+1809	Discipline and habits	Medium	Intentional choices	Go to a shop with a list and follow it	-
+1810	Discipline and habits	Medium	Intentional choices	Unsubscribe from a tempting promotional feed	-
+1811	Discipline and habits	Medium	Intentional choices	Set a limit for a hobby purchase before browsing	-
+1812	Discipline and habits	Medium	Intentional choices	Compare a new purchase with repairing what you have	-
+1813	Discipline and habits	Hard	Intentional choices	Track which impulse purchases you still want a week later	-
+1814	Discipline and habits	Hard	Intentional choices	Use up existing hobby materials before restocking	-
+1815	Discipline and habits	Hard	Intentional choices	Complete a month with a planned allowance for optional purchases	-
+1816	Discipline and habits	Easy	Reliable systems	Put a return address on a reusable case	-
+1817	Discipline and habits	Easy	Reliable systems	Make a landing spot for tomorrow’s essentials	-
+1818	Discipline and habits	Easy	Reliable systems	Set a trigger for taking recycling out	-
+1819	Discipline and habits	Medium	Reliable systems	Assign each recurring errand a usual day	-
+1820	Discipline and habits	Medium	Reliable systems	Prepare a small kit for a recurring class	-
+1821	Discipline and habits	Medium	Reliable systems	Replace a repeated reminder with a visible cue	-
+1822	Discipline and habits	Medium	Reliable systems	Create a packing routine for spontaneous outings	-
+1823	Discipline and habits	Hard	Reliable systems	Test a shutdown routine at the end of five workdays	-
+1824	Discipline and habits	Hard	Reliable systems	Remove a repeated bottleneck from weekday mornings	-
+1825	Discipline and habits	Hard	Reliable systems	Run a household routine for a month using a reusable schedule	-
+1826	Discipline and habits	Easy	Review	Compare a prediction with today’s outcome	-
+1827	Discipline and habits	Easy	Review	Pick one activity to keep from a busy week	-
+1828	Discipline and habits	Easy	Review	Name a commitment that cost more time than expected	-
+1829	Discipline and habits	Medium	Review	Ask what to stop doing at your next project review	-
+1830	Discipline and habits	Medium	Review	Find a pattern in three missed deadlines	-
+1831	Discipline and habits	Medium	Review	Choose a measure of progress other than hours spent	-
+1832	Discipline and habits	Medium	Review	Set a review date for a personal experiment	-
+1833	Discipline and habits	Hard	Review	Compare two approaches to finishing the same kind of task	-
+1834	Discipline and habits	Hard	Review	Review a month of commitments and remove a recurring conflict	-
+1835	Discipline and habits	Medium	Review	Complete a quarterly review with one measurable change	-
+1836	Discipline and habits	Easy	Restarts	Identify the first sign a routine is slipping	-
+1837	Discipline and habits	Easy	Restarts	Choose a fallback location for an outdoor habit	-
+1838	Discipline and habits	Easy	Restarts	Set a new start date for a paused hobby	-
+1839	Discipline and habits	Medium	Restarts	Prepare a backup activity for a rainy afternoon	-
+1840	Discipline and habits	Medium	Restarts	Resume a project from its last working version	-
+1841	Discipline and habits	Medium	Restarts	Write a restart note before pausing a complicated task	-
+1842	Discipline and habits	Medium	Restarts	Find a smaller alternative to a cancelled class	-
+1843	Discipline and habits	Hard	Restarts	Recover a missed deadline with a revised delivery plan	-
+1844	Discipline and habits	Hard	Restarts	Finish a practice cycle after an unexpected interruption	-
+1845	Discipline and habits	Hard	Restarts	Complete a seasonal goal despite changing the original plan	-
+1846	Communication	Easy	Did I get that right?	Summarise what someone told you in your own words and invite a correction	-
+1847	Communication	Easy	Let the story breathe	Ask a follow-up about someone’s experience before sharing a similar story of your own	-
+1848	Communication	Easy	Good news deserves a minute	When someone shares good news, ask which part they are most excited about	-
+1849	Communication	Easy	Ask before sharing	Check before sharing someone else’s news or photograph and respect their answer	-
+1850	Communication	Medium	A clear no	Politely decline a request you cannot take on without inventing an excuse	-
+1851	Communication	Medium	Define the word	When a word causes confusion, ask what it means to the other person and give your own example	-
+1852	Communication	Medium	Clean request	Turn a vague hint into a direct request that leaves room for a no	-
+1853	Communication	Medium	Start again	Notice yourself interrupting, stop, apologise and give the other person the floor	-
+1854	Communication	Hard	Best case for the other side	Explain a view you disagree with fairly enough to include the strongest reason for holding it	-
+1855	Communication	Hard	Better meetings	Lead a discussion, invite people to contribute in writing and send a summary of decisions afterward	-
+1856	Communication	Easy	Clear writing	Put the requested action first in a message	-
+1857	Communication	Easy	Clear writing	Replace an acronym with plain words	-
+1858	Communication	Easy	Clear writing	Give an email a subject that names the decision	-
+1859	Communication	Medium	Clear writing	Rewrite a long message in half the words	-
+1860	Communication	Medium	Clear writing	Separate a request from its background in two paragraphs	-
+1861	Communication	Medium	Clear writing	Turn a confusing notice into numbered instructions	-
+1862	Communication	Medium	Clear writing	Write an invitation covering arrival and departure details	-
+1863	Communication	Hard	Clear writing	Explain a complicated rule in under 100 words	-
+1864	Communication	Hard	Clear writing	Turn a technical document into a one-page guide	-
+1865	Communication	Hard	Clear writing	Produce a guide that answers real questions from first-time users	-
+1866	Communication	Easy	Listening	Notice one word a speaker repeats	-
+1867	Communication	Easy	Listening	Ask for an example of a broad statement	-
+1868	Communication	Easy	Listening	Wait through a natural pause without filling it	-
+1869	Communication	Medium	Listening	Repeat a name or number back to check it	-
+1870	Communication	Medium	Listening	Ask which part of a story mattered most	-
+1871	Communication	Medium	Listening	Check whether a question has been answered before moving on	-
+1872	Communication	Medium	Listening	Listen for a request hidden inside a complaint	-
+1873	Communication	Hard	Listening	Summarise two speakers’ different priorities	-
+1874	Communication	Hard	Listening	Interview someone without following a prepared question list	-
+1875	Communication	Hard	Listening	Facilitate a listening session where each person has an equal turn	-
+1876	Communication	Easy	Storytelling	Open a story with a specific place	-
+1877	Communication	Easy	Storytelling	Describe a familiar sound without naming it	-
+1878	Communication	Easy	Storytelling	Tell a story with a surprising last sentence	-
+1879	Communication	Medium	Storytelling	Retell a memory in under a minute	-
+1880	Communication	Medium	Storytelling	Explain a turning point using one physical object	-
+1881	Communication	Medium	Storytelling	Tell the same event in present and past tense	-
+1882	Communication	Medium	Storytelling	Cut a digression from a story you often tell	-
+1883	Communication	Hard	Storytelling	Prepare a three-minute story with a clear change of stakes	-
+1884	Communication	Hard	Storytelling	Tell a story using only pictures and gestures	-
+1885	Communication	Hard	Storytelling	Perform a ten-minute original story for a willing audience	-
+1886	Communication	Easy	Asking well	Turn a yes-or-no question into an invitation to explain	-
+1887	Communication	Easy	Asking well	Ask one question without adding your own answer	-
+1888	Communication	Easy	Asking well	Ask what a successful result would look like	-
+1889	Communication	Medium	Asking well	Request an example before accepting a generalisation	-
+1890	Communication	Medium	Asking well	Ask what someone has already tried before offering help	-
+1891	Communication	Medium	Asking well	Replace a leading question with a neutral one	-
+1892	Communication	Medium	Asking well	Ask how a decision will be made	-
+1893	Communication	Hard	Asking well	Prepare five questions that build on one topic	-
+1894	Communication	Hard	Asking well	Run a short interview and verify your summary with the speaker	-
+1895	Communication	Hard	Asking well	Moderate a public question session with a time limit	-
+1896	Communication	Easy	Boundaries	State when you will be available again	-
+1897	Communication	Easy	Boundaries	Ask to finish speaking before taking questions	-
+1898	Communication	Easy	Boundaries	Tell someone which contact method works best	-
+1899	Communication	Medium	Boundaries	Decline an invitation while expressing appreciation	-
+1900	Communication	Medium	Boundaries	Offer a smaller commitment you can actually keep	-
+1901	Communication	Medium	Boundaries	Ask for a private setting for a sensitive discussion	-
+1902	Communication	Medium	Boundaries	Accept a refusal without asking for justification	-
+1903	Communication	Hard	Boundaries	Explain a scheduling boundary to a group	-
+1904	Communication	Hard	Boundaries	Correct an expectation that you are always available	-
+1905	Communication	Hard	Boundaries	Set and maintain a recurring boundary around unpaid work	-
+1906	Communication	Easy	Feedback	Ask which part of a draft needs attention	-
+1907	Communication	Easy	Feedback	Describe what you observed without guessing intent	-
+1908	Communication	Easy	Feedback	Thank someone for pointing out an error	-
+1909	Communication	Medium	Feedback	Give feedback using one concrete example and its effect	-
+1910	Communication	Medium	Feedback	Ask permission before suggesting a change	-
+1911	Communication	Medium	Feedback	Offer two possible revisions to a confusing passage	-
+1912	Communication	Medium	Feedback	Ask what should stay unchanged in a redesign	-
+1913	Communication	Hard	Feedback	Separate conflicting feedback into themes	-
+1914	Communication	Hard	Feedback	Explain why you declined a suggestion while respecting the contributor	-
+1915	Communication	Hard	Feedback	Run a feedback session and publish the resulting changes	-
+1916	Communication	Easy	Speaking clearly	Record yourself saying a difficult name correctly	-
+1917	Communication	Easy	Speaking clearly	Read a paragraph aloud with deliberate pauses	-
+1918	Communication	Easy	Speaking clearly	Explain an idea without using filler words for thirty seconds	-
+1919	Communication	Medium	Speaking clearly	Practise a clear opening for a presentation	-
+1920	Communication	Medium	Speaking clearly	Describe a chart aloud without pointing	-
+1921	Communication	Medium	Speaking clearly	Deliver a short introduction from three keywords	-
+1922	Communication	Medium	Speaking clearly	Repeat a presentation at a slower pace and compare recordings	-
+1923	Communication	Hard	Speaking clearly	Explain a process at a live demonstration	-
+1924	Communication	Hard	Speaking clearly	Give a short presentation using no slides	-
+1925	Communication	Hard	Speaking clearly	Handle questions after presenting a topic to an unfamiliar group	-
+1926	Communication	Easy	Working together	Confirm who owns a task before leaving a conversation	-
+1927	Communication	Easy	Working together	Ask which deadline is fixed	-
+1928	Communication	Easy	Working together	Name a decision that still needs an owner	-
+1929	Communication	Medium	Working together	Send an agenda with one clear decision to make	-
+1930	Communication	Medium	Working together	Turn a discussion into a list of assigned actions	-
+1931	Communication	Medium	Working together	Summarise what was decided for an absent participant	-
+1932	Communication	Medium	Working together	Explain a dependency before agreeing to a deadline	-
+1933	Communication	Hard	Working together	Run a meeting that ends early with its decision recorded	-
+1934	Communication	Hard	Working together	Facilitate a review of a project that missed its goal	-
+1935	Communication	Hard	Working together	Coordinate a handover between teams with different working hours	-
+1936	Communication	Easy	Difficult moments	Acknowledge a correction without immediately explaining yourself	-
+1937	Communication	Easy	Difficult moments	Ask to restart a confusing exchange	-
+1938	Communication	Easy	Difficult moments	Replace a personal label with a specific behaviour	-
+1939	Communication	Medium	Difficult moments	Respond to a complaint with a concrete next step	-
+1940	Communication	Medium	Difficult moments	Clarify a misunderstood joke without repeating it	-
+1941	Communication	Medium	Difficult moments	Raise a disagreement privately when appropriate	-
+1942	Communication	Medium	Difficult moments	Identify the point where a conversation went off track	-
+1943	Communication	Hard	Difficult moments	Present two possible compromises without pressuring anyone	-
+1944	Communication	Hard	Difficult moments	Deliver unwelcome news with a clear account of options	-
+1945	Communication	Hard	Difficult moments	Guide a willing group through a difficult decision and document dissent	-
+1946	Learning techniques	Easy	Close the book	Close a lesson, recall three points and reopen it to check each one	-
+1947	Learning techniques	Easy	Draw the idea	Turn a paragraph into a labelled sketch that explains how something works	-
+1948	Learning techniques	Easy	Make it concrete	Find an example of a new concept in your own kitchen, street or workplace	-
+1949	Learning techniques	Easy	Why twice	Pick a fact, ask why it happens, then ask why the explanation works and check both answers	-
+1950	Learning techniques	Medium	One week later	Answer five questions about something you studied a week ago before looking at your notes	-
+1951	Learning techniques	Medium	Mixed bag	Mix two types of practice problem and choose the right method for each without labels	-
+1952	Learning techniques	Medium	Wrong for a reason	Revisit a mistake, identify the assumption behind it and solve a fresh example	-
+1953	Learning techniques	Medium	The odd one out	Make two examples and one convincing non-example of a concept and explain the difference	-
+1954	Learning techniques	Hard	Same skill, new setting	Use a technique learned in one hobby to solve a problem in a different hobby	-
+1955	Learning techniques	Hard	Still got it	After a month away from a skill, try it unaided, practise the weakest step and try again	-
+1956	Learning techniques	Easy	Memory	Turn a heading into a question	-
+1957	Learning techniques	Easy	Memory	Recall the title of yesterday’s reading without looking	-
+1958	Learning techniques	Easy	Memory	Make a memorable image for an unfamiliar term	-
+1959	Learning techniques	Easy	Memory	Predict the next step before watching a demonstration	-
+1960	Learning techniques	Medium	Memory	Build five flashcards with one fact each	-
+1961	Learning techniques	Medium	Memory	Recall a short list using a familiar room	-
+1962	Learning techniques	Medium	Memory	Cover a diagram and replace its labels from memory	-
+1963	Learning techniques	Medium	Memory	Reconstruct a lesson using only its section headings	-
+1964	Learning techniques	Medium	Memory	Test recall before and after a night away from the material	-
+1965	Learning techniques	Medium	Memory	Make a memory route for ten unrelated objects	-
+1966	Learning techniques	Hard	Memory	Recite a short public-domain poem from memory	-
+1967	Learning techniques	Hard	Memory	Recall a process backwards to check for missing steps	-
+1968	Learning techniques	Hard	Memory	Demonstrate a complex routine without prompts after a long break	-
+1969	Learning techniques	Easy	Practice design	Choose one movement to isolate in practice	-
+1970	Learning techniques	Easy	Practice design	Set a target for accuracy rather than speed	-
+1971	Learning techniques	Easy	Practice design	Identify the hardest bar or step in a piece	-
+1972	Learning techniques	Easy	Practice design	Repeat a difficult transition at a slower pace	-
+1973	Learning techniques	Medium	Practice design	Alternate two closely related skills in one session	-
+1974	Learning techniques	Medium	Practice design	Practise the ending before the beginning	-
+1975	Learning techniques	Medium	Practice design	Compare a first attempt with a worked example	-
+1976	Learning techniques	Medium	Practice design	Use a timer to separate practice from evaluation	-
+1977	Learning techniques	Medium	Practice design	Replace a passive tutorial with a guided attempt	-
+1978	Learning techniques	Medium	Practice design	Design a drill for a recurring mistake	-
+1979	Learning techniques	Hard	Practice design	Test the same skill under two realistic conditions	-
+1980	Learning techniques	Hard	Practice design	Record a before-and-after demonstration over a fortnight	-
+1981	Learning techniques	Epic	Practice design	Design a practice programme and run it through a complete performance	-
+1982	Learning techniques	Easy	Understanding	Explain a new term without using the term itself	-
+1983	Learning techniques	Easy	Understanding	Identify a familiar example of an abstract rule	-
+1984	Learning techniques	Easy	Understanding	Name one thing a diagram leaves out	-
+1985	Learning techniques	Easy	Understanding	Find a case where a familiar rule does not apply	-
+1986	Learning techniques	Medium	Understanding	Compare a new idea with something you learned years ago	-
+1987	Learning techniques	Medium	Understanding	Translate a formula into an ordinary sentence	-
+1988	Learning techniques	Medium	Understanding	Mark the part of an explanation where you lose the thread	-
+1989	Learning techniques	Medium	Understanding	Give a physical demonstration of an abstract idea	-
+1990	Learning techniques	Medium	Understanding	Make an analogy and identify where it breaks down	-
+1991	Learning techniques	Medium	Understanding	Group related ideas into a concept map	-
+1992	Learning techniques	Hard	Understanding	Explain the same concept in words and numbers	-
+1993	Learning techniques	Hard	Understanding	Find a counterexample to your own generalisation	-
+1994	Learning techniques	Hard	Understanding	Develop a lesson that anticipates three common misconceptions	-
+1995	Learning techniques	Easy	Finding good material	Check when a tutorial was updated	-
+1996	Learning techniques	Easy	Finding good material	Identify the intended audience of a textbook	-
+1997	Learning techniques	Easy	Finding good material	Read the prerequisites for a course	-
+1998	Learning techniques	Easy	Finding good material	Compare the contents pages of two beginner guides	-
+1999	Learning techniques	Medium	Finding good material	Find a free exercise with a worked answer	-
+2000	Learning techniques	Medium	Finding good material	Trace a chart to its original dataset	-
+2001	Learning techniques	Medium	Finding good material	Check whether a tutorial matches your software version	-
+2002	Learning techniques	Medium	Finding good material	Find a correction published after an article	-
+2003	Learning techniques	Medium	Finding good material	Compare how two authors explain one difficult concept	-
+2004	Learning techniques	Medium	Finding good material	Identify the missing context behind a widely shared statistic	-
+2005	Learning techniques	Hard	Finding good material	Assemble a reading sequence from beginner to specialist	-
+2006	Learning techniques	Hard	Finding good material	Evaluate a course against a real project you want to finish	-
+2007	Learning techniques	Hard	Finding good material	Build an annotated learning path and test it from start to finish	-
+2008	Learning techniques	Easy	Teaching yourself	Write one question before starting a lesson	-
+2009	Learning techniques	Easy	Teaching yourself	Choose a small result to demonstrate at the end	-
+2010	Learning techniques	Easy	Teaching yourself	Name one part of a topic you already know	-
+2011	Learning techniques	Easy	Teaching yourself	Pause a tutorial and attempt the next step alone	-
+2012	Learning techniques	Medium	Teaching yourself	Make a one-page reference from your practice notes	-
+2013	Learning techniques	Medium	Teaching yourself	Predict your test result and compare it with your score	-
+2014	Learning techniques	Medium	Teaching yourself	Make a glossary using your own examples	-
+2015	Learning techniques	Medium	Teaching yourself	Explain a new skill to an imaginary audience aloud	-
+2016	Learning techniques	Medium	Teaching yourself	Rebuild a demonstration with different materials	-
+2017	Learning techniques	Medium	Teaching yourself	Create a short quiz that tests application rather than recall	-
+2018	Learning techniques	Hard	Teaching yourself	Finish a small project without copying tutorial steps	-
+2019	Learning techniques	Hard	Teaching yourself	Prepare an exercise and its answer key for a fellow learner	-
+2020	Learning techniques	Epic	Teaching yourself	Complete a self-designed course ending with an original project	-
+2021	Confidence and courage	Easy	Small acts of courage	Ask a shop assistant where to find something	-
+2022	Confidence and courage	Easy	Small acts of courage	Ask for a recommendation outside your usual tastes	-
+2023	Confidence and courage	Easy	Small acts of courage	Take the first turn in a casual game	-
+2024	Confidence and courage	Medium	Small acts of courage	Choose a front seat at an unfamiliar event	-
+2025	Confidence and courage	Medium	Small acts of courage	Introduce yourself to a guest speaker	-
+2026	Confidence and courage	Medium	Small acts of courage	Ask a genuine question during a public tour	-
+2027	Confidence and courage	Medium	Small acts of courage	Attend an interest meeting alone and introduce yourself	-
+2028	Confidence and courage	Hard	Small acts of courage	Sign up for a beginner demonstration in front of others	-
+2029	Confidence and courage	Hard	Small acts of courage	Join a public discussion and contribute a prepared point	-
+2030	Confidence and courage	Medium	Small acts of courage	Host a welcome session for first-time attendees	-
+2031	Confidence and courage	Easy	Being seen	Wear something you saved for a special occasion	-
+2032	Confidence and courage	Easy	Being seen	Show a rough sketch to someone you trust	-
+2033	Confidence and courage	Easy	Being seen	State a preference before hearing the group’s choices	-
+2034	Confidence and courage	Medium	Being seen	Read a short passage aloud to a group	-
+2035	Confidence and courage	Medium	Being seen	Share an unfinished idea at a workshop	-
+2036	Confidence and courage	Medium	Being seen	Ask to display your work in a community space	-
+2037	Confidence and courage	Medium	Being seen	Offer to introduce a speaker	-
+2038	Confidence and courage	Hard	Being seen	Submit an original piece to a local publication	-
+2039	Confidence and courage	Hard	Being seen	Demonstrate your hobby to an audience	-
+2040	Confidence and courage	Epic	Being seen	Hold a public exhibition of your own work	-
+2041	Confidence and courage	Easy	Asking for help	Admit you missed an instruction and ask for it again	-
+2042	Confidence and courage	Easy	Asking for help	Ask a librarian for help finding a topic	-
+2043	Confidence and courage	Easy	Asking for help	Name a task where another pair of hands would help	-
+2044	Confidence and courage	Medium	Asking for help	Request a demonstration instead of pretending to understand	-
+2045	Confidence and courage	Medium	Asking for help	Ask a more experienced person how to get started	-
+2046	Confidence and courage	Medium	Asking for help	Ask for a reasonable adjustment to a group activity	-
+2047	Confidence and courage	Medium	Asking for help	Invite someone to review a practice attempt	-
+2048	Confidence and courage	Hard	Asking for help	Ask an organisation about a learning opportunity	-
+2049	Confidence and courage	Hard	Asking for help	Request a clear development plan at work or in a club	-
+2050	Confidence and courage	Hard	Asking for help	Build a small advisory group for a long-term project	-
+2051	Confidence and courage	Easy	Speaking up	Correct a mispronunciation of your name if you wish	-
+2052	Confidence and courage	Easy	Speaking up	Ask for the full price before agreeing to a service	-
+2053	Confidence and courage	Easy	Speaking up	Ask whether an alternative is available	-
+2054	Confidence and courage	Medium	Speaking up	Point out a missing option in a group decision	-
+2055	Confidence and courage	Medium	Speaking up	Ask for a written explanation of an unfamiliar fee	-
+2056	Confidence and courage	Medium	Speaking up	Propose a change to an inconvenient process	-
+2057	Confidence and courage	Medium	Speaking up	Raise an overlooked access need with an organiser	-
+2058	Confidence and courage	Hard	Speaking up	Submit a reasoned suggestion to a local consultation	-
+2059	Confidence and courage	Hard	Speaking up	Present a proposal to a committee	-
+2060	Confidence and courage	Hard	Speaking up	Speak at an open community meeting about a local issue	-
+2061	Confidence and courage	Easy	Creative risk	Draw in ink without erasing	-
+2062	Confidence and courage	Easy	Creative risk	Make something using a colour you usually avoid	-
+2063	Confidence and courage	Easy	Creative risk	Give a piece of your work a bold title	-
+2064	Confidence and courage	Medium	Creative risk	Try a medium outside your usual craft	-
+2065	Confidence and courage	Medium	Creative risk	Improvise a short scene from an unexpected prompt	-
+2066	Confidence and courage	Medium	Creative risk	Make an original design without looking at references first	-
+2067	Confidence and courage	Medium	Creative risk	Invite a critique of your most unusual idea	-
+2068	Confidence and courage	Hard	Creative risk	Enter a themed creative challenge outside your comfort zone	-
+2069	Confidence and courage	Hard	Creative risk	Perform an original piece at an open event	-
+2070	Confidence and courage	Epic	Creative risk	Complete a public commission in a new medium	-
+2071	Confidence and courage	Easy	Independent outings	Choose a destination without reading reviews	-
+2072	Confidence and courage	Easy	Independent outings	Ask at a visitor desk for an unusual local stop	-
+2073	Confidence and courage	Easy	Independent outings	Sit alone at a café without a screen	-
+2074	Confidence and courage	Medium	Independent outings	Order an unfamiliar dish after checking its ingredients	-
+2075	Confidence and courage	Medium	Independent outings	Take yourself to a daytime concert	-
+2076	Confidence and courage	Medium	Independent outings	Spend a morning exploring a new district alone	-
+2077	Confidence and courage	Medium	Independent outings	Join a guided tour as a solo visitor	-
+2078	Confidence and courage	Hard	Independent outings	Attend a weekend workshop away from home on your own	-
+2079	Confidence and courage	Hard	Independent outings	Plan an independent day trip in an unfamiliar language	-
+2080	Confidence and courage	Hard	Independent outings	Organise and complete a solo holiday around a personal interest	-
+2081	Confidence and courage	Easy	Opportunity	Name an opportunity you dismissed too quickly	-
+2082	Confidence and courage	Easy	Opportunity	Read the entry requirements of a role you admire	-
+2083	Confidence and courage	Easy	Opportunity	Identify experience that counts toward a stretch goal	-
+2084	Confidence and courage	Medium	Opportunity	Ask for an informational conversation about a profession	-
+2085	Confidence and courage	Medium	Opportunity	Apply for a role where you meet the essential criteria	-
+2086	Confidence and courage	Medium	Opportunity	Offer to lead a small part of a group project	-
+2087	Confidence and courage	Medium	Opportunity	Submit a proposal for a workshop you could teach	-
+2088	Confidence and courage	Hard	Opportunity	Pitch a project to a potential collaborator	-
+2089	Confidence and courage	Hard	Opportunity	Apply for a grant with an original proposal	-
+2090	Confidence and courage	Epic	Opportunity	Lead your first project with responsibility for a budget	-
+2091	Confidence and courage	Easy	Comfort with mistakes	Laugh kindly at a harmless mistake of your own	-
+2092	Confidence and courage	Easy	Comfort with mistakes	Ask a beginner question in a familiar group	-
+2093	Confidence and courage	Easy	Comfort with mistakes	Try a puzzle without checking its difficulty first	-
+2094	Confidence and courage	Medium	Comfort with mistakes	Let another person show you a simpler technique	-
+2095	Confidence and courage	Medium	Comfort with mistakes	Play a game against a more experienced opponent	-
+2096	Confidence and courage	Medium	Comfort with mistakes	Practise a difficult phrase with a fluent speaker	-
+2097	Confidence and courage	Medium	Comfort with mistakes	Share a failed attempt and ask what to try next	-
+2098	Confidence and courage	Hard	Comfort with mistakes	Return to a competition after an earlier loss	-
+2099	Confidence and courage	Hard	Comfort with mistakes	Present a useful failure at a group review	-
+2100	Confidence and courage	Hard	Comfort with mistakes	Show a complete sequence of prototypes including mistakes at a public event	-
+2101	Confidence and courage	Easy	Making decisions	Choose a meal without asking someone else to decide	-
+2102	Confidence and courage	Easy	Making decisions	Set a deadline for a small reversible decision	-
+2103	Confidence and courage	Easy	Making decisions	State what matters most before comparing options	-
+2104	Confidence and courage	Medium	Making decisions	Choose between two plans using three written criteria	-
+2105	Confidence and courage	Medium	Making decisions	Make a low-risk decision you have delayed for a week	-
+2106	Confidence and courage	Medium	Making decisions	Reject an option that conflicts with a stated priority	-
+2107	Confidence and courage	Medium	Making decisions	Own a choice without blaming someone else’s advice	-
+2108	Confidence and courage	Hard	Making decisions	Make a group recommendation with a clear tradeoff	-
+2109	Confidence and courage	Hard	Making decisions	Lead a decision where no single option meets every need	-
+2110	Confidence and courage	Medium	Making decisions	Review a major personal choice after six months and identify what you learned	-
+2111	Confidence and courage	Easy	Taking initiative	Be first to suggest a meeting place	-
+2112	Confidence and courage	Easy	Taking initiative	Volunteer to keep score in a friendly game	-
+2113	Confidence and courage	Easy	Taking initiative	Offer a practical idea when a plan falls through	-
+2114	Confidence and courage	Medium	Taking initiative	Invite a small group to try a new activity	-
+2115	Confidence and courage	Medium	Taking initiative	Organise a walk for people with different paces	-
+2116	Confidence and courage	Medium	Taking initiative	Arrange a shared practice session before a performance	-
+2117	Confidence and courage	Medium	Taking initiative	Offer to welcome guests at a community event	-
+2118	Confidence and courage	Hard	Taking initiative	Run the first meeting of a temporary project team	-
+2119	Confidence and courage	Hard	Taking initiative	Coordinate a public activity with an unfamiliar venue	-
+2120	Confidence and courage	Epic	Taking initiative	Bring a community proposal from first pitch to opening day	-
+2121	Personal projects	Easy	A quiet chapter	Read a book for ten minutes	-
+2122	Personal projects	Easy	A page of my own	Write a journal entry	-

@@ -10,9 +10,9 @@ Each row is one achievement. The focus column names either an individual title o
 |---|---|---|---|
 | 1 | Easy | First kilometre | Run 1 km in one outing |
 | 2 | Medium | First 5K | Run 5 km in one outing |
-| 3 | Hard | Double digits | Run 10 km in one outing |
-| 4 | Epic | Half marathon | Finish a half marathon or log a single run of 21.0975 km or more |
-| 5 | Epic | Marathon | Finish a marathon or log a single run of 42.195 km or more |
+| 3 | Medium | Double digits | Run 10 km in one outing |
+| 4 | Hard | Half marathon | Finish a half marathon or log a single run of 21.0975 km or more |
+| 5 | Hard | Marathon | Finish a marathon or log a single run of 42.195 km or more |
 | 6 | Medium | On wheels | Cover 5 km in one outing by bike, wheelchair or adaptive cycle |
 | 7 | Medium | Trail day | Complete a marked nature trail of your choice |
 | 8 | Medium | Pool lengths | Swim 100 metres in one session |
@@ -33,10 +33,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 133 | Hard | Walking | Walk between two villages |
 | 134 | Hard | Walking | Finish a charity walk |
 | 135 | Hard | Walking | Follow an old railway path end to end |
-| 136 | Epic | Walking | Complete a multi-day walking holiday |
-| 137 | Epic | Walking | Walk the perimeter of a town in stages |
+| 136 | Hard | Walking | Complete a multi-day walking holiday |
+| 137 | Hard | Walking | Walk the perimeter of a town in stages |
 | 138 | Epic | Walking | Finish an official long-distance footpath |
-| 139 | Epic | Walking | Lead a guided walk for visitors |
+| 139 | Hard | Walking | Lead a guided walk for visitors |
 | 140 | Epic | Walking | Walk 500 km across a year |
 | 141 | Easy | Games and sport | Hit a target with a beanbag |
 | 142 | Easy | Games and sport | Keep a balloon airborne for ten taps |
@@ -53,11 +53,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 153 | Hard | Games and sport | Complete a beginner fencing course |
 | 154 | Hard | Games and sport | Play in a community football match |
 | 155 | Hard | Games and sport | Join a recreational sports team |
-| 156 | Epic | Games and sport | Complete a league season |
-| 157 | Epic | Games and sport | Referee a community match |
-| 158 | Epic | Games and sport | Coach a beginner sports clinic |
-| 159 | Epic | Games and sport | Organise a neighbourhood sports day |
-| 160 | Epic | Games and sport | Compete in a regional sports event |
+| 156 | Hard | Games and sport | Complete a league season |
+| 157 | Medium | Games and sport | Referee a community match |
+| 158 | Hard | Games and sport | Coach a beginner sports clinic |
+| 159 | Hard | Games and sport | Organise a neighbourhood sports day |
+| 160 | Hard | Games and sport | Compete in a regional sports event |
 | 161 | Easy | On the move | Learn a new dance step |
 | 162 | Easy | On the move | Try seated dancing to one song |
 | 163 | Easy | On the move | Mirror a partner’s movements |
@@ -72,12 +72,12 @@ Each row is one achievement. The focus column names either an individual title o
 | 172 | Hard | On the move | Learn a full line dance |
 | 173 | Hard | On the move | Juggle three balls for ten catches |
 | 174 | Hard | On the move | Cycle a 25 km route |
-| 175 | Hard | On the move | Take part in a group choreography workshop |
-| 176 | Epic | On the move | Perform in a public dance show |
-| 177 | Epic | On the move | Complete a supported cycling tour |
-| 178 | Epic | On the move | Choreograph a group performance |
-| 179 | Epic | On the move | Complete a 100 km cycling event |
-| 180 | Epic | On the move | Earn a dance qualification |
+| 175 | Medium | On the move | Take part in a group choreography workshop |
+| 176 | Hard | On the move | Perform in a public dance show |
+| 177 | Hard | On the move | Complete a supported cycling tour |
+| 178 | Hard | On the move | Choreograph a group performance |
+| 179 | Hard | On the move | Complete a 100 km cycling event |
+| 180 | Hard | On the move | Earn a dance qualification |
 | 181 | Easy | Water sports | Watch a rowing crew train |
 | 182 | Easy | Water sports | Visit a public swimming pool |
 | 183 | Easy | Water sports | Identify the flags at a staffed beach |
@@ -93,11 +93,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 193 | Hard | Water sports | Learn a second swimming stroke |
 | 194 | Hard | Water sports | Join a dragon boat practice |
 | 195 | Hard | Water sports | Complete a pool skills assessment |
-| 196 | Epic | Water sports | Finish a certified lifesaving course |
-| 197 | Epic | Water sports | Complete an organised open water swim |
-| 198 | Epic | Water sports | Earn a sailing certificate |
-| 199 | Epic | Water sports | Compete in a rowing regatta |
-| 200 | Epic | Water sports | Swim 1500 metres in a pool session |
+| 196 | Hard | Water sports | Finish a certified lifesaving course |
+| 197 | Hard | Water sports | Complete an organised open water swim |
+| 198 | Hard | Water sports | Earn a sailing certificate |
+| 199 | Hard | Water sports | Compete in a rowing regatta |
+| 200 | Hard | Water sports | Swim 1500 metres in a pool session |
 
 ## Independence
 
@@ -106,7 +106,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 11 | Medium | Theory passed | Pass a driving theory test |
 | 12 | Hard | Licensed driver | Receive a driving licence |
 | 13 | Hard | Two wheels | Earn a motorcycle licence or endorsement |
-| 14 | Epic | First car | Own or co-own a car for the first time |
+| 14 | Hard | First car | Own or co-own a car for the first time |
 | 15 | Hard | Another licence | Earn a different licence, such as a boating licence |
 | 16 | Medium | My own keys | Move into your own rented, shared or owned home |
 | 17 | Easy | Solo ticket | Take a first solo trip on public transport |
@@ -128,11 +128,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 213 | Hard | Adult life | Resolve an incorrect bill |
 | 214 | Hard | Adult life | Submit an annual tax return |
 | 215 | Hard | Adult life | Handle a service complaint to resolution |
-| 216 | Epic | Adult life | Manage every step of a house move |
-| 217 | Epic | Adult life | Arrange an accessible trip for a group |
-| 218 | Epic | Adult life | Complete a residency application process |
-| 219 | Epic | Adult life | Organise a family reunion across cities |
-| 220 | Epic | Adult life | Set up a household from an empty room |
+| 216 | Hard | Adult life | Manage every step of a house move |
+| 217 | Hard | Adult life | Arrange an accessible trip for a group |
+| 218 | Hard | Adult life | Complete a residency application process |
+| 219 | Hard | Adult life | Organise a family reunion across cities |
+| 220 | Hard | Adult life | Set up a household from an empty room |
 | 221 | Easy | Transport | Locate a bike parking area |
 | 222 | Easy | Transport | Find a transit timetable |
 | 223 | Easy | Transport | Identify a step-free station entrance |
@@ -145,13 +145,13 @@ Each row is one achievement. The focus column names either an individual title o
 | 230 | Medium | Transport | Reach a museum by bus |
 | 231 | Hard | Transport | Complete a professional driving lesson |
 | 232 | Hard | Transport | Navigate a new city using only transit |
-| 233 | Hard | Transport | Take an intercity coach alone |
-| 234 | Hard | Transport | Make a journey using three transport types |
+| 233 | Medium | Transport | Take an intercity coach alone |
+| 234 | Medium | Transport | Make a journey using three transport types |
 | 235 | Hard | Transport | Plan and test a car-free commute |
-| 236 | Epic | Transport | Pass a practical driving test |
-| 237 | Epic | Transport | Complete an advanced driving course |
-| 238 | Epic | Transport | Take a week-long car-free holiday |
-| 239 | Epic | Transport | Ride every line in a local transit system |
+| 236 | Hard | Transport | Pass a practical driving test |
+| 237 | Hard | Transport | Complete an advanced driving course |
+| 238 | Medium | Transport | Take a week-long car-free holiday |
+| 239 | Hard | Transport | Ride every line in a local transit system |
 | 240 | Epic | Transport | Earn a professional vehicle licence |
 | 241 | Easy | Self-reliance | Order something in person by yourself |
 | 242 | Easy | Self-reliance | Spend a coffee break alone outdoors |
@@ -169,10 +169,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 254 | Hard | Self-reliance | Negotiate a service contract yourself |
 | 255 | Hard | Self-reliance | Give a short introduction to a room of strangers |
 | 256 | Epic | Self-reliance | Live independently for a year |
-| 257 | Epic | Self-reliance | Complete a solo trip abroad |
-| 258 | Epic | Self-reliance | Organise a month living in another city |
+| 257 | Hard | Self-reliance | Complete a solo trip abroad |
+| 258 | Hard | Self-reliance | Organise a month living in another city |
 | 259 | Epic | Self-reliance | Manage an entire renovation project |
-| 260 | Epic | Self-reliance | Coordinate a multi-stop family holiday |
+| 260 | Hard | Self-reliance | Coordinate a multi-stop family holiday |
 | 261 | Easy | Preparedness | Find a second exit from a familiar building |
 | 262 | Easy | Preparedness | Check a torch works |
 | 263 | Easy | Preparedness | Locate a public defibrillator |
@@ -183,15 +183,15 @@ Each row is one achievement. The focus column names either an individual title o
 | 268 | Medium | Preparedness | Test a smoke alarm using its test button |
 | 269 | Medium | Preparedness | Inventory a household first aid kit |
 | 270 | Medium | Preparedness | Pack an overnight essentials bag |
-| 271 | Hard | Preparedness | Attend a community preparedness session |
+| 271 | Medium | Preparedness | Attend a community preparedness session |
 | 272 | Hard | Preparedness | Run a household evacuation drill |
-| 273 | Hard | Preparedness | Make a pet care handover plan |
+| 273 | Medium | Preparedness | Make a pet care handover plan |
 | 274 | Hard | Preparedness | Complete a workplace safety course |
 | 275 | Hard | Preparedness | Map a step-free route to a community shelter |
-| 276 | Epic | Preparedness | Earn a recognised emergency response qualification |
-| 277 | Epic | Preparedness | Coordinate an evacuation exercise at work |
-| 278 | Epic | Preparedness | Volunteer at a community resilience event |
-| 279 | Epic | Preparedness | Complete a supervised wilderness skills course |
+| 276 | Hard | Preparedness | Earn a recognised emergency response qualification |
+| 277 | Hard | Preparedness | Coordinate an evacuation exercise at work |
+| 278 | Medium | Preparedness | Volunteer at a community resilience event |
+| 279 | Hard | Preparedness | Complete a supervised wilderness skills course |
 | 280 | Epic | Preparedness | Train as a volunteer emergency responder |
 
 ## Local discovery
@@ -219,15 +219,15 @@ Each row is one achievement. The focus column names either an individual title o
 | 289 | Medium | Architecture | Compare old and new buildings on one square |
 | 290 | Medium | Architecture | Find a building that changed its use |
 | 291 | Hard | Architecture | Complete an architecture open day tour |
-| 292 | Hard | Architecture | Map five surviving historic shopfronts |
+| 292 | Medium | Architecture | Map five surviving historic shopfronts |
 | 293 | Hard | Architecture | Trace the history of one building |
-| 294 | Hard | Architecture | Find examples of three bridge designs |
+| 294 | Medium | Architecture | Find examples of three bridge designs |
 | 295 | Hard | Architecture | Photograph one architect’s work in two districts |
-| 296 | Epic | Architecture | Produce an illustrated neighbourhood architecture guide |
-| 297 | Epic | Architecture | Visit ten publicly accessible historic interiors |
-| 298 | Epic | Architecture | Build a scale model of a local landmark |
-| 299 | Epic | Architecture | Host a public architecture walk |
-| 300 | Epic | Architecture | Document surviving buildings from five centuries |
+| 296 | Hard | Architecture | Produce an illustrated neighbourhood architecture guide |
+| 297 | Hard | Architecture | Visit ten publicly accessible historic interiors |
+| 298 | Hard | Architecture | Build a scale model of a local landmark |
+| 299 | Hard | Architecture | Host a public architecture walk |
+| 300 | Hard | Architecture | Document surviving buildings from five centuries |
 | 301 | Easy | City secrets | Find a public drinking fountain |
 | 302 | Easy | City secrets | Spot an old painted advertisement |
 | 303 | Easy | City secrets | Find a tiny public garden |
@@ -240,14 +240,14 @@ Each row is one achievement. The focus column names either an individual title o
 | 310 | Medium | City secrets | Find a local landmark on an old map |
 | 311 | Hard | City secrets | Recreate a historic street photograph |
 | 312 | Hard | City secrets | Follow the route of a buried stream on public streets |
-| 313 | Hard | City secrets | Find five public clocks |
+| 313 | Medium | City secrets | Find five public clocks |
 | 314 | Hard | City secrets | Trace the former edge of town |
 | 315 | Hard | City secrets | Discover three places named after local legends |
-| 316 | Epic | City secrets | Build a public scavenger hunt for friends |
-| 317 | Epic | City secrets | Create an illustrated local history timeline |
-| 318 | Epic | City secrets | Visit every district in your town |
-| 319 | Epic | City secrets | Contribute a researched story to a local archive |
-| 320 | Epic | City secrets | Design and test a self-guided city tour |
+| 316 | Hard | City secrets | Build a public scavenger hunt for friends |
+| 317 | Hard | City secrets | Create an illustrated local history timeline |
+| 318 | Hard | City secrets | Visit every district in your town |
+| 319 | Hard | City secrets | Contribute a researched story to a local archive |
+| 320 | Hard | City secrets | Design and test a self-guided city tour |
 | 321 | Easy | Public spaces | Sit in a square you usually cross |
 | 322 | Easy | Public spaces | Find a public chess table |
 | 323 | Easy | Public spaces | Visit a community noticeboard |
@@ -259,15 +259,15 @@ Each row is one achievement. The focus column names either an individual title o
 | 329 | Medium | Public spaces | Check out a community centre exhibition |
 | 330 | Medium | Public spaces | Find a quiet spot at a busy station |
 | 331 | Hard | Public spaces | Test a picnic route with accessible seating |
-| 332 | Hard | Public spaces | Visit five squares in one outing |
+| 332 | Medium | Public spaces | Visit five squares in one outing |
 | 333 | Hard | Public spaces | Use a public makerspace for a project |
-| 334 | Hard | Public spaces | Find a park with an outdoor performance |
+| 334 | Medium | Public spaces | Find a park with an outdoor performance |
 | 335 | Hard | Public spaces | Explore both banks of a city river |
-| 336 | Epic | Public spaces | Compile an accessibility guide to ten public spaces |
+| 336 | Hard | Public spaces | Compile an accessibility guide to ten public spaces |
 | 337 | Epic | Public spaces | Adopt a community garden plot for a season |
-| 338 | Epic | Public spaces | Help install a public art project |
-| 339 | Epic | Public spaces | Organise a park activity with permission |
-| 340 | Epic | Public spaces | Create a free local play map for families |
+| 338 | Hard | Public spaces | Help install a public art project |
+| 339 | Hard | Public spaces | Organise a park activity with permission |
+| 340 | Hard | Public spaces | Create a free local play map for families |
 | 341 | Easy | Museums | Find a museum with a free day |
 | 342 | Easy | Museums | Look closely at one artwork for three minutes |
 | 343 | Easy | Museums | Find the oldest object in a display |
@@ -278,16 +278,16 @@ Each row is one achievement. The focus column names either an individual title o
 | 348 | Medium | Museums | Try an interactive science exhibit |
 | 349 | Medium | Museums | Visit a small volunteer-run museum |
 | 350 | Medium | Museums | Ask a guide about an unusual exhibit |
-| 351 | Hard | Museums | Visit a museum after hours |
-| 352 | Hard | Museums | Attend a collection handling workshop |
+| 351 | Medium | Museums | Visit a museum after hours |
+| 352 | Medium | Museums | Attend a collection handling workshop |
 | 353 | Hard | Museums | Explore three museums on one theme |
 | 354 | Hard | Museums | Compare two exhibitions by the same artist |
-| 355 | Hard | Museums | Visit an outdoor heritage village |
-| 356 | Epic | Museums | Complete a regional museum passport |
-| 357 | Epic | Museums | Volunteer as a museum guide |
-| 358 | Epic | Museums | Contribute an item to a community exhibition |
-| 359 | Epic | Museums | Curate a small public display |
-| 360 | Epic | Museums | Visit museums in five different cities |
+| 355 | Medium | Museums | Visit an outdoor heritage village |
+| 356 | Hard | Museums | Complete a regional museum passport |
+| 357 | Hard | Museums | Volunteer as a museum guide |
+| 358 | Medium | Museums | Contribute an item to a community exhibition |
+| 359 | Hard | Museums | Curate a small public display |
+| 360 | Hard | Museums | Visit museums in five different cities |
 
 ## Events and culture
 
@@ -314,14 +314,14 @@ Each row is one achievement. The focus column names either an individual title o
 | 369 | Medium | Live performance | Attend a comedy show |
 | 370 | Medium | Live performance | Visit a poetry slam |
 | 371 | Hard | Live performance | Perform at an open mic |
-| 372 | Hard | Live performance | Attend a full opera |
+| 372 | Medium | Live performance | Attend a full opera |
 | 373 | Hard | Live performance | See a play in another language |
-| 374 | Hard | Live performance | Attend a recording of a live show |
+| 374 | Medium | Live performance | Attend a recording of a live show |
 | 375 | Hard | Live performance | Join a community theatre workshop |
-| 376 | Epic | Live performance | Act in a staged production |
+| 376 | Hard | Live performance | Act in a staged production |
 | 377 | Epic | Live performance | Produce a live showcase |
 | 378 | Epic | Live performance | Complete a choir concert season |
-| 379 | Epic | Live performance | Perform an original comedy set |
+| 379 | Hard | Live performance | Perform an original comedy set |
 | 380 | Epic | Live performance | Direct a short play |
 | 381 | Easy | Local festivals | Find a seasonal fair |
 | 382 | Easy | Local festivals | Watch a parade |
@@ -339,10 +339,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 394 | Hard | Local festivals | Enter a local produce contest |
 | 395 | Hard | Local festivals | Help decorate a festival float |
 | 396 | Epic | Local festivals | Organise a neighbourhood festival |
-| 397 | Epic | Local festivals | Run a festival stall |
-| 398 | Epic | Local festivals | Coordinate a festival volunteer team |
-| 399 | Epic | Local festivals | Design a parade costume from scratch |
-| 400 | Epic | Local festivals | Present a workshop at a festival |
+| 397 | Hard | Local festivals | Run a festival stall |
+| 398 | Hard | Local festivals | Coordinate a festival volunteer team |
+| 399 | Hard | Local festivals | Design a parade costume from scratch |
+| 400 | Hard | Local festivals | Present a workshop at a festival |
 | 401 | Easy | Community events | Find a free lunchtime event |
 | 402 | Easy | Community events | Visit a charity sale |
 | 403 | Easy | Community events | Watch a public demonstration of a craft |
@@ -354,15 +354,15 @@ Each row is one achievement. The focus column names either an individual title o
 | 409 | Medium | Community events | Go to a repair café |
 | 410 | Medium | Community events | Try a board game evening |
 | 411 | Hard | Community events | Host a neighbourhood swap |
-| 412 | Hard | Community events | Attend a local conference |
+| 412 | Medium | Community events | Attend a local conference |
 | 413 | Hard | Community events | Participate in a community design session |
 | 414 | Hard | Community events | Help run a charity auction |
 | 415 | Hard | Community events | Join a civic discussion panel |
-| 416 | Epic | Community events | Coordinate a fundraiser |
-| 417 | Epic | Community events | Moderate a public debate |
-| 418 | Epic | Community events | Host a community awards night |
-| 419 | Epic | Community events | Organise a recurring games club |
-| 420 | Epic | Community events | Run a conference session |
+| 416 | Hard | Community events | Coordinate a fundraiser |
+| 417 | Hard | Community events | Moderate a public debate |
+| 418 | Hard | Community events | Host a community awards night |
+| 419 | Hard | Community events | Organise a recurring games club |
+| 420 | Hard | Community events | Run a conference session |
 | 421 | Easy | Film culture | Watch a silent short |
 | 422 | Easy | Film culture | Identify a filming location |
 | 423 | Easy | Film culture | Watch an animated short |
@@ -374,15 +374,15 @@ Each row is one achievement. The focus column names either an individual title o
 | 429 | Medium | Film culture | Compare two versions of one scene |
 | 430 | Medium | Film culture | Attend a student film screening |
 | 431 | Hard | Film culture | Join a film discussion group |
-| 432 | Hard | Film culture | Attend a director Q&A |
+| 432 | Medium | Film culture | Attend a director Q&A |
 | 433 | Hard | Film culture | Watch films from five countries |
 | 434 | Hard | Film culture | Complete a director retrospective |
-| 435 | Hard | Film culture | Host a themed double feature |
-| 436 | Epic | Film culture | Submit a short to a festival |
-| 437 | Epic | Film culture | Make a documentary about a local place |
-| 438 | Epic | Film culture | Score an original silent short |
-| 439 | Epic | Film culture | Organise a public screening with permission |
-| 440 | Epic | Film culture | Complete a weekend filmmaking challenge |
+| 435 | Medium | Film culture | Host a themed double feature |
+| 436 | Hard | Film culture | Submit a short to a festival |
+| 437 | Hard | Film culture | Make a documentary about a local place |
+| 438 | Hard | Film culture | Score an original silent short |
+| 439 | Hard | Film culture | Organise a public screening with permission |
+| 440 | Hard | Film culture | Complete a weekend filmmaking challenge |
 
 ## Learning and creativity
 
@@ -400,10 +400,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 50 | Hard | One frame a week | Make a four-week photo diary with an entry in each week |
 | 441 | Easy | Art | Draw an object without lifting the pen |
 | 442 | Easy | Art | Make a leaf rubbing |
-| 443 | Easy | Art | Sketch your hand |
+| 443 | Easy | Art | Sketch your hand holding an everyday object |
 | 444 | Easy | Art | Mix a favourite colour |
 | 445 | Easy | Art | Doodle with your other hand |
-| 446 | Medium | Art | Paint a sunset |
+| 446 | Medium | Art | Paint a sunset with just three colours |
 | 447 | Medium | Art | Make a paper collage |
 | 448 | Medium | Art | Draw a room in perspective |
 | 449 | Medium | Art | Create a self portrait |
@@ -413,10 +413,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 453 | Hard | Art | Create a three-panel comic |
 | 454 | Hard | Art | Make a portrait as a gift |
 | 455 | Hard | Art | Learn to draw a moving subject |
-| 456 | Epic | Art | Exhibit an original painting |
+| 456 | Hard | Art | Exhibit an original painting |
 | 457 | Epic | Art | Complete a themed series of twelve illustrations |
-| 458 | Epic | Art | Illustrate a children’s story |
-| 459 | Epic | Art | Create a commissioned artwork |
+| 458 | Hard | Art | Illustrate a children’s story |
+| 459 | Hard | Art | Create a commissioned artwork |
 | 460 | Epic | Art | Paint an approved mural |
 | 461 | Easy | Music | Clap a rhythm back to someone |
 | 462 | Easy | Music | Identify three instruments by sound |
@@ -434,9 +434,9 @@ Each row is one achievement. The focus column names either an individual title o
 | 474 | Hard | Music | Record a vocal harmony |
 | 475 | Hard | Music | Learn to read a simple score |
 | 476 | Epic | Music | Record an original EP |
-| 477 | Epic | Music | Lead an ensemble rehearsal |
+| 477 | Hard | Music | Lead an ensemble rehearsal |
 | 478 | Epic | Music | Perform a solo recital |
-| 479 | Epic | Music | Compose for a short film |
+| 479 | Hard | Music | Compose for a short film |
 | 480 | Epic | Music | Build a working electronic instrument |
 | 481 | Easy | Language | Learn a greeting in a new language |
 | 482 | Easy | Language | Say your name in sign language |
@@ -446,20 +446,20 @@ Each row is one achievement. The focus column names either an individual title o
 | 486 | Medium | Language | Order a meal in another language |
 | 487 | Medium | Language | Label a room in a language you study |
 | 488 | Medium | Language | Learn a short signed introduction |
-| 489 | Medium | Language | Translate a postcard |
+| 489 | Medium | Language | Translate a postcard and check the greeting with a fluent speaker |
 | 490 | Medium | Language | Explain a local idiom to a visitor |
 | 491 | Hard | Language | Give directions in another language |
 | 492 | Hard | Language | Join a language exchange |
 | 493 | Hard | Language | Watch a whole film without translated subtitles |
 | 494 | Hard | Language | Write a letter in a second language |
 | 495 | Hard | Language | Hold a ten-minute signed conversation |
-| 496 | Epic | Language | Earn a language certificate |
-| 497 | Epic | Language | Present a talk in a second language |
-| 498 | Epic | Language | Translate an original short story |
-| 499 | Epic | Language | Complete a language immersion course |
-| 500 | Epic | Language | Conduct an interview in another language |
-| 501 | Easy | Photography | Capture a reflection |
-| 502 | Easy | Photography | Photograph a silhouette |
+| 496 | Hard | Language | Earn a language certificate |
+| 497 | Hard | Language | Present a talk in a second language |
+| 498 | Hard | Language | Translate an original short story |
+| 499 | Hard | Language | Complete a language immersion course |
+| 500 | Hard | Language | Conduct an interview in another language |
+| 501 | Easy | Photography | Photograph a reflection that turns a familiar street upside down |
+| 502 | Easy | Photography | Photograph a silhouette that someone can recognise by its outline |
 | 503 | Easy | Photography | Find a natural frame for a picture |
 | 504 | Easy | Photography | Take a close-up of a texture |
 | 505 | Easy | Photography | Photograph a shadow pattern |
@@ -474,10 +474,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 514 | Hard | Photography | Tell a story in five pictures |
 | 515 | Hard | Photography | Recreate a childhood photo |
 | 516 | Epic | Photography | Publish a photo book |
-| 517 | Epic | Photography | Exhibit a photo series |
-| 518 | Epic | Photography | Document an event with permission |
+| 517 | Hard | Photography | Exhibit a photo series |
+| 518 | Medium | Photography | Document an event with permission |
 | 519 | Epic | Photography | Create a year-long portrait project |
-| 520 | Epic | Photography | Enter a photography exhibition |
+| 520 | Medium | Photography | Enter a photography exhibition |
 
 ## Home and money
 
@@ -508,18 +508,18 @@ Each row is one achievement. The focus column names either an individual title o
 | 533 | Hard | Cooking | Make a complete picnic for friends |
 | 534 | Hard | Cooking | Bake a celebration cake |
 | 535 | Hard | Cooking | Cook a meal using only seasonal produce |
-| 536 | Epic | Cooking | Serve a three-course dinner for six |
-| 537 | Epic | Cooking | Compile a tested family cookbook |
-| 538 | Epic | Cooking | Cater a community gathering |
-| 539 | Epic | Cooking | Master hand-pulled noodles |
-| 540 | Epic | Cooking | Host a five-dish tasting evening |
+| 536 | Hard | Cooking | Serve a three-course dinner for six |
+| 537 | Hard | Cooking | Compile a tested family cookbook |
+| 538 | Hard | Cooking | Cater a community gathering |
+| 539 | Hard | Cooking | Master hand-pulled noodles |
+| 540 | Hard | Cooking | Host a five-dish tasting evening |
 | 541 | Easy | Home organisation | Sort a junk drawer |
 | 542 | Easy | Home organisation | Match loose socks |
-| 543 | Easy | Home organisation | Clear an entryway |
+| 543 | Easy | Home organisation | Clear an entryway so the door opens fully and every pair of shoes has a home |
 | 544 | Easy | Home organisation | Give keys a permanent home |
 | 545 | Easy | Home organisation | Label a storage box |
 | 546 | Medium | Home organisation | Donate unused clothes |
-| 547 | Medium | Home organisation | Reorganise a pantry |
+| 547 | Medium | Home organisation | Reorganise a pantry so the oldest food is easiest to reach |
 | 548 | Medium | Home organisation | Sort a box of keepsakes |
 | 549 | Medium | Home organisation | Set up a charging station |
 | 550 | Medium | Home organisation | Organise tools by purpose |
@@ -528,12 +528,12 @@ Each row is one achievement. The focus column names either an individual title o
 | 553 | Hard | Home organisation | Digitise a family photo box |
 | 554 | Hard | Home organisation | Clear a storage cupboard completely |
 | 555 | Hard | Home organisation | Run a household donation drive |
-| 556 | Epic | Home organisation | Transform a spare room into a workspace |
-| 557 | Epic | Home organisation | Restore an unusable storage area |
-| 558 | Epic | Home organisation | Build a fitted storage system |
-| 559 | Epic | Home organisation | Organise an entire house clearance |
-| 560 | Epic | Home organisation | Complete a room makeover using reclaimed materials |
-| 561 | Easy | Gardening | Identify a houseplant |
+| 556 | Hard | Home organisation | Transform a spare room into a workspace |
+| 557 | Hard | Home organisation | Restore an unusable storage area |
+| 558 | Hard | Home organisation | Build a fitted storage system |
+| 559 | Hard | Home organisation | Organise an entire house clearance |
+| 560 | Hard | Home organisation | Complete a room makeover using reclaimed materials |
+| 561 | Easy | Gardening | Identify a houseplant and check how much light it needs |
 | 562 | Easy | Gardening | Check a pot for drainage |
 | 563 | Easy | Gardening | Spot new growth on a plant |
 | 564 | Easy | Gardening | Collect fallen leaves for mulch |
@@ -550,9 +550,9 @@ Each row is one achievement. The focus column names either an individual title o
 | 575 | Hard | Gardening | Make a pollinator planter |
 | 576 | Epic | Gardening | Harvest produce across three seasons |
 | 577 | Epic | Gardening | Grow a tree from seed to sapling |
-| 578 | Epic | Gardening | Build and plant a raised bed |
-| 579 | Epic | Gardening | Create a wildlife-friendly garden |
-| 580 | Epic | Gardening | Raise enough seedlings for a plant swap |
+| 578 | Medium | Gardening | Build and plant a raised bed |
+| 579 | Hard | Gardening | Create a wildlife-friendly garden |
+| 580 | Medium | Gardening | Raise enough seedlings for a plant swap |
 | 581 | Easy | Money skills | Compare unit prices on two products |
 | 582 | Easy | Money skills | Locate an unused subscription |
 | 583 | Easy | Money skills | Check a receipt for errors |
@@ -568,11 +568,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 593 | Hard | Money skills | Compare actual spending with a monthly plan |
 | 594 | Hard | Money skills | Set up a system for annual expenses |
 | 595 | Hard | Money skills | Repair an item instead of replacing it |
-| 596 | Epic | Money skills | Save for a large personal purchase |
+| 596 | Hard | Money skills | Save for a large personal purchase |
 | 597 | Epic | Money skills | Complete a year of monthly budget reviews |
-| 598 | Epic | Money skills | Organise a community sale |
-| 599 | Epic | Money skills | Fund a group project with a shared budget |
-| 600 | Epic | Money skills | Build a working household budget calculator |
+| 598 | Hard | Money skills | Organise a community sale |
+| 599 | Hard | Money skills | Fund a group project with a shared budget |
+| 600 | Hard | Money skills | Build a working household budget calculator |
 
 ## People and community
 
@@ -603,11 +603,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 613 | Hard | Friendship | Reconnect three old classmates |
 | 614 | Hard | Friendship | Host a skills exchange |
 | 615 | Hard | Friendship | Help a friend move |
-| 616 | Epic | Friendship | Organise a friends’ retreat |
+| 616 | Hard | Friendship | Organise a friends’ retreat |
 | 617 | Epic | Friendship | Create a shared annual tradition twice |
-| 618 | Epic | Friendship | Make a collaborative short film with friends |
-| 619 | Epic | Friendship | Complete a team challenge together |
-| 620 | Epic | Friendship | Coordinate a reunion after five years |
+| 618 | Hard | Friendship | Make a collaborative short film with friends |
+| 619 | Medium | Friendship | Complete a team challenge where each person handles a different part |
+| 620 | Hard | Friendship | Coordinate a reunion after five years |
 | 621 | Easy | Kindness | Leave a positive review for a small business |
 | 622 | Easy | Kindness | Return a stray shopping cart |
 | 623 | Easy | Kindness | Pick up a piece of clean litter |
@@ -618,15 +618,15 @@ Each row is one achievement. The focus column names either an individual title o
 | 628 | Medium | Kindness | Write a thank-you letter to a mentor |
 | 629 | Medium | Kindness | Deliver a homemade meal by arrangement |
 | 630 | Medium | Kindness | Offer to run an errand |
-| 631 | Hard | Kindness | Mentor a newcomer |
+| 631 | Hard | Kindness | Help a newcomer complete their first task independently |
 | 632 | Hard | Kindness | Organise a care package |
 | 633 | Hard | Kindness | Volunteer at an animal shelter |
 | 634 | Hard | Kindness | Help someone learn a device |
 | 635 | Hard | Kindness | Join a food collection drive |
 | 636 | Epic | Kindness | Complete a mentoring programme |
-| 637 | Epic | Kindness | Set up a community book exchange |
-| 638 | Epic | Kindness | Lead a volunteer shift |
-| 639 | Epic | Kindness | Coordinate a donation campaign |
+| 637 | Hard | Kindness | Set up a community book exchange |
+| 638 | Medium | Kindness | Lead a volunteer shift |
+| 639 | Hard | Kindness | Coordinate a donation campaign |
 | 640 | Epic | Kindness | Support a local cause for a year |
 | 641 | Easy | Family | Ask about a childhood game |
 | 642 | Easy | Family | Find an old family photograph |
@@ -644,10 +644,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 654 | Hard | Family | Create a family time capsule |
 | 655 | Hard | Family | Organise a family sports afternoon |
 | 656 | Epic | Family | Publish a private family history book |
-| 657 | Epic | Family | Digitise a family video archive |
-| 658 | Epic | Family | Plan a heritage trip with relatives |
-| 659 | Epic | Family | Organise a multi-generation portrait session |
-| 660 | Epic | Family | Recreate a family celebration from another decade |
+| 657 | Hard | Family | Digitise a family video archive |
+| 658 | Hard | Family | Plan a heritage trip with relatives |
+| 659 | Hard | Family | Organise a multi-generation portrait session |
+| 660 | Hard | Family | Recreate a family celebration from another decade |
 | 661 | Easy | Conversation | Ask an open-ended question |
 | 662 | Easy | Conversation | Introduce two people |
 | 663 | Easy | Conversation | Learn how to pronounce someone’s name |
@@ -663,11 +663,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 673 | Hard | Conversation | Give a toast |
 | 674 | Hard | Conversation | Facilitate a team decision |
 | 675 | Hard | Conversation | Discuss a disagreement and agree on a next step |
-| 676 | Epic | Conversation | Host a panel interview |
-| 677 | Epic | Conversation | Run an inclusive workshop |
-| 678 | Epic | Conversation | Give a wedding speech |
-| 679 | Epic | Conversation | Lead a public storytelling event |
-| 680 | Epic | Conversation | Complete a public speaking course |
+| 676 | Hard | Conversation | Host a panel interview |
+| 677 | Hard | Conversation | Run an inclusive workshop |
+| 678 | Hard | Conversation | Give a wedding speech |
+| 679 | Hard | Conversation | Lead a public storytelling event |
+| 680 | Hard | Conversation | Complete a public speaking course |
 
 ## Personal projects
 
@@ -676,7 +676,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 71 | Medium | First shift | Complete your first day at a new job |
 | 72 | Hard | Qualified | Earn a professional certificate |
 | 73 | Hard | Graduation | Complete a programme of study |
-| 74 | Epic | Shipped | Release a personal project |
+| 74 | Hard | Shipped | Release a personal project |
 | 75 | Hard | On stage | Give a presentation to an audience |
 | 76 | Easy | Time capsule | Choose to record a reflection on seven distinct days, with no text required |
 | 77 | Medium | Back on track | Resume a project after at least a month away |
@@ -700,8 +700,8 @@ Each row is one achievement. The focus column names either an individual title o
 | 695 | Hard | Career | Lead a project meeting |
 | 696 | Epic | Career | Change career fields |
 | 697 | Epic | Career | Complete an apprenticeship |
-| 698 | Epic | Career | Earn a promotion |
-| 699 | Epic | Career | Train a new teammate through onboarding |
+| 698 | Hard | Career | Earn a promotion |
+| 699 | Hard | Career | Train a new teammate through onboarding |
 | 700 | Epic | Career | Lead a project from brief to delivery |
 | 701 | Easy | Writing | Write a six-word story |
 | 702 | Easy | Writing | Invent a character name |
@@ -720,10 +720,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 715 | Hard | Writing | Write a playable branching story |
 | 716 | Epic | Writing | Finish a novel manuscript |
 | 717 | Epic | Writing | Publish a collection of poetry |
-| 718 | Epic | Writing | Stage an original script reading |
+| 718 | Hard | Writing | Stage an original script reading |
 | 719 | Epic | Writing | Release a serial in ten parts |
 | 720 | Epic | Writing | Edit an anthology with contributors |
-| 721 | Easy | Design | Sketch a logo |
+| 721 | Easy | Design | Sketch a logo that stays recognisable at postage-stamp size |
 | 722 | Easy | Design | Name a fictional shop |
 | 723 | Easy | Design | Pick a colour palette from a room |
 | 724 | Easy | Design | Draw a simple floor plan |
@@ -732,17 +732,17 @@ Each row is one achievement. The focus column names either an individual title o
 | 727 | Medium | Design | Make a paper app prototype |
 | 728 | Medium | Design | Create a personal calling card |
 | 729 | Medium | Design | Draw a fantasy map |
-| 730 | Medium | Design | Design a menu |
+| 730 | Medium | Design | Design a one-page menu for a meal you would serve to friends |
 | 731 | Hard | Design | Create a matching set of ten icons |
 | 732 | Hard | Design | Prototype a tabletop game |
 | 733 | Hard | Design | Design packaging for a gift |
 | 734 | Hard | Design | Test a prototype with three people |
 | 735 | Hard | Design | Build a portfolio page |
 | 736 | Epic | Design | Publish a playable board game |
-| 737 | Epic | Design | Create a visual identity for a club |
+| 737 | Hard | Design | Create a visual identity for a club |
 | 738 | Epic | Design | Build a complete accessible website |
-| 739 | Epic | Design | Deliver a design for a real client |
-| 740 | Epic | Design | Produce a printed field guide |
+| 739 | Hard | Design | Deliver a design for a real client |
+| 740 | Hard | Design | Produce a printed field guide |
 | 741 | Easy | Research | Write down a question about your town |
 | 742 | Easy | Research | Find the author of an article |
 | 743 | Easy | Research | Look up the origin of a word |
@@ -758,10 +758,10 @@ Each row is one achievement. The focus column names either an individual title o
 | 753 | Hard | Research | Map a local historical change |
 | 754 | Hard | Research | Complete a citizen science observation |
 | 755 | Hard | Research | Test a prediction and record the outcome |
-| 756 | Epic | Research | Publish a researched essay |
-| 757 | Epic | Research | Present findings at a community meeting |
-| 758 | Epic | Research | Contribute to a public history project |
-| 759 | Epic | Research | Complete an independent research report |
+| 756 | Hard | Research | Publish a researched essay |
+| 757 | Hard | Research | Present findings at a community meeting |
+| 758 | Hard | Research | Contribute to a public history project |
+| 759 | Hard | Research | Complete an independent research report |
 | 760 | Epic | Research | Build an original searchable reference collection |
 
 ## Small victories
@@ -793,11 +793,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 773 | Hard | Quiet wins | Take a solo creative afternoon |
 | 774 | Hard | Quiet wins | Clear a weekend of optional commitments |
 | 775 | Hard | Quiet wins | Plan a week with breaks built in |
-| 776 | Epic | Quiet wins | Keep a weekly quiet hour for a season |
-| 777 | Epic | Quiet wins | Complete a month away from one unwanted app |
-| 778 | Epic | Quiet wins | Make a shared space quieter with a redesign |
-| 779 | Epic | Quiet wins | Host a screen-free weekend gathering |
-| 780 | Epic | Quiet wins | Protect a full day off each week for two months |
+| 776 | Hard | Quiet wins | Keep a weekly quiet hour for a season |
+| 777 | Hard | Quiet wins | Complete a month away from one unwanted app |
+| 778 | Hard | Quiet wins | Make a shared space quieter with a redesign |
+| 779 | Hard | Quiet wins | Host a screen-free weekend gathering |
+| 780 | Hard | Quiet wins | Protect a full day off each week for two months |
 | 781 | Easy | Loose ends | Delete a duplicate file |
 | 782 | Easy | Loose ends | Put one item back where it belongs |
 | 783 | Easy | Loose ends | Unsubscribe from unwanted mail |
@@ -813,11 +813,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 793 | Hard | Loose ends | Finish a half-built model |
 | 794 | Hard | Loose ends | Close an abandoned project with a written decision |
 | 795 | Hard | Loose ends | Clear a backlog of ten minor tasks |
-| 796 | Epic | Loose ends | Restore an old device to working order |
-| 797 | Epic | Loose ends | Finish a project left for a year |
-| 798 | Epic | Loose ends | Complete a neglected room repair list |
+| 796 | Hard | Loose ends | Restore an old device to working order |
+| 797 | Hard | Loose ends | Finish a project left for a year |
+| 798 | Hard | Loose ends | Complete a neglected room repair list |
 | 799 | Epic | Loose ends | Organise a decade of digital photos |
-| 800 | Epic | Loose ends | Finish an interrupted course |
+| 800 | Hard | Loose ends | Finish an interrupted course |
 | 801 | Easy | First tries | Write your name with your non-dominant hand |
 | 802 | Easy | First tries | Try an unfamiliar pen grip |
 | 803 | Easy | First tries | Wear a colour you rarely choose |
@@ -833,11 +833,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 813 | Hard | First tries | Ask a local group to host your idea |
 | 814 | Hard | First tries | Attend an improvisation class |
 | 815 | Hard | First tries | Apply to join a volunteer team |
-| 816 | Epic | First tries | Complete a beginner-to-performance course |
-| 817 | Epic | First tries | Launch a local interest group |
-| 818 | Epic | First tries | Show a first invention publicly |
-| 819 | Epic | First tries | Lead a trip for a group of newcomers |
-| 820 | Epic | First tries | Finish a personal challenge once thought impossible |
+| 816 | Hard | First tries | Complete a beginner-to-performance course |
+| 817 | Hard | First tries | Launch a local interest group |
+| 818 | Hard | First tries | Show a first invention publicly |
+| 819 | Hard | First tries | Lead a trip for a group of newcomers |
+| 820 | Hard | First tries | Finish a challenge you once thought impossible and compare it with your first attempt |
 | 821 | Easy | Focus | Pick a single priority for tomorrow |
 | 822 | Easy | Focus | Break a goal into three actions |
 | 823 | Easy | Focus | Start a ten-minute timer and finish one chore |
@@ -854,7 +854,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 834 | Hard | Focus | Run a personal project review |
 | 835 | Hard | Focus | Finish a timed practice exam |
 | 836 | Epic | Focus | Complete a twelve-week study plan |
-| 837 | Epic | Focus | Pass a professional exam |
+| 837 | Hard | Focus | Pass a professional exam |
 | 838 | Epic | Focus | Manage a team project across three milestones |
 | 839 | Epic | Focus | Finish a semester of part-time study |
 | 840 | Epic | Focus | Complete a hundred focused practice sessions |
@@ -889,15 +889,15 @@ Each row is one achievement. The focus column names either an individual title o
 | 854 | Hard | Tiny adventures | Recreate a scene from a favourite book using props |
 | 855 | Hard | Tiny adventures | Visit three places sharing an initial |
 | 856 | Epic | Tiny adventures | Create a town-wide puzzle trail |
-| 857 | Epic | Tiny adventures | Complete an organised orienteering course |
-| 858 | Epic | Tiny adventures | Host a homemade escape room |
-| 859 | Epic | Tiny adventures | Design a weekend of free adventures |
-| 860 | Epic | Tiny adventures | Lead a themed treasure hunt for a group |
-| 861 | Easy | Puzzles | Solve a riddle |
-| 862 | Easy | Puzzles | Make a palindrome |
+| 857 | Medium | Tiny adventures | Complete an organised orienteering course |
+| 858 | Hard | Tiny adventures | Host a homemade escape room |
+| 859 | Hard | Tiny adventures | Design a weekend of free adventures |
+| 860 | Hard | Tiny adventures | Lead a themed treasure hunt for a group |
+| 861 | Easy | Puzzles | Solve a riddle and explain which clue gave it away |
+| 862 | Easy | Puzzles | Invent a palindrome of at least five letters |
 | 863 | Easy | Puzzles | Find a word inside a longer word |
 | 864 | Easy | Puzzles | Solve a small maze |
-| 865 | Easy | Puzzles | Invent a rebus |
+| 865 | Easy | Puzzles | Invent a picture puzzle and see if a friend can decode it |
 | 866 | Medium | Puzzles | Finish a crossword |
 | 867 | Medium | Puzzles | Solve a sudoku |
 | 868 | Medium | Puzzles | Learn a card trick |
@@ -908,11 +908,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 873 | Hard | Puzzles | Write a crossword for a friend |
 | 874 | Hard | Puzzles | Learn a chess opening and use it |
 | 875 | Hard | Puzzles | Finish an escape room |
-| 876 | Epic | Puzzles | Design a playable puzzle box |
-| 877 | Epic | Puzzles | Compete in a chess tournament |
-| 878 | Epic | Puzzles | Solve a 2000-piece puzzle |
+| 876 | Hard | Puzzles | Design a playable puzzle box |
+| 877 | Hard | Puzzles | Compete in a chess tournament |
+| 878 | Hard | Puzzles | Solve a 2000-piece puzzle |
 | 879 | Epic | Puzzles | Publish an original puzzle collection |
-| 880 | Epic | Puzzles | Run a team puzzle competition |
+| 880 | Hard | Puzzles | Run a team puzzle competition |
 | 881 | Easy | Playful crafts | Make a paper plane |
 | 882 | Easy | Playful crafts | Stack a tower of coins |
 | 883 | Easy | Playful crafts | Make a shadow puppet |
@@ -921,7 +921,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 886 | Medium | Playful crafts | Make a sock puppet |
 | 887 | Medium | Playful crafts | Build a card tower |
 | 888 | Medium | Playful crafts | Create a marble run from cardboard |
-| 889 | Medium | Playful crafts | Make a flipbook |
+| 889 | Medium | Playful crafts | Make a flipbook that shows a single movement from start to finish |
 | 890 | Medium | Playful crafts | Design a paper mask |
 | 891 | Hard | Playful crafts | Build a miniature room |
 | 892 | Hard | Playful crafts | Stage a puppet show |
@@ -929,27 +929,27 @@ Each row is one achievement. The focus column names either an individual title o
 | 894 | Hard | Playful crafts | Make a costume from household items |
 | 895 | Hard | Playful crafts | Build a kite and fly it |
 | 896 | Epic | Playful crafts | Construct a working model railway layout |
-| 897 | Epic | Playful crafts | Build a full puppet theatre |
-| 898 | Epic | Playful crafts | Make a wearable creature costume |
+| 897 | Hard | Playful crafts | Build a full puppet theatre |
+| 898 | Hard | Playful crafts | Make a wearable creature costume |
 | 899 | Epic | Playful crafts | Create a moving mechanical sculpture |
-| 900 | Epic | Playful crafts | Design a playable miniature golf course |
+| 900 | Hard | Playful crafts | Design a playable miniature golf course |
 
 ## Nature and travel
 
 | ID | Difficulty | Focus | Earn when you complete this action |
 |---|---|---|---|
-| 101 | Easy | Morning light | Watch a sunrise |
+| 101 | Easy | Morning light | Watch the sun clear the horizon from a spot you picked the night before |
 | 102 | Easy | Last light | Watch a sunset from a new spot |
 | 103 | Medium | Bird list | Identify five different local birds |
 | 104 | Easy | Leaf detective | Identify three tree species in your neighbourhood |
-| 105 | Medium | Night sky | Locate a constellation |
+| 105 | Medium | Night sky | Find a constellation and trace its main stars without a screen |
 | 106 | Medium | Waterline | Visit a lake, river and seashore on separate outings |
 | 107 | Medium | Day trip | Visit another town and return on the same day |
 | 108 | Medium | Rail window | Travel between towns by train |
 | 109 | Medium | Across the border | Visit another country for the first time |
 | 110 | Hard | Four seasons | Observe the same place in all four seasons or four distinct local seasonal phases |
 | 901 | Easy | Wildlife | Watch a bird feeding |
-| 902 | Easy | Wildlife | Spot a butterfly |
+| 902 | Easy | Wildlife | Spot a butterfly and match its markings to a field guide |
 | 903 | Easy | Wildlife | Notice an insect on a flower |
 | 904 | Easy | Wildlife | Find an animal track |
 | 905 | Easy | Wildlife | Listen for a bird call |
@@ -966,8 +966,8 @@ Each row is one achievement. The focus column names either an individual title o
 | 916 | Epic | Wildlife | Contribute to a wildlife survey for a season |
 | 917 | Epic | Wildlife | Document fifty bird species |
 | 918 | Epic | Wildlife | Create a local wildlife photo guide |
-| 919 | Epic | Wildlife | Volunteer on a habitat restoration project |
-| 920 | Epic | Wildlife | Complete a naturalist training course |
+| 919 | Medium | Wildlife | Volunteer on a habitat restoration project |
+| 920 | Hard | Wildlife | Complete a naturalist training course |
 | 921 | Easy | Sky and earth | Find the moon during daylight |
 | 922 | Easy | Sky and earth | Watch clouds move for five minutes |
 | 923 | Easy | Sky and earth | Spot a rainbow |
@@ -983,11 +983,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 933 | Hard | Sky and earth | Visit a designated dark sky site |
 | 934 | Hard | Sky and earth | Identify five constellations |
 | 935 | Hard | Sky and earth | Track a shadow’s position across a day |
-| 936 | Epic | Sky and earth | Build a working sundial |
-| 937 | Epic | Sky and earth | Capture a star trail photograph |
-| 938 | Epic | Sky and earth | Attend a guided geology field trip |
+| 936 | Hard | Sky and earth | Build a working sundial |
+| 937 | Hard | Sky and earth | Capture a star trail photograph |
+| 938 | Medium | Sky and earth | Attend a guided geology field trip |
 | 939 | Epic | Sky and earth | Keep a full year of seasonal observations |
-| 940 | Epic | Sky and earth | Complete an astronomy course |
+| 940 | Hard | Sky and earth | Complete an astronomy course |
 | 941 | Easy | Journeys | Find a town with your initials on a map |
 | 942 | Easy | Journeys | Learn a local greeting for a destination |
 | 943 | Easy | Journeys | Choose a landmark for a future trip |
@@ -1000,11 +1000,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 950 | Medium | Journeys | Visit a regional visitor centre |
 | 951 | Hard | Journeys | Stay overnight in a historic building |
 | 952 | Hard | Journeys | Complete a trip with one small bag |
-| 953 | Hard | Journeys | Explore an island |
+| 953 | Hard | Journeys | Explore an island and find a landmark you can recognise from the mainland |
 | 954 | Hard | Journeys | Visit a national park |
 | 955 | Hard | Journeys | Travel overnight by train |
 | 956 | Epic | Journeys | Visit five countries |
-| 957 | Epic | Journeys | Complete a multi-country rail trip |
+| 957 | Hard | Journeys | Complete a multi-country rail trip |
 | 958 | Epic | Journeys | Visit every region of your country |
 | 959 | Epic | Journeys | Complete a long-distance cycle holiday |
 | 960 | Epic | Journeys | Plan and finish a trip to another continent |
@@ -1025,7 +1025,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 120 | Hard | From scratch | Build a simple tool that solves a personal problem |
 | 961 | Easy | Making and mending | Thread a needle |
 | 962 | Easy | Making and mending | Find the right screwdriver for a loose screw |
-| 963 | Easy | Making and mending | Measure a shelf |
+| 963 | Easy | Making and mending | Measure a shelf and predict how many of your books will fit before trying it |
 | 964 | Easy | Making and mending | Learn a fabric care symbol |
 | 965 | Easy | Making and mending | Sort reusable fasteners |
 | 966 | Medium | Making and mending | Patch a fabric tear |
@@ -1038,11 +1038,11 @@ Each row is one achievement. The focus column names either an individual title o
 | 973 | Hard | Making and mending | Sew a tote bag |
 | 974 | Hard | Making and mending | Build a small shelf |
 | 975 | Hard | Making and mending | Rebind a damaged notebook |
-| 976 | Epic | Making and mending | Sew a complete garment |
+| 976 | Hard | Making and mending | Sew a complete garment |
 | 977 | Epic | Making and mending | Build a piece of furniture from raw materials |
-| 978 | Epic | Making and mending | Restore an antique chair |
-| 979 | Epic | Making and mending | Make a fitted set of curtains |
-| 980 | Epic | Making and mending | Complete a woodworking course |
+| 978 | Hard | Making and mending | Restore an antique chair |
+| 979 | Hard | Making and mending | Make a fitted set of curtains |
+| 980 | Hard | Making and mending | Complete a woodworking course |
 | 981 | Easy | Digital skills | Create a bookmark folder |
 | 982 | Easy | Digital skills | Pin a frequently used app |
 | 983 | Easy | Digital skills | Adjust text size for comfort |
@@ -1059,8 +1059,8 @@ Each row is one achievement. The focus column names either an individual title o
 | 994 | Hard | Digital skills | Make a searchable digital recipe book |
 | 995 | Hard | Digital skills | Create a chart from personal activity data |
 | 996 | Epic | Digital skills | Build an offline mobile app |
-| 997 | Epic | Digital skills | Contribute to an open-source project |
-| 998 | Epic | Digital skills | Make an interactive data visualisation |
+| 997 | Hard | Digital skills | Contribute to an open-source project |
+| 998 | Hard | Digital skills | Make an interactive data visualisation |
 | 999 | Epic | Digital skills | Publish an original computer game |
 | 1000 | Epic | Digital skills | Teach a series of digital skills classes |
 
@@ -1110,7 +1110,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1026 | Medium | Made here | Find a museum object made within walking distance of the museum |
 | 1027 | Hard | The lost station | Locate a former railway station on an old map and see what stands there from a public path |
 | 1028 | Hard | Artist’s trail | Find two public works by the same artist in different neighbourhoods |
-| 1029 | Hard | Lock keeper | Watch a boat pass through a lock and sketch the sequence of gates opening |
+| 1029 | Medium | Lock keeper | Watch a boat pass through a lock and sketch the sequence of gates opening |
 | 1030 | Epic | City limits | Visit the northernmost, southernmost, easternmost and westernmost public stops on your transit network |
 
 ### Events and culture
@@ -1124,7 +1124,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1035 | Medium | Score in the room | Watch a film with live musical accompaniment |
 | 1036 | Medium | Doors open | Visit a normally closed civic building during a public open day |
 | 1037 | Hard | First encore | Learn a song by a local act and hear them play it live |
-| 1038 | Hard | Audience award | Watch an entire short film programme and cast an audience vote |
+| 1038 | Medium | Audience award | Watch an entire short film programme and cast an audience vote |
 | 1039 | Hard | Cue the lights | Work a backstage shift on a live production |
 | 1040 | Epic | Opening night | Direct a public performance of a one-act play |
 
@@ -1139,7 +1139,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1045 | Medium | Two artists, one beast | Fold a drawing so a friend can finish the creature without seeing your half |
 | 1046 | Medium | Missing scene | Write an exchange between two characters using only questions |
 | 1047 | Hard | One take | Film a complete story in a single unbroken shot with no dialogue |
-| 1048 | Hard | Read in stereo | Compare two translations of the same passage and explain a change in tone |
+| 1048 | Medium | Read in stereo | Compare two translations of the same passage and explain a change in tone |
 | 1049 | Hard | Print run | Make a two-colour print using two separate hand-cut blocks |
 | 1050 | Epic | A deck of your own | Illustrate a complete playable deck of cards with four original suits |
 
@@ -1154,7 +1154,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1055 | Medium | Blind tasting | Compare two versions of the same food without knowing which is which |
 | 1056 | Medium | Second-hand challenge | Furnish a reading corner entirely with borrowed, gifted or second-hand items |
 | 1057 | Hard | House starter | Raise a sourdough starter and bake with it |
-| 1058 | Hard | Family formula | Turn a recipe normally made by eye into instructions someone else can cook from |
+| 1058 | Medium | Family formula | Turn a recipe normally made by eye into instructions someone else can cook from |
 | 1059 | Hard | Seed to seed | Save seeds from a plant you grew and sprout the next generation |
 | 1060 | Epic | Year of repairs | Track a year of household repairs and compare the total with replacement costs |
 
@@ -1370,7 +1370,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1227 | Medium | Child-led play | Create a toy rescue puzzle from cushions |
 | 1228 | Hard | Child-led play | Build a cardboard town with room for new streets |
 | 1229 | Hard | Child-led play | Organise a child-led living-room talent show |
-| 1230 | Epic | Child-led play | Make a reusable box of rainy-day games |
+| 1230 | Medium | Child-led play | Make a reusable box of rainy-day games |
 | 1231 | Easy | Reading together | Let a child choose tonight’s book |
 | 1232 | Easy | Reading together | Give two story characters different voices |
 | 1233 | Easy | Reading together | Pause before a page turn to invite a prediction |
@@ -1380,7 +1380,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1237 | Medium | Reading together | Tell a story using objects a child picks |
 | 1238 | Hard | Reading together | Make a picture book about an ordinary day together |
 | 1239 | Hard | Reading together | Record a bedtime story for a night apart |
-| 1240 | Epic | Reading together | Read a chapter book aloud over several evenings |
+| 1240 | Medium | Reading together | Read a chapter book aloud over several evenings |
 | 1241 | Easy | Listening | Get to a comfortable shared eye level |
 | 1242 | Easy | Listening | Ask about the funniest moment of the day |
 | 1243 | Easy | Listening | Pause a task to look at something a child made |
@@ -1390,7 +1390,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1247 | Medium | Listening | Return to a question you could not answer earlier |
 | 1248 | Hard | Listening | Ask how a house rule feels from their side |
 | 1249 | Hard | Listening | Apologise for a parenting mistake and change your approach |
-| 1250 | Epic | Listening | Keep a weekly invitation to talk open for a month |
+| 1250 | Hard | Listening | Keep a weekly invitation to talk open for a month |
 | 1251 | Easy | Independence | Put a daily item within easy reach for a child |
 | 1252 | Easy | Independence | Offer two suitable clothing choices |
 | 1253 | Easy | Independence | Invite a child to choose a household job |
@@ -1400,7 +1400,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1257 | Medium | Independence | Practise ordering a meal through role play |
 | 1258 | Hard | Independence | Make a picture guide to a morning routine |
 | 1259 | Hard | Independence | Help a child plan a purchase within a budget |
-| 1260 | Epic | Independence | Hand over an age-appropriate routine in stages |
+| 1260 | Medium | Independence | Hand over an age-appropriate routine in stages |
 | 1261 | Easy | Learning outdoors | Point out a tiny detail on a neighbourhood walk |
 | 1262 | Easy | Learning outdoors | Compare the textures of two fallen leaves |
 | 1263 | Easy | Learning outdoors | Play outdoor colour spotting |
@@ -1410,7 +1410,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1267 | Medium | Learning outdoors | Draw a sound map during a park visit |
 | 1268 | Hard | Learning outdoors | Plan a step-free family trail |
 | 1269 | Hard | Learning outdoors | Visit a wildlife centre with questions prepared together |
-| 1270 | Epic | Learning outdoors | Create a seasonal nature scrapbook with a child |
+| 1270 | Hard | Learning outdoors | Create a seasonal nature scrapbook with a child |
 | 1271 | Easy | Family rituals | Invent a family greeting |
 | 1272 | Easy | Family rituals | Ask for the highlight of the day at dinner |
 | 1273 | Easy | Family rituals | Share a funny childhood mistake |
@@ -1420,7 +1420,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1277 | Medium | Family rituals | Plan an outing around a child’s current interest |
 | 1278 | Hard | Family rituals | Start a handprint record with permission |
 | 1279 | Hard | Family rituals | Arrange a family story night across generations |
-| 1280 | Epic | Family rituals | Make a family holiday book of traditions and recipes |
+| 1280 | Hard | Family rituals | Make a family holiday book of traditions and recipes |
 | 1281 | Easy | Creative parenting | Draw a creature from a child’s description |
 | 1282 | Easy | Creative parenting | Start a doodle for a child to finish |
 | 1283 | Easy | Creative parenting | Make a silly face from paper shapes |
@@ -1430,7 +1430,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1287 | Medium | Creative parenting | Build a pretend museum for favourite objects |
 | 1288 | Hard | Creative parenting | Make a costume with interchangeable parts |
 | 1289 | Hard | Creative parenting | Produce a family radio play with household sounds |
-| 1290 | Epic | Creative parenting | Curate a rotating home art gallery for a full term |
+| 1290 | Hard | Creative parenting | Curate a rotating home art gallery for a full term |
 | 1291 | Easy | Teen support | Ask about a favourite game without criticising it |
 | 1292 | Easy | Teen support | Knock and wait before entering a teenager’s private space |
 | 1293 | Easy | Teen support | Ask whether advice would be useful |
@@ -1440,7 +1440,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1297 | Medium | Teen support | Find a beginner opportunity in their chosen field |
 | 1298 | Hard | Teen support | Arrange a visit connected with a possible career |
 | 1299 | Hard | Teen support | Plan a journey they want to learn with agreed support |
-| 1300 | Epic | Teen support | Help build a portfolio around a teenager’s goal |
+| 1300 | Hard | Teen support | Help build a portfolio around a teenager’s goal |
 | 1301 | Easy | Everyday teaching | Explain a shopping choice to a child |
 | 1302 | Easy | Everyday teaching | Invite a child to estimate a basket’s capacity |
 | 1303 | Easy | Everyday teaching | Name the steps of a job as you work |
@@ -1450,7 +1450,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1307 | Medium | Everyday teaching | Practise writing a thank-you message together |
 | 1308 | Hard | Everyday teaching | Set up a pretend household budget with play money |
 | 1309 | Hard | Everyday teaching | Create a family guide to caring for a shared possession |
-| 1310 | Epic | Everyday teaching | Deliver a child-friendly workshop on a skill you enjoy |
+| 1310 | Hard | Everyday teaching | Deliver a child-friendly workshop on a skill you enjoy |
 | 1311 | Easy | Patient guidance | Replace a vague instruction with one clear action |
 | 1312 | Easy | Patient guidance | Give a transition warning before ending a game |
 | 1313 | Easy | Patient guidance | Describe a spill without assigning blame |
@@ -1460,7 +1460,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1317 | Medium | Patient guidance | Invite a child to suggest how to repair a small mistake |
 | 1318 | Hard | Patient guidance | Rework a stressful departure routine after observing the bottleneck |
 | 1319 | Hard | Patient guidance | Set up a calm place a child can choose to use |
-| 1320 | Epic | Patient guidance | Review a month of family routines and simplify the hardest one |
+| 1320 | Hard | Patient guidance | Review a month of family routines and simplify the hardest one |
 
 ### Friendship
 
@@ -1480,7 +1480,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1332 | Hard | Old friends | List the songs from a memorable road trip |
 | 1333 | Hard | Old friends | Digitise a shared keepsake and offer copies privately |
 | 1334 | Hard | Old friends | Illustrate a timeline of a friendship |
-| 1335 | Epic | Old friends | Organise a reunion that includes remote friends |
+| 1335 | Hard | Old friends | Organise a reunion that includes remote friends |
 | 1336 | Easy | Better hosting | Ask what would make a visit easier |
 | 1337 | Easy | Better hosting | Give a clear end time with an invitation |
 | 1338 | Easy | Better hosting | Offer a non-drinking option at a gathering |
@@ -1495,7 +1495,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1347 | Hard | Better hosting | Host a bring-your-own-book reading hour |
 | 1348 | Hard | Better hosting | Host a dinner where each course tells a story |
 | 1349 | Hard | Better hosting | Organise a rotating supper club |
-| 1350 | Epic | Better hosting | Host a step-free day out for a mixed group |
+| 1350 | Medium | Better hosting | Host a step-free day out for a mixed group |
 | 1351 | Easy | Keeping in touch | Send a photo in a friend’s favourite colour |
 | 1352 | Easy | Keeping in touch | Ask how a friend prefers to keep in touch |
 | 1353 | Easy | Keeping in touch | Remember a milestone without a social network alert |
@@ -1510,7 +1510,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1362 | Hard | Keeping in touch | Arrange simultaneous film viewing across time zones |
 | 1363 | Hard | Keeping in touch | Prepare a visitor guide for a distant friend |
 | 1364 | Hard | Keeping in touch | Arrange a reunion halfway between two homes |
-| 1365 | Epic | Keeping in touch | Keep a weekly long-distance catch-up for a season |
+| 1365 | Hard | Keeping in touch | Keep a weekly long-distance catch-up for a season |
 | 1366 | Easy | New connections | Introduce yourself to a familiar face |
 | 1367 | Easy | New connections | Ask a regular at a club how they started |
 | 1368 | Easy | New connections | Learn a new person’s name at a recurring activity |
@@ -1525,7 +1525,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1377 | Hard | New connections | Arrange a meetup for people new to town |
 | 1378 | Hard | New connections | Bring two hobby groups together for one activity |
 | 1379 | Hard | New connections | Start a recurring open lunch table |
-| 1380 | Epic | New connections | Help run a welcome programme for newcomers |
+| 1380 | Hard | New connections | Help run a welcome programme for newcomers |
 | 1381 | Easy | Supporting friends | Remember a friend’s first day at a new job |
 | 1382 | Easy | Supporting friends | Offer a choice between company and space |
 | 1383 | Easy | Supporting friends | Wish someone well before a presentation |
@@ -1540,7 +1540,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1392 | Hard | Supporting friends | Celebrate a friend’s personal milestone |
 | 1393 | Hard | Supporting friends | Take on an agreed part of a friend’s event preparations |
 | 1394 | Hard | Supporting friends | Organise a support rota with permission |
-| 1395 | Epic | Supporting friends | Help a friend finish a long-delayed creative project |
+| 1395 | Hard | Supporting friends | Help a friend finish a long-delayed creative project |
 
 ### Kindness and integrity
 
@@ -1565,7 +1565,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1412 | Medium | Fairness | Make a fair draw for a limited resource |
 | 1413 | Hard | Fairness | Fix a biased rule in a game you run |
 | 1414 | Hard | Fairness | Publish clear criteria before judging a contest |
-| 1415 | Epic | Fairness | Redesign a selection process for anonymous entries |
+| 1415 | Hard | Fairness | Redesign a selection process for anonymous entries |
 | 1416 | Easy | Borrowing | Ask before using a colleague’s supplies |
 | 1417 | Easy | Borrowing | Tell a lender when to expect a return |
 | 1418 | Easy | Borrowing | Label a borrowed item with its owner’s name |
@@ -1575,7 +1575,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1422 | Medium | Borrowing | Ask for an extension before a return date passes |
 | 1423 | Hard | Borrowing | Arrange a repair for something you damaged with permission |
 | 1424 | Hard | Borrowing | Reunite a borrowed set with its missing parts |
-| 1425 | Epic | Borrowing | Reconcile a club’s equipment inventory with its members |
+| 1425 | Hard | Borrowing | Reconcile a club’s equipment inventory with its members |
 | 1426 | Easy | Welcoming spaces | Clear your belongings from an unneeded seat |
 | 1427 | Easy | Welcoming spaces | Keep a shared entrance clear after a delivery |
 | 1428 | Easy | Welcoming spaces | Point out quieter seating to a visitor |
@@ -1585,7 +1585,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1432 | Medium | Welcoming spaces | Offer written instructions alongside a spoken explanation |
 | 1433 | Hard | Welcoming spaces | Check venue access before inviting a group |
 | 1434 | Hard | Welcoming spaces | Create a quiet participation option for an event |
-| 1435 | Epic | Welcoming spaces | Audit a club’s welcome materials with newcomers |
+| 1435 | Medium | Welcoming spaces | Audit a club’s welcome materials with newcomers |
 | 1436 | Easy | Workplace generosity | Share a shortcut that saves a teammate time |
 | 1437 | Easy | Workplace generosity | Mention a colleague’s contribution to the organiser |
 | 1438 | Easy | Workplace generosity | Send notes to someone who missed a meeting |
@@ -1595,7 +1595,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1442 | Medium | Workplace generosity | Make a glossary for new teammates |
 | 1443 | Hard | Workplace generosity | Write a recommendation for someone you worked with |
 | 1444 | Hard | Workplace generosity | Document an unwritten process for the next person |
-| 1445 | Epic | Workplace generosity | Test an onboarding guide with a newcomer |
+| 1445 | Medium | Workplace generosity | Test an onboarding guide with a newcomer |
 | 1446 | Easy | Honest dealings | Disclose a defect before giving an item away |
 | 1447 | Easy | Honest dealings | Separate fact and opinion in a review |
 | 1448 | Easy | Honest dealings | State a limitation of something you recommend |
@@ -1605,7 +1605,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1452 | Medium | Honest dealings | Tell a collaborator when you used outside assistance |
 | 1453 | Hard | Honest dealings | Acknowledge an overlooked source in a project |
 | 1454 | Hard | Honest dealings | Resolve an outstanding shared expense transparently |
-| 1455 | Epic | Honest dealings | Prepare an itemised account of a community project’s spending |
+| 1455 | Hard | Honest dealings | Prepare an itemised account of a community project’s spending |
 | 1456 | Easy | Neighbourhood care | Report a broken public bench |
 | 1457 | Easy | Neighbourhood care | Move a bin you left blocking a path |
 | 1458 | Easy | Neighbourhood care | Thank someone maintaining a shared space |
@@ -1615,7 +1615,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1462 | Medium | Neighbourhood care | Make a notice for a building maintenance day |
 | 1463 | Hard | Neighbourhood care | Help collect reusable packing boxes |
 | 1464 | Hard | Neighbourhood care | Organise a courtyard planting day with permission |
-| 1465 | Epic | Neighbourhood care | Coordinate upkeep of a shared space for a season |
+| 1465 | Hard | Neighbourhood care | Coordinate upkeep of a shared space for a season |
 | 1466 | Easy | Attention | Put down your screen when someone asks for help |
 | 1467 | Easy | Attention | Ask a quiet participant which option they prefer |
 | 1468 | Easy | Attention | Use someone’s preferred name in an introduction |
@@ -1625,7 +1625,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1472 | Medium | Attention | Listen to a neighbour’s story about the area |
 | 1473 | Hard | Attention | Give feedback on a draft by invitation |
 | 1474 | Hard | Attention | Help with cleanup after an amateur event |
-| 1475 | Epic | Attention | Offer regular practice feedback to a beginner for a month |
+| 1475 | Hard | Attention | Offer regular practice feedback to a beginner for a month |
 | 1476 | Easy | Sharing | Leave a reusable bag ready for a guest |
 | 1477 | Easy | Sharing | Offer spare moving boxes before recycling |
 | 1478 | Easy | Sharing | Check a charity’s requested items before donating |
@@ -1635,7 +1635,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1482 | Medium | Sharing | Contribute a requested book to a reading group |
 | 1483 | Hard | Sharing | Arrange a collection of unused school supplies |
 | 1484 | Hard | Sharing | Organise a swap for outgrown equipment |
-| 1485 | Epic | Sharing | Set up a reusable community event kit |
+| 1485 | Hard | Sharing | Set up a reusable community event kit |
 | 1486 | Easy | Owning mistakes | Correct a name you misspelled publicly |
 | 1487 | Easy | Owning mistakes | Admit when you do not know an answer |
 | 1488 | Easy | Owning mistakes | Notify someone promptly about a double booking |
@@ -1645,7 +1645,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1492 | Medium | Owning mistakes | Give a revised date for a delay you caused |
 | 1493 | Hard | Owning mistakes | Finish an overdue responsibility without passing it on |
 | 1494 | Hard | Owning mistakes | Repair an error that created extra work for someone else |
-| 1495 | Epic | Owning mistakes | Change a shared process to prevent a mistake recurring |
+| 1495 | Hard | Owning mistakes | Change a shared process to prevent a mistake recurring |
 
 ### Emotional intelligence
 
@@ -1775,7 +1775,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1612 | Medium | Kitchen basics | Prepare a meal using just one pan |
 | 1613 | Hard | Kitchen basics | Time three dishes to finish together |
 | 1614 | Hard | Kitchen basics | Prepare two different dishes using the same cooked base |
-| 1615 | Epic | Kitchen basics | Plan and cook a week of dinners from one shopping trip |
+| 1615 | Hard | Kitchen basics | Plan and cook a week of dinners from one shopping trip |
 | 1616 | Easy | Food craft | Identify a spice by smell in your kitchen |
 | 1617 | Easy | Food craft | Separate an egg yolk from the white |
 | 1618 | Easy | Food craft | Estimate a portion without scales and check it |
@@ -1785,7 +1785,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1622 | Medium | Food craft | Bake biscuits of equal size |
 | 1623 | Hard | Food craft | Make layered pastry from scratch |
 | 1624 | Hard | Food craft | Bake a pie with a woven top |
-| 1625 | Epic | Food craft | Prepare a complete afternoon tea for guests from scratch |
+| 1625 | Hard | Food craft | Prepare a complete afternoon tea for guests from scratch |
 | 1626 | Easy | Clothing care | Read all symbols on a garment care label |
 | 1627 | Easy | Clothing care | Find the grain direction of a woven fabric |
 | 1628 | Easy | Clothing care | Pair a spare button with its garment |
@@ -1795,7 +1795,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1632 | Medium | Clothing care | Sew a loop for hanging a towel |
 | 1633 | Hard | Clothing care | Darn a worn sock by weaving across the gap |
 | 1634 | Hard | Clothing care | Take in a loose waistband |
-| 1635 | Epic | Clothing care | Alter a second-hand garment to fit its new owner |
+| 1635 | Hard | Clothing care | Alter a second-hand garment to fit its new owner |
 | 1636 | Easy | Household fixes | Identify a matching screwdriver for a furniture screw |
 | 1637 | Easy | Household fixes | Measure the diameter of a replacement knob |
 | 1638 | Easy | Household fixes | Locate the model number of an appliance |
@@ -1805,7 +1805,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1642 | Medium | Household fixes | Replace a worn door draught strip |
 | 1643 | Hard | Household fixes | Refit a sticking drawer so it slides freely |
 | 1644 | Hard | Household fixes | Build a removable divider for an awkward shelf |
-| 1645 | Epic | Household fixes | Refurbish a complete set of kitchen cabinet handles |
+| 1645 | Medium | Household fixes | Refurbish a complete set of kitchen cabinet handles |
 | 1646 | Easy | Measuring up | Measure a room by stride and compare with a tape |
 | 1647 | Easy | Measuring up | Find the centre of a rectangular board |
 | 1648 | Easy | Measuring up | Read a measurement in inches and centimetres |
@@ -1815,7 +1815,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1652 | Medium | Measuring up | Make a paper template for a curved surface |
 | 1653 | Hard | Measuring up | Plan cuts to minimise fabric waste |
 | 1654 | Hard | Measuring up | Create a scale model before moving furniture |
-| 1655 | Epic | Measuring up | Plan a room layout meeting five real constraints |
+| 1655 | Medium | Measuring up | Plan a room layout meeting five real constraints |
 | 1656 | Easy | Travel skills | Locate north on a station map |
 | 1657 | Easy | Travel skills | Identify travel direction from a platform sign |
 | 1658 | Easy | Travel skills | Find the fare zone for a destination |
@@ -1825,7 +1825,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1662 | Medium | Travel skills | Plan accessible alternatives at each transfer |
 | 1663 | Hard | Travel skills | Navigate an unfamiliar interchange using signs alone |
 | 1664 | Hard | Travel skills | Complete a journey using three transport networks |
-| 1665 | Epic | Travel skills | Take a multi-day trip using only public transport |
+| 1665 | Hard | Travel skills | Take a multi-day trip using only public transport |
 | 1666 | Easy | Bike care | Find the tyre size marked on a bike |
 | 1667 | Easy | Bike care | Identify the gear shifters on a bicycle |
 | 1668 | Easy | Bike care | Locate your bicycle frame number |
@@ -1835,7 +1835,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1672 | Medium | Bike care | Use a floor pump that matches your valve type |
 | 1673 | Hard | Bike care | Replace worn handlebar grips at a workshop |
 | 1674 | Hard | Bike care | Learn to adjust gears with a mechanic |
-| 1675 | Epic | Bike care | Complete a supervised bicycle maintenance course |
+| 1675 | Hard | Bike care | Complete a supervised bicycle maintenance course |
 | 1676 | Easy | Digital housekeeping | Find where your browser saves downloads |
 | 1677 | Easy | Digital housekeeping | Check which app uses most storage |
 | 1678 | Easy | Digital housekeeping | Find the file extension of a document |
@@ -1845,7 +1845,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1682 | Medium | Digital housekeeping | Find a file using date and type filters |
 | 1683 | Hard | Digital housekeeping | Move a photo collection while preserving capture dates |
 | 1684 | Hard | Digital housekeeping | Build a searchable index of personal documents |
-| 1685 | Epic | Digital housekeeping | Migrate a workspace to a new device and verify it |
+| 1685 | Medium | Digital housekeeping | Migrate a workspace to a new device and verify it |
 | 1686 | Easy | Spreadsheets | Freeze the heading row of a long table |
 | 1687 | Easy | Spreadsheets | Sort a table without breaking up rows |
 | 1688 | Easy | Spreadsheets | Format a column to show percentages |
@@ -1855,7 +1855,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1692 | Medium | Spreadsheets | Highlight overdue tasks automatically in a spreadsheet |
 | 1693 | Hard | Spreadsheets | Join two tables using a shared identifier |
 | 1694 | Hard | Spreadsheets | Summarise a collection in a pivot table |
-| 1695 | Epic | Spreadsheets | Build an inventory tracker with automatic stock alerts |
+| 1695 | Hard | Spreadsheets | Build an inventory tracker with automatic stock alerts |
 | 1696 | Easy | Documents | Find a word in a long document |
 | 1697 | Easy | Documents | Insert a page number in a footer |
 | 1698 | Easy | Documents | Use a heading style instead of enlarging text |
@@ -1865,7 +1865,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1702 | Medium | Documents | Make a printable form with aligned fields |
 | 1703 | Hard | Documents | Prepare personalised invitations using mail merge |
 | 1704 | Hard | Documents | Compare document versions and reconcile edits |
-| 1705 | Epic | Documents | Typeset and print a double-sided booklet in page order |
+| 1705 | Medium | Documents | Typeset and print a double-sided booklet in page order |
 | 1706 | Easy | Getting organised | Give spare keys a consistent place |
 | 1707 | Easy | Getting organised | Photograph a packed box before closing it |
 | 1708 | Easy | Getting organised | Find a manual using an exact model number |
@@ -1875,7 +1875,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1712 | Medium | Getting organised | Map items stored out of sight |
 | 1713 | Hard | Getting organised | Create a system for tracking borrowed items |
 | 1714 | Hard | Getting organised | Set up a seasonal clothing rotation |
-| 1715 | Epic | Getting organised | Organise a move using numbered boxes and a contents list |
+| 1715 | Hard | Getting organised | Organise a move using numbered boxes and a contents list |
 | 1716 | Easy | Repair and reuse | Identify which piece broke on an everyday object |
 | 1717 | Easy | Repair and reuse | Find a spare parts diagram for something you own |
 | 1718 | Easy | Repair and reuse | Recover fasteners from a discarded item you own |
@@ -1885,7 +1885,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1722 | Medium | Repair and reuse | Make a replacement pull tab for a zip |
 | 1723 | Hard | Repair and reuse | Rebind a damaged personal paperback |
 | 1724 | Hard | Repair and reuse | Restore a worn bag with a new lining |
-| 1725 | Epic | Repair and reuse | Remake a discarded textile into a useful household set |
+| 1725 | Hard | Repair and reuse | Remake a discarded textile into a useful household set |
 | 1726 | Easy | Wayfinding | Find the scale on a printed map |
 | 1727 | Easy | Wayfinding | Identify a contour line and its height |
 | 1728 | Easy | Wayfinding | Match a map symbol to a visible feature |
@@ -1895,7 +1895,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1732 | Medium | Wayfinding | Use a compass to identify a distant landmark |
 | 1733 | Hard | Wayfinding | Navigate between three marked points in a park |
 | 1734 | Hard | Wayfinding | Follow a pocket route card without a phone |
-| 1735 | Epic | Wayfinding | Complete a formal navigation skills course |
+| 1735 | Hard | Wayfinding | Complete a formal navigation skills course |
 | 1736 | Easy | Everyday administration | Find the notice period on a current agreement |
 | 1737 | Easy | Everyday administration | Identify who issued an important document |
 | 1738 | Easy | Everyday administration | Check what a booking reference covers |
@@ -1905,7 +1905,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1742 | Medium | Everyday administration | Obtain a replacement for a lost membership card |
 | 1743 | Hard | Everyday administration | Complete a warranty claim with documentation |
 | 1744 | Hard | Everyday administration | Compare written quotes for a substantial home project |
-| 1745 | Epic | Everyday administration | Coordinate a household service change from notice to final confirmation |
+| 1745 | Medium | Everyday administration | Coordinate a household service change from notice to final confirmation |
 
 ### Discipline and habits
 
@@ -1930,7 +1930,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1762 | Medium | Starting | Start a postponed task alongside a willing friend |
 | 1763 | Hard | Starting | Test morning and evening starts for the same task |
 | 1764 | Hard | Starting | Restart a stalled project with a smaller first milestone |
-| 1765 | Epic | Starting | Complete a month of starting a chosen task at your planned cue |
+| 1765 | Hard | Starting | Complete a month of starting a chosen task at your planned cue |
 | 1766 | Easy | Attention | Move a distracting app off your home screen |
 | 1767 | Easy | Attention | Turn a cluttered browser session into one reading list |
 | 1768 | Easy | Attention | Choose one screen-free waiting activity |
@@ -1940,7 +1940,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1772 | Medium | Attention | Create a list for distracting thoughts during a task |
 | 1773 | Hard | Attention | Compare two work sessions in different locations |
 | 1774 | Hard | Attention | Rebuild your home screen around essential tools |
-| 1775 | Epic | Attention | Finish a personal project using scheduled offline work blocks |
+| 1775 | Hard | Attention | Finish a personal project using scheduled offline work blocks |
 | 1776 | Easy | Consistency | Pick a visible place to track a routine |
 | 1777 | Easy | Consistency | Mark the first deliberate repetition of a new skill |
 | 1778 | Easy | Consistency | Identify a habit you already do reliably |
@@ -1960,7 +1960,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1792 | Medium | Time planning | Leave one afternoon slot open for overruns |
 | 1793 | Hard | Time planning | Compare a week of planned and actual work hours |
 | 1794 | Hard | Time planning | Reschedule a project after losing a day of work |
-| 1795 | Epic | Time planning | Deliver a multi-week project with time left for review |
+| 1795 | Hard | Time planning | Deliver a multi-week project with time left for review |
 | 1796 | Easy | Finishing | Name the last person waiting on a task |
 | 1797 | Easy | Finishing | Choose one unfinished item to complete before starting another |
 | 1798 | Easy | Finishing | Define the final check for a small job |
@@ -1970,7 +1970,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1802 | Medium | Finishing | Deliver a draft at the agreed checkpoint |
 | 1803 | Hard | Finishing | Finish a hobby project using supplies already on hand |
 | 1804 | Hard | Finishing | Close every open action from one meeting |
-| 1805 | Epic | Finishing | Complete a project someone can use without ongoing help |
+| 1805 | Hard | Finishing | Complete a project someone can use without ongoing help |
 | 1806 | Easy | Intentional choices | Delay an unplanned purchase until tomorrow |
 | 1807 | Easy | Intentional choices | Name one alternative to buying an upgrade |
 | 1808 | Easy | Intentional choices | Check your cupboard before adding to a shopping list |
@@ -1980,7 +1980,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1812 | Medium | Intentional choices | Compare a new purchase with repairing what you have |
 | 1813 | Hard | Intentional choices | Track which impulse purchases you still want a week later |
 | 1814 | Hard | Intentional choices | Use up existing hobby materials before restocking |
-| 1815 | Epic | Intentional choices | Complete a month with a planned allowance for optional purchases |
+| 1815 | Hard | Intentional choices | Complete a month with a planned allowance for optional purchases |
 | 1816 | Easy | Reliable systems | Put a return address on a reusable case |
 | 1817 | Easy | Reliable systems | Make a landing spot for tomorrow’s essentials |
 | 1818 | Easy | Reliable systems | Set a trigger for taking recycling out |
@@ -1990,7 +1990,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1822 | Medium | Reliable systems | Create a packing routine for spontaneous outings |
 | 1823 | Hard | Reliable systems | Test a shutdown routine at the end of five workdays |
 | 1824 | Hard | Reliable systems | Remove a repeated bottleneck from weekday mornings |
-| 1825 | Epic | Reliable systems | Run a household routine for a month using a reusable schedule |
+| 1825 | Hard | Reliable systems | Run a household routine for a month using a reusable schedule |
 | 1826 | Easy | Review | Compare a prediction with today’s outcome |
 | 1827 | Easy | Review | Pick one activity to keep from a busy week |
 | 1828 | Easy | Review | Name a commitment that cost more time than expected |
@@ -2000,7 +2000,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1832 | Medium | Review | Set a review date for a personal experiment |
 | 1833 | Hard | Review | Compare two approaches to finishing the same kind of task |
 | 1834 | Hard | Review | Review a month of commitments and remove a recurring conflict |
-| 1835 | Epic | Review | Complete a quarterly review with one measurable change |
+| 1835 | Medium | Review | Complete a quarterly review with one measurable change |
 | 1836 | Easy | Restarts | Identify the first sign a routine is slipping |
 | 1837 | Easy | Restarts | Choose a fallback location for an outdoor habit |
 | 1838 | Easy | Restarts | Set a new start date for a paused hobby |
@@ -2010,7 +2010,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1842 | Medium | Restarts | Find a smaller alternative to a cancelled class |
 | 1843 | Hard | Restarts | Recover a missed deadline with a revised delivery plan |
 | 1844 | Hard | Restarts | Finish a practice cycle after an unexpected interruption |
-| 1845 | Epic | Restarts | Complete a seasonal goal despite changing the original plan |
+| 1845 | Hard | Restarts | Complete a seasonal goal despite changing the original plan |
 
 ### Communication
 
@@ -2035,7 +2035,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1862 | Medium | Clear writing | Write an invitation covering arrival and departure details |
 | 1863 | Hard | Clear writing | Explain a complicated rule in under 100 words |
 | 1864 | Hard | Clear writing | Turn a technical document into a one-page guide |
-| 1865 | Epic | Clear writing | Produce a guide that answers real questions from first-time users |
+| 1865 | Hard | Clear writing | Produce a guide that answers real questions from first-time users |
 | 1866 | Easy | Listening | Notice one word a speaker repeats |
 | 1867 | Easy | Listening | Ask for an example of a broad statement |
 | 1868 | Easy | Listening | Wait through a natural pause without filling it |
@@ -2045,7 +2045,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1872 | Medium | Listening | Listen for a request hidden inside a complaint |
 | 1873 | Hard | Listening | Summarise two speakers’ different priorities |
 | 1874 | Hard | Listening | Interview someone without following a prepared question list |
-| 1875 | Epic | Listening | Facilitate a listening session where each person has an equal turn |
+| 1875 | Hard | Listening | Facilitate a listening session where each person has an equal turn |
 | 1876 | Easy | Storytelling | Open a story with a specific place |
 | 1877 | Easy | Storytelling | Describe a familiar sound without naming it |
 | 1878 | Easy | Storytelling | Tell a story with a surprising last sentence |
@@ -2055,7 +2055,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1882 | Medium | Storytelling | Cut a digression from a story you often tell |
 | 1883 | Hard | Storytelling | Prepare a three-minute story with a clear change of stakes |
 | 1884 | Hard | Storytelling | Tell a story using only pictures and gestures |
-| 1885 | Epic | Storytelling | Perform a ten-minute original story for a willing audience |
+| 1885 | Hard | Storytelling | Perform a ten-minute original story for a willing audience |
 | 1886 | Easy | Asking well | Turn a yes-or-no question into an invitation to explain |
 | 1887 | Easy | Asking well | Ask one question without adding your own answer |
 | 1888 | Easy | Asking well | Ask what a successful result would look like |
@@ -2065,7 +2065,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1892 | Medium | Asking well | Ask how a decision will be made |
 | 1893 | Hard | Asking well | Prepare five questions that build on one topic |
 | 1894 | Hard | Asking well | Run a short interview and verify your summary with the speaker |
-| 1895 | Epic | Asking well | Moderate a public question session with a time limit |
+| 1895 | Hard | Asking well | Moderate a public question session with a time limit |
 | 1896 | Easy | Boundaries | State when you will be available again |
 | 1897 | Easy | Boundaries | Ask to finish speaking before taking questions |
 | 1898 | Easy | Boundaries | Tell someone which contact method works best |
@@ -2075,7 +2075,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1902 | Medium | Boundaries | Accept a refusal without asking for justification |
 | 1903 | Hard | Boundaries | Explain a scheduling boundary to a group |
 | 1904 | Hard | Boundaries | Correct an expectation that you are always available |
-| 1905 | Epic | Boundaries | Set and maintain a recurring boundary around unpaid work |
+| 1905 | Hard | Boundaries | Set and maintain a recurring boundary around unpaid work |
 | 1906 | Easy | Feedback | Ask which part of a draft needs attention |
 | 1907 | Easy | Feedback | Describe what you observed without guessing intent |
 | 1908 | Easy | Feedback | Thank someone for pointing out an error |
@@ -2085,7 +2085,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1912 | Medium | Feedback | Ask what should stay unchanged in a redesign |
 | 1913 | Hard | Feedback | Separate conflicting feedback into themes |
 | 1914 | Hard | Feedback | Explain why you declined a suggestion while respecting the contributor |
-| 1915 | Epic | Feedback | Run a feedback session and publish the resulting changes |
+| 1915 | Hard | Feedback | Run a feedback session and publish the resulting changes |
 | 1916 | Easy | Speaking clearly | Record yourself saying a difficult name correctly |
 | 1917 | Easy | Speaking clearly | Read a paragraph aloud with deliberate pauses |
 | 1918 | Easy | Speaking clearly | Explain an idea without using filler words for thirty seconds |
@@ -2095,7 +2095,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1922 | Medium | Speaking clearly | Repeat a presentation at a slower pace and compare recordings |
 | 1923 | Hard | Speaking clearly | Explain a process at a live demonstration |
 | 1924 | Hard | Speaking clearly | Give a short presentation using no slides |
-| 1925 | Epic | Speaking clearly | Handle questions after presenting a topic to an unfamiliar group |
+| 1925 | Hard | Speaking clearly | Handle questions after presenting a topic to an unfamiliar group |
 | 1926 | Easy | Working together | Confirm who owns a task before leaving a conversation |
 | 1927 | Easy | Working together | Ask which deadline is fixed |
 | 1928 | Easy | Working together | Name a decision that still needs an owner |
@@ -2105,7 +2105,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1932 | Medium | Working together | Explain a dependency before agreeing to a deadline |
 | 1933 | Hard | Working together | Run a meeting that ends early with its decision recorded |
 | 1934 | Hard | Working together | Facilitate a review of a project that missed its goal |
-| 1935 | Epic | Working together | Coordinate a handover between teams with different working hours |
+| 1935 | Hard | Working together | Coordinate a handover between teams with different working hours |
 | 1936 | Easy | Difficult moments | Acknowledge a correction without immediately explaining yourself |
 | 1937 | Easy | Difficult moments | Ask to restart a confusing exchange |
 | 1938 | Easy | Difficult moments | Replace a personal label with a specific behaviour |
@@ -2115,7 +2115,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1942 | Medium | Difficult moments | Identify the point where a conversation went off track |
 | 1943 | Hard | Difficult moments | Present two possible compromises without pressuring anyone |
 | 1944 | Hard | Difficult moments | Deliver unwelcome news with a clear account of options |
-| 1945 | Epic | Difficult moments | Guide a willing group through a difficult decision and document dissent |
+| 1945 | Hard | Difficult moments | Guide a willing group through a difficult decision and document dissent |
 
 ### Learning techniques
 
@@ -2143,7 +2143,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1965 | Medium | Memory | Make a memory route for ten unrelated objects |
 | 1966 | Hard | Memory | Recite a short public-domain poem from memory |
 | 1967 | Hard | Memory | Recall a process backwards to check for missing steps |
-| 1968 | Epic | Memory | Demonstrate a complex routine without prompts after a long break |
+| 1968 | Hard | Memory | Demonstrate a complex routine without prompts after a long break |
 | 1969 | Easy | Practice design | Choose one movement to isolate in practice |
 | 1970 | Easy | Practice design | Set a target for accuracy rather than speed |
 | 1971 | Easy | Practice design | Identify the hardest bar or step in a piece |
@@ -2169,7 +2169,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 1991 | Medium | Understanding | Group related ideas into a concept map |
 | 1992 | Hard | Understanding | Explain the same concept in words and numbers |
 | 1993 | Hard | Understanding | Find a counterexample to your own generalisation |
-| 1994 | Epic | Understanding | Develop a lesson that anticipates three common misconceptions |
+| 1994 | Hard | Understanding | Develop a lesson that anticipates three common misconceptions |
 | 1995 | Easy | Finding good material | Check when a tutorial was updated |
 | 1996 | Easy | Finding good material | Identify the intended audience of a textbook |
 | 1997 | Easy | Finding good material | Read the prerequisites for a course |
@@ -2182,7 +2182,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 2004 | Medium | Finding good material | Identify the missing context behind a widely shared statistic |
 | 2005 | Hard | Finding good material | Assemble a reading sequence from beginner to specialist |
 | 2006 | Hard | Finding good material | Evaluate a course against a real project you want to finish |
-| 2007 | Epic | Finding good material | Build an annotated learning path and test it from start to finish |
+| 2007 | Hard | Finding good material | Build an annotated learning path and test it from start to finish |
 | 2008 | Easy | Teaching yourself | Write one question before starting a lesson |
 | 2009 | Easy | Teaching yourself | Choose a small result to demonstrate at the end |
 | 2010 | Easy | Teaching yourself | Name one part of a topic you already know |
@@ -2210,7 +2210,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 2027 | Medium | Small acts of courage | Attend an interest meeting alone and introduce yourself |
 | 2028 | Hard | Small acts of courage | Sign up for a beginner demonstration in front of others |
 | 2029 | Hard | Small acts of courage | Join a public discussion and contribute a prepared point |
-| 2030 | Epic | Small acts of courage | Host a welcome session for first-time attendees |
+| 2030 | Medium | Small acts of courage | Host a welcome session for first-time attendees |
 | 2031 | Easy | Being seen | Wear something you saved for a special occasion |
 | 2032 | Easy | Being seen | Show a rough sketch to someone you trust |
 | 2033 | Easy | Being seen | State a preference before hearing the group’s choices |
@@ -2230,7 +2230,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 2047 | Medium | Asking for help | Invite someone to review a practice attempt |
 | 2048 | Hard | Asking for help | Ask an organisation about a learning opportunity |
 | 2049 | Hard | Asking for help | Request a clear development plan at work or in a club |
-| 2050 | Epic | Asking for help | Build a small advisory group for a long-term project |
+| 2050 | Hard | Asking for help | Build a small advisory group for a long-term project |
 | 2051 | Easy | Speaking up | Correct a mispronunciation of your name if you wish |
 | 2052 | Easy | Speaking up | Ask for the full price before agreeing to a service |
 | 2053 | Easy | Speaking up | Ask whether an alternative is available |
@@ -2240,7 +2240,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 2057 | Medium | Speaking up | Raise an overlooked access need with an organiser |
 | 2058 | Hard | Speaking up | Submit a reasoned suggestion to a local consultation |
 | 2059 | Hard | Speaking up | Present a proposal to a committee |
-| 2060 | Epic | Speaking up | Speak at an open community meeting about a local issue |
+| 2060 | Hard | Speaking up | Speak at an open community meeting about a local issue |
 | 2061 | Easy | Creative risk | Draw in ink without erasing |
 | 2062 | Easy | Creative risk | Make something using a colour you usually avoid |
 | 2063 | Easy | Creative risk | Give a piece of your work a bold title |
@@ -2260,7 +2260,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 2077 | Medium | Independent outings | Join a guided tour as a solo visitor |
 | 2078 | Hard | Independent outings | Attend a weekend workshop away from home on your own |
 | 2079 | Hard | Independent outings | Plan an independent day trip in an unfamiliar language |
-| 2080 | Epic | Independent outings | Organise and complete a solo holiday around a personal interest |
+| 2080 | Hard | Independent outings | Organise and complete a solo holiday around a personal interest |
 | 2081 | Easy | Opportunity | Name an opportunity you dismissed too quickly |
 | 2082 | Easy | Opportunity | Read the entry requirements of a role you admire |
 | 2083 | Easy | Opportunity | Identify experience that counts toward a stretch goal |
@@ -2280,7 +2280,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 2097 | Medium | Comfort with mistakes | Share a failed attempt and ask what to try next |
 | 2098 | Hard | Comfort with mistakes | Return to a competition after an earlier loss |
 | 2099 | Hard | Comfort with mistakes | Present a useful failure at a group review |
-| 2100 | Epic | Comfort with mistakes | Show a complete sequence of prototypes including mistakes at a public event |
+| 2100 | Hard | Comfort with mistakes | Show a complete sequence of prototypes including mistakes at a public event |
 | 2101 | Easy | Making decisions | Choose a meal without asking someone else to decide |
 | 2102 | Easy | Making decisions | Set a deadline for a small reversible decision |
 | 2103 | Easy | Making decisions | State what matters most before comparing options |
@@ -2290,7 +2290,7 @@ Each row is one achievement. The focus column names either an individual title o
 | 2107 | Medium | Making decisions | Own a choice without blaming someone else’s advice |
 | 2108 | Hard | Making decisions | Make a group recommendation with a clear tradeoff |
 | 2109 | Hard | Making decisions | Lead a decision where no single option meets every need |
-| 2110 | Epic | Making decisions | Review a major personal choice after six months and identify what you learned |
+| 2110 | Medium | Making decisions | Review a major personal choice after six months and identify what you learned |
 | 2111 | Easy | Taking initiative | Be first to suggest a meeting place |
 | 2112 | Easy | Taking initiative | Volunteer to keep score in a friendly game |
 | 2113 | Easy | Taking initiative | Offer a practical idea when a plan falls through |

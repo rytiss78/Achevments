@@ -16,6 +16,7 @@ import android.widget.*;
 public final class MainActivity extends Activity implements SensorEventListener {
     private WebView web;
     private CalendarSync calendar;
+    private ProgressFile progress;
     private PublicListings listings;
     private Reminders.Bridge reminders;
     private InkView ink;
@@ -48,6 +49,8 @@ public final class MainActivity extends Activity implements SensorEventListener 
         web.addJavascriptInterface(reminders,"DailyReminders");
         listings=new PublicListings(web);
         web.addJavascriptInterface(listings,"PublicListings");
+        progress=new ProgressFile(this,web);
+        web.addJavascriptInterface(progress,"ProgressFile");
         calendar=new CalendarSync(this,web);
         web.addJavascriptInterface(calendar,"DeviceCalendar");
         web.addJavascriptInterface(new ShareCard.Bridge(this,web),"ShareCard");
@@ -158,10 +161,14 @@ public final class MainActivity extends Activity implements SensorEventListener 
             public void onReceiveValue(String v){if(!"true".equals(v))moveTaskToBack(true);}
         });
     }
+    @Override protected void onActivityResult(int request,int result,Intent data){
+        super.onActivityResult(request,result,data);
+        if(request==ProgressFile.EXPORT||request==ProgressFile.IMPORT)progress.result(request,result,data);
+    }
     @Override public void onRequestPermissionsResult(int code,String[] permissions,int[] results){
         super.onRequestPermissionsResult(code,permissions,results);
         if(code==CalendarSync.REQUEST)calendar.list();
         if(code==Reminders.REQUEST)reminders.finish();
     }
-    @Override public void onDestroy(){listings.close();calendar.close();if(ink!=null)ink.close();web.destroy();super.onDestroy();}
+    @Override public void onDestroy(){progress.close();listings.close();calendar.close();if(ink!=null)ink.close();web.destroy();super.onDestroy();}
 }

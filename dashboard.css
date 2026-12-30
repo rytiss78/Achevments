@@ -38,8 +38,15 @@ option{background:#121212;color:white}
 
  .focused :is(.plane,.companion){transform:translate(calc(var(--travel) * var(--dx,0%)),calc(var(--travel) * var(--dy,0%)));transition:transform .20s ease-out;will-change:transform}
  html:not(.backgrounded):not(:has(dialog[open])) .focused .live i,
- html:not(.backgrounded) dialog[open] .live i{animation:breathe 3.8s ease-in-out infinite}
- @keyframes breathe{0%,100%{transform:none}47%{transform:scale(1.015,1.045) rotate(-1.4deg)}70%{transform:rotate(.7deg)}}
+ html:not(.backgrounded) dialog[open] .live i{animation:breathe 9.6s ease-in-out infinite}
+ @keyframes breathe{
+  0%,35%,68%,100%{transform:none}
+  16%{transform:scale(1.012,1.04) rotate(-1deg)}
+  51%{transform:scale(1.018,1.055) rotate(1deg)}
+  73%{transform:scale(1.025,.97)}
+  79%{transform:scale(.99,1.08) rotate(-2.3deg)}
+  87%{transform:scale(1.01,1.05) rotate(-1.6deg)}
+ }
 }
 h2{font:400 22px/1.14 Print;overflow-wrap:anywhere;margin:6px 0}
 .caption{margin:4px 0 13px}
@@ -142,8 +149,8 @@ html[data-page="0"],html[data-page="0"] body{height:100%;overflow:hidden;overscr
 #options .line button{width:auto;margin:0}
 #options .settings{margin:10px 0}
 #options .quick{display:flex;text-align:left}
-#preferences{text-align:left;margin-top:18px}
-#preferences summary{cursor:pointer;padding:12px 0;color:var(--accent)}
+#preferences,#backupPanel{text-align:left;margin-top:18px}
+#preferences summary,#backupPanel summary{cursor:pointer;padding:12px 0;color:var(--accent)}
 #topics button{display:flex;align-items:center;justify-content:space-between;text-align:left;margin:0;font:600 16px system-ui}
 #topics button:after{content:'Off';color:#aaa;font-size:14px;margin-left:10px}
 #topics button[aria-pressed=true]:after{content:'✓ On';color:var(--accent)}
@@ -216,6 +223,15 @@ html[data-page="0"],html[data-page="0"] body{height:100%;overflow:hidden;overscr
  .roll span{animation:rollIn 1.24s both}
  .winbar{animation:fillBar 1s steps(8) both}
  .unfold .fold{animation:foldIn .42s both}
+ #reveal .unfold .fold .drake i{animation:gather .42s both}
+ #reveal .unfold .companion .drake i{animation:emerge .94s .4s both}
+ @keyframes gather{to{transform:scale(.74,.67);filter:contrast(3)}}
+ @keyframes emerge{
+   0%{transform:scale(.72,.6);filter:brightness(.3)}
+   62%{transform:scale(1.035,1.09);filter:brightness(1.2)}
+   84%{transform:scale(1.01,.98)}
+   100%{transform:none;filter:none}
+ }
  .unfold .companion{animation:inkOpen .9s .4s both}
  .unfold strong{animation:inkOpen .45s .78s both}
 }
