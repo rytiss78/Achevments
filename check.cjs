@@ -1,6 +1,6 @@
 const fs=require("fs"),assert=require("assert"),ui={},mem={};
 const document={querySelector:()=>null,querySelectorAll:()=>[],getElementById:id=>ui[id]??={style:{setProperty(k,v){this[k]=v}},close(){this.open=false},select(){},add(){},setAttribute(k,v){this[k]=v},showModal(){this.open=true},classList:{add(){},remove(){}}},addEventListener(){}},window={innerHeight:844,scrollTo(){}},localStorage={getItem:k=>mem[k],setItem:(k,v)=>mem[k]=v},Option=class{};
-const code=fs.readFileSync('catalogue.js','utf8')+fs.readFileSync('forms.js','utf8')+fs.readFileSync('dragon.js','utf8')+fs.readFileSync('landscapes.js','utf8')+fs.readFileSync('features.js','utf8')+fs.readFileSync('dashboard.js','utf8');
+const code=fs.readFileSync('catalogue.js','utf8')+fs.readFileSync('forms.js','utf8')+fs.readFileSync('dragon.js','utf8')+fs.readFileSync('landscapes.js','utf8')+fs.readFileSync('discovery.js','utf8')+fs.readFileSync('features.js','utf8')+fs.readFileSync('dashboard.js','utf8');
 mem['fieldbook-adventure-1']=JSON.stringify({petName:'Old name',hdr:'off',motion:false,counts:{21:1}});
 eval(code+`
 for(let t=0;t<=1000;t+=50)assert.deepEqual(sampleTilt(3*Math.sin(t),2*Math.cos(t),t),[0,0]);
@@ -46,16 +46,16 @@ assert.equal($('toast').textContent,'Completion undone · Saved to pins');
 }
 assert.equal(new Set(landscapes).size,4);
 assert.equal(new Set(browseOrder).size,ids.length);assert.equal(new Set(browseOrder.slice(0,5).map(i=>catalogue[i][0])).size,5);
-assert.equal(depthCuts.length,48);
-for(let n=0;n<48;n++){
+assert.equal(depthCuts.length,51);
+for(let n=0;n<51;n++){
  const [foot,distant,near]=depthCuts[n];
  assert([0,1,2].includes(foot));assert(distant.length&&near.length);
  const html=scene(ids.find(i=>artFor(i)===n));
  assert.equal((html.match(/class="plane z/g)||[]).length,3);
  assert(html.includes('class="companion z'+foot+'"'));
 }
-assert.equal(perches.length,48);for(const [x,y,scale] of perches){assert(x>20&&x<130&&y>65&&y<140&&scale>0&&scale<=1)}
-assert.equal(original.length,120);assert.equal(topics.length,44);assert.equal(new Set(ids.map(artFor)).size,48);
+assert.equal(perches.length,51);for(const [x,y,scale] of perches){assert(x>20&&x<130&&y>65&&y<140&&scale>0&&scale<=1)}
+assert.equal(original.length,120);assert.equal(topics.length,44);assert.equal(new Set(ids.map(artFor)).size,51);
 for(const id of ids){applyAccent(id);assert(palette.includes(accentFor(id)));assert.equal($('app').style['--accent'],accentFor(id));assert(scene(id).includes('spot'+spots[artFor(id)]+')'))}
 assert.equal(accentFor(5),'#ffda32');assert.equal(accentFor(7),'#28dcff');assert.equal(accentFor(104),'#c297ff');
 window.innerHeight=876;

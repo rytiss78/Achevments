@@ -236,6 +236,15 @@ html[data-page="0"],html[data-page="0"] body{height:100%;overflow:hidden;overscr
 #reminderState{min-height:1.5em}
 #reminderList button{display:flex;justify-content:space-between;align-items:center}
 #reminderList span{color:var(--accent)}
+#nearbyPanel{margin:8px 0}
+#nearbyPanel summary{color:var(--accent);padding:11px 0;cursor:pointer}
+#nearbyBody .line{flex-wrap:nowrap}
+#city{flex:1;min-width:0;border-bottom:1px solid #494949;height:44px}
+#nearbyBody p{margin:8px 0}
+#nearbyBody .listing{padding:10px 0;border-top:1px solid #282828;overflow-wrap:anywhere}
+.listing a{display:flex;align-items:center;color:var(--accent);width:fit-content}
+.listing small{display:block}
+#nearbyBody>button{color:var(--accent)}
 /* Individual high-resolution prints */
 .print.hd0{background-image:url(ink-studies/print-0.png);background-size:100% 100%}
 .print.hd1{background-image:url(ink-studies/print-1.png);background-size:100% 100%}
@@ -285,3 +294,6 @@ html[data-page="0"],html[data-page="0"] body{height:100%;overflow:hidden;overscr
 .print.hd45{background-image:url(ink-studies/print-45.png);background-size:100% 100%}
 .print.hd46{background-image:url(ink-studies/print-46.png);background-size:100% 100%}
 .print.hd47{background-image:url(ink-studies/print-47.png);background-size:100% 100%}
+.print.hd48{background-image:url(ink-studies/print-48.png);background-size:100% 100%}
+.print.hd49{background-image:url(ink-studies/print-49.png);background-size:100% 100%}
+.print.hd50{background-image:url(ink-studies/print-50.png);background-size:100% 100%}

@@ -219,6 +219,7 @@ function startExplore(tab,reset=false){
 }
 function switchExplore(tab){
  if(tab===eventMode)return;
+ listingCity='';listingError='';
  startExplore(tab,true);explore();window.scrollTo(0,0)
 }
 function refineExplore(group,d){
@@ -239,8 +240,9 @@ function explore(){
  const filters='<div class="outing-filters"><select aria-label="Outing type" onchange="refineExplore(this.value,outingDifficulty)">'+options('','All types',area)+groups.map(g=>options(g,g,area)).join('')+'</select><select aria-label="Outing difficulty" onchange="refineExplore(area,this.value)">'+options(0,'Difficulty',outingDifficulty)+names.slice(1).map((name,k)=>options(k+1,name,outingDifficulty)).join('')+'</select></div>';
  const empty=area||outingDifficulty?'<p>No unearned outings match these filters.</p><button class="back" onclick="refineExplore(\'\',0)">Clear filters</button>':'<h2>All earned!</h2><button onclick="show(2)">View collection</button>';
  const intro=eventMode?'Maps finds venues. Check dates with the organiser.':'Choose an outing and find a place in Maps.';
- $('view').innerHTML='<div class="explore-tabs"><button aria-pressed="'+(!eventMode)+'" onclick="switchExplore(false)">Places</button><button aria-pressed="'+eventMode+'" onclick="switchExplore(true)">Events</button></div>'+filters+
+ $('view').innerHTML='<div class="explore-tabs"><button aria-pressed="'+(!eventMode)+'" onclick="switchExplore(false)">Places</button><button aria-pressed="'+eventMode+'" onclick="switchExplore(true)">Events</button></div>'+filters+listingPanel()+
  (choices.length?'<p class="guide">'+intro+'</p>'+choices.slice(0,outingLimit).map(outingCard).join('')+(choices.length>outingLimit?'<button class="more" onclick="outingLimit+=8;explore()">Show more · '+(choices.length-outingLimit)+' left</button>':''):empty)
+ if(document.createElement)listingBody();
  watchPrints()
 }
 const symbols={Today:[30,850,122,98],Explore:[201,850,115,96],Collection:[370,851,114,95],Pin:[246,774,48,58],Another:[356,781,43,43]};

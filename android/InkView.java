@@ -30,7 +30,7 @@ final class InkView extends View {
     final class Bridge {
         @JavascriptInterface public void show(int seq,int tile,int rgb,boolean hd,String cuts){
             serial=seq;
-            if(tile<0 || tile>=48){
+            if(tile<0 || tile>=51){
                 post(()->{if(seq==serial){art=null;mode(false);invalidate();}});
                 return;
             }

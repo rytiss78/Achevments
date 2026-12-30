@@ -7,6 +7,14 @@ A local Android achievement tracker with 2,122 real-world challenges. Your drago
 - **Collection** keeps pins, earned artwork and history.
 - **Calendar** shows dated achievements alongside quieter daily reading and journaling marks. Daily check-ins never add XP.
 
+## Local discovery
+
+Open **Explore → Places → Find local landmarks**. Enter the English name of a city and tap **Download** to request nearby landmarks from [Wikipedia](https://www.mediawiki.org/wiki/API:Geosearch). Distances are measured from the city centre, with a radius of up to 10 km. Open a listing in Google Maps to check access or get directions.
+
+In **Explore → Events**, choose a city and download a sample of public listings. Sources include [Vilnius municipality](https://services1.arcgis.com/usA3lHW20rGU6glp/ArcGIS/rest/services/renginiai_vilniuje_viesas/FeatureServer), [Helsinki Linked Events](https://api.hel.fi/linkedevents/v1/) and [Paris Data](https://opendata.paris.fr/explore/dataset/que-faire-a-paris-/). Public schedules can change. Check with the organiser before travelling.
+
+Downloads are optional. Providers receive the city request and ordinary network information. No GPS coordinates, private notes or achievement history are sent. The most recent results for each tab stay on your device until replaced or cleared. Browser restrictions can block some feeds in the HTML edition. Built-in suggestions remain available offline.
+
 ## Optional Android reminders
 
 In Calendar, open **Daily reminders** and choose Reading or Journaling. Select weekdays and a local time, then tap **Turn on**. Both reminders start off. Tapping the notification opens today’s check-ins. You can mark an activity complete, undo it or turn off its reminder without losing history.

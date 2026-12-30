@@ -11,7 +11,7 @@ html=html.replace(/<script src="([\w.-]+)"><\/script>/g,(_,file)=>{
  scripts.push(script);
  return '<script>'+script+'</script>';
 });
-if(scripts.length!==6||/script src=|link rel="stylesheet"/.test(html))throw Error('Missing local asset');
+if(scripts.length!==7||/script src=|link rel="stylesheet"/.test(html))throw Error('Missing local asset');
 new vm.Script(scripts.join('\n'));
 // Embed one print at a time. Avoid multiple full-size Unicode copies of
 // the artwork when replacing script tags in the portable file.

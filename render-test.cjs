@@ -3,7 +3,7 @@ const fs=require('node:fs');
 // A portable preview can be checked while subsequent prints are in production.
 // The default release test always requires every original on disk.
 const bundled=process.argv.includes('--snapshot');
-const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+i+'.png'));
+const required=Array.from({length:51},(_,i)=>fs.existsSync('ink-studies/print-'+i+'.png'));
 (async()=>{
  const browser=await chromium.launch({executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',headless:true});
  try {
@@ -12,7 +12,7 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
  const errors=[];p.on('pageerror',e=>errors.push(String(e)));
  await p.goto(require('url').pathToFileURL(path.resolve(process.argv[2]||'Achevments.html')).href);
  await p.evaluate(()=>document.fonts.ready);
- const selected=await p.evaluate(()=>Array.from({length:48},(_,i)=>hdScenes.includes(i)));
+ const selected=await p.evaluate(()=>Array.from({length:51},(_,i)=>hdScenes.includes(i)));
  if(!bundled)assert.deepEqual(selected,required);
  console.log('HD scene count',selected.filter(Boolean).length);
  await p.evaluate(()=>{
@@ -29,11 +29,11 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
  });
  console.log('load',errors,await p.evaluate(()=>['.vista','.plate','.print','.drake'].map(s=>{let e=document.querySelector(s),b=e.getBoundingClientRect();return [s,b.x,b.y,b.width,b.height,getComputedStyle(e).transform]})));
  async function snap(name){await p.waitForTimeout(450);await p.evaluate(()=>{document.querySelector("#toast").textContent="";for(const s of [".print",".cut",".drake i"])assertImage(s);function assertImage(s){let e=document.querySelector(s);if(e&&(getComputedStyle(e).backgroundImage==="none"||e.getBoundingClientRect().width<10))throw Error("Missing "+s)}});await p.screenshot({path:'screen-'+name+'.png'})}
- for(const [id,name] of [[5,'ride'],[1,'run'],[6,'trail'],[104,'stars'],[187,'water'],[50,'pot'],[40,'book'],[22,'park']]){
+ for(const [id,name] of [[5,'ride'],[1,'run'],[6,'trail'],[104,'stars'],[187,'water'],[50,'pot'],[40,'book'],[22,'park'],[230,'driving'],[188,'sailing'],[465,'guitar']]){
  await p.evaluate(id=>{state.earned=[10,11,12,13,14,15,16]; current=id;render()},id);
  await snap(name);
  }
- for(const id of [5,1,6,104,187,50,40,22]){
+ for(const id of [5,1,6,104,187,50,40,22,230,188,465]){
   await p.evaluate(id=>{current=id;render()},id);
   await p.waitForTimeout(220);
   const position=async sign=>{
@@ -59,6 +59,28 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
  await p.evaluate(()=>{current=104;render()});await p.locator('.caption h2 button').click();await p.locator('#info form button').click();
  await p.locator('.actions button').nth(1).click();
  await p.locator('.tabs button').nth(1).click();await snap('explore');
+ await p.evaluate(()=>{
+  window.queries=[];
+  window.PublicListings={download(id,url){
+   queries.push(url);
+   publicReply(id,JSON.stringify({query:{geosearch:[{title:'City Park <img src=x>',lat:12,lon:13,pageid:44,dist:300}]}}))
+  }}
+ });
+ await p.locator('#nearbyPanel summary').click();
+ assert.equal(await p.evaluate(()=>queries.length),0);
+ await p.locator('#city').fill('Tallinn');
+ await p.locator('#download button').click();
+ await p.waitForSelector('.listing');
+ assert.equal(await p.locator('.listing img').count(),0);
+ assert(await p.evaluate(()=>queries.length===1&&queries[0].includes('gspage=Tallinn&')&&state.listings.places.rows.length===1));
+ await p.evaluate(()=>{window.PublicListings.download=id=>publicReply(id,'')});
+ await p.locator('#download button').click();
+ await p.waitForFunction(()=>$('feedMessage').textContent.includes('failed'));
+ assert.equal(await p.locator('.listing').count(),1);
+ await p.locator('#nearbyBody>button').click();
+ assert.equal(await p.locator('.listing').count(),0);
+ await p.locator('#nearbyPanel summary').click();
+ await p.evaluate(()=>{delete window.PublicListings;delete window.queries});
  await p.getByLabel('Outing type').selectOption({label:'Walks'});
  await p.getByLabel('Outing difficulty').selectOption({label:'Medium'});
  assert(await p.locator('.adventure').count()>0);
@@ -260,7 +282,7 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
  await p.waitForTimeout(1400);await snap('evolution');
  await p.evaluate(()=>finishBeat());
  console.log('Calendar, private share preview, sync payloads and celebration order passed');
- await p.setViewportSize({width:1200,height:900});
+ await p.setViewportSize({width:1200,height:1050});
  await p.waitForTimeout(300);
  await p.evaluate(()=>{
   clearTimeout(focusTimer);pauseScene();
@@ -269,7 +291,7 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
 
   const root=document.querySelector('#proof');
   root.style.cssText='display:grid;grid-template-columns:repeat(8,150px)';
-  root.innerHTML=Array.from({length:48},(_,i)=>scene(ids.find(id=>artFor(id)===i),true)).join('');
+  root.innerHTML=Array.from({length:51},(_,i)=>scene(ids.find(id=>artFor(id)===i),true)).join('');
   for(const el of root.children)el.style.cssText+=';margin:0;width:150px;height:150px';
  });
  const reports=[];
@@ -286,7 +308,7 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
   })));
   const proof=require('pngjs').PNG.sync.read(await p.screenshot({path:'proof'+sign+'.png'}));
   // A positioned but missing print would otherwise pass the geometry test.
-  for(let id=0;id<48;id++){
+  for(let id=0;id<51;id++){
    const ox=(id%8)*150,oy=Math.floor(id/8)*150;
    let paper=0;
    for(let y=oy;y<oy+150;y++)for(let x=ox;x<ox+150;x++){
@@ -322,12 +344,12 @@ const required=Array.from({length:48},(_,i)=>fs.existsSync('ink-studies/print-'+
    }finally{syncInk(null,true);delete window.InkDisplay}
   },bundled?selected:required);
  }
- assert.equal(reports[0].length,48);
+ assert.equal(reports[0].length,51);
  reports[0].forEach((planes,id)=>planes.forEach((point,z)=>point.forEach((value,k)=>{
   const expected=144*2*[.022,.016][k]*[-.64,.18,1][z];
   assert(Math.abs(reports[1][id][z][k]-value-expected)<.15,'Travel mismatch '+[id,z,k])
  })));
- console.log('48 scenes passed opposing tilt and perch checks');
+ console.log('51 scenes passed opposing tilt and perch checks');
  assert.deepEqual(errors,[]);
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

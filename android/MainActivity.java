@@ -16,6 +16,7 @@ import android.widget.*;
 public final class MainActivity extends Activity implements SensorEventListener {
     private WebView web;
     private CalendarSync calendar;
+    private PublicListings listings;
     private Reminders.Bridge reminders;
     private InkView ink;
     private SensorManager sensors;
@@ -45,6 +46,8 @@ public final class MainActivity extends Activity implements SensorEventListener 
         settings.setDomStorageEnabled(true);
         reminders=new Reminders.Bridge(this,web);
         web.addJavascriptInterface(reminders,"DailyReminders");
+        listings=new PublicListings(web);
+        web.addJavascriptInterface(listings,"PublicListings");
         calendar=new CalendarSync(this,web);
         web.addJavascriptInterface(calendar,"DeviceCalendar");
         web.addJavascriptInterface(new ShareCard.Bridge(this,web),"ShareCard");
@@ -52,7 +55,7 @@ public final class MainActivity extends Activity implements SensorEventListener 
         web.setWebViewClient(new WebViewClient(){
             @Override public boolean shouldOverrideUrlLoading(WebView w,WebResourceRequest request){
                 Uri uri=request.getUrl();
-                if(request.hasGesture() && "https".equals(uri.getScheme()) && (("github.com".equals(uri.getHost()) && uri.getPath().matches("/[\\w-]+/[\\w.-]+")) || ("www.google.com".equals(uri.getHost())
+                if(request.hasGesture() && "https".equals(uri.getScheme()) && (("en.wikipedia.org".equals(uri.getHost()) && "/".equals(uri.getPath()) && String.valueOf(uri.getQuery()).matches("curid=[0-9]+")) || ("github.com".equals(uri.getHost()) && uri.getPath().matches("/[\\w-]+/[\\w.-]+")) || ("www.google.com".equals(uri.getHost())
                      && "/maps/search/".equals(uri.getPath())))){
                     try{startActivity(new Intent(Intent.ACTION_VIEW,uri));}
                     catch(ActivityNotFoundException e){Toast.makeText(MainActivity.this,"No compatible app installed",Toast.LENGTH_SHORT).show();}
@@ -160,5 +163,5 @@ public final class MainActivity extends Activity implements SensorEventListener 
         if(code==CalendarSync.REQUEST)calendar.list();
         if(code==Reminders.REQUEST)reminders.finish();
     }
-    @Override public void onDestroy(){calendar.close();if(ink!=null)ink.close();web.destroy();super.onDestroy();}
+    @Override public void onDestroy(){listings.close();calendar.close();if(ink!=null)ink.close();web.destroy();super.onDestroy();}
 }

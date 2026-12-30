@@ -10,7 +10,9 @@ if(funding){
  if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||!/^https:\/\/[\w.-]+\/[\w./-]+$/.test(funding))
   throw Error('Provide a public HTTPS funding page with no credentials or tracking parameters.');
  fs.mkdirSync('.github',{recursive:true});
- fs.writeFileSync('.github/FUNDING.yml','custom: ['+JSON.stringify(funding)+']\n');
+ const owner=match[1].split('/')[0];
+ const native=funding==='https://github.com/sponsors/'+owner;
+ fs.writeFileSync('.github/FUNDING.yml',native?'github: '+owner+'\n':'custom: ['+JSON.stringify(funding)+']\n');
  const readme=fs.readFileSync('README.md','utf8');
  fs.writeFileSync('README.md',readme.replace(/## Donate\n[\s\S]*$/,()=> '## Donate\n\n[Support development]('+funding+'). Donations are optional. All features remain free.\n'));
 }
