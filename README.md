@@ -51,4 +51,8 @@ Open `Adventure.html` with its local assets or run `node bundle.cjs` to make a p
 
 ## Donate
 
-Donations are currently closed. You can help by reporting a duplicate achievement, suggesting an outing or describing a display issue. Please leave private calendar information out of reports.
+[☕ Support Achevments on Revolut](https://revolut.me/rytutis)
+
+Achevments is free. Tips are optional and don’t unlock any features.
+
+You can also help by reporting a duplicate achievement, suggesting an outing or describing a display issue. Please leave private calendar information out of reports.
